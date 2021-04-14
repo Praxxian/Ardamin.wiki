@@ -1,0 +1,3 @@
+A #deceased #human #wizard. One of the world's foremost divination wizards. Former advisor to [[King Tacitus Gilbard]] of [[Dreminia]]. He guarded the [[Shield of Eadwild]], one of three [[Seals of Heresy]].
+
+He was trained by a wizard named [[Dramorn]]. He used the [[Tower of Dramorn]] as a base of operations before the [[Blackswords]] and [[Unkown Drow]] killed him.

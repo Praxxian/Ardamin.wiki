@@ -1,0 +1,1 @@
+An abandoned alehouse south of [[Furion's Crossing Ruins]]. It was occupied by [[Gnolls]].

@@ -1,0 +1,1 @@
+A #temple in [[Furion's Crossing]] that worships [[Mystra]].

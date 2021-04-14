@@ -1,0 +1,1 @@
+A #temple dedicated to the [[The Raven Queen]] located in [[Furion's Crossing]].

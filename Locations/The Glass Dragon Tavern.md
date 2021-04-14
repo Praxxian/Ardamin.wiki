@@ -1,0 +1,1 @@
+A #tavern in [[Furion's Crossing]]. It is owned by a man named [[Red]].

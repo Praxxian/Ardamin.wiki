@@ -1,0 +1,1 @@
+Across the river from [[Furion's Crossing]] are ruins.

@@ -1,0 +1,1 @@
+A major road that connects [[Furion's Crossing]] and [[Old Shore]].

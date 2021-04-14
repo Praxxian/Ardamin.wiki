@@ -1,0 +1,1 @@
+A #tiefling Ibex hunter in [[Camp Theod]].

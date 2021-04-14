@@ -1,0 +1,1 @@
+A spellcasting #drow who helped kill [[Edarin the Seer]].

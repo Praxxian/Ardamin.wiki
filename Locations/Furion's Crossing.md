@@ -1,0 +1,1 @@
+This town belongs to [[Dreminia]] and has a river to the east as a barrier against the [[Locations/Fallow Lands]]. It is at the west end of the [[Sylvan Road]]. Ferries transport passengers across the river.

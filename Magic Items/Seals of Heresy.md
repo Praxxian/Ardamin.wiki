@@ -1,0 +1,1 @@
+Magical artifacts created during [[King Toborg]]'s rebellion.

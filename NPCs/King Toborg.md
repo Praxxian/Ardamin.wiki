@@ -1,0 +1,1 @@
+A king who fought a rebellion against the [[Raeyan Empire]]. The fallout left only the kingdoms of [[Dreminia]] and [[Verlania]].
