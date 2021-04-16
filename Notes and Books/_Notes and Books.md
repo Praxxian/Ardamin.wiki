@@ -1,0 +1,2 @@
+- [[Bloody Note.md]]
+- [[Yalir's Note.md]]

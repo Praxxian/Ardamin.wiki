@@ -1,0 +1,1 @@
+A cleric of [[Mystra]] at [[Our Lady of Wonder]].

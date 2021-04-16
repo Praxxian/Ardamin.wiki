@@ -1,1 +1,1 @@
-Welcome to the Ardamin wiki!
+Welcome to the Ardamin wiki! To get started, check out the sidebars.
