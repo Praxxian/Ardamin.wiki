@@ -1,2 +1,0 @@
-- [[Seals of Heresy]]
-- [[Shield of Eadwild]]

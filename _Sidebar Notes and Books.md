@@ -1,2 +1,0 @@
-- [[Bloody Note]]
-- [[Yalir's Note]]
