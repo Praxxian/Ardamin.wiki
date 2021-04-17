@@ -1,6 +1,5 @@
-# Session 01
-## 2020-10-09
-## Summay
+# 2020-10-09
+# Summay
 - Begin in the town of [[Furion's Crossing]].
 - The party was invited to [[The Glass Dragon Tavern]] to meet [[Captain Eli Deuli]].
 - He has asked us to investigate roadside murders that happened in the [[Furion's Crossing Ruins]].
@@ -12,6 +11,6 @@
 	- The party finds a [[Bloody Note]] on [[Edarin the Seer]]'s corpse.
 	- [[Captain Eli Deuli]] did not recognize [[Edarin the Seer]].
 	- [[Albert Porter]] brings us a bottle of port in our suite at [[The Glass Dragon Tavern]].
-## Next Steps
+# Next Steps
 - Get gear.
 - Investigate the site of the robberies.

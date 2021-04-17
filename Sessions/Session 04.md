@@ -1,6 +1,5 @@
-# Session 04
-## 2020-11-10
-## Summay
+# 2020-11-10
+# Summay
 - [[Furion's Crossing]]
 	- The party takes [[Father Rain]] across [[Jonas]]' ferry.
 		- [[Jonas]] relays a message from [[Captain Eli Deuli]]: [[Mother Bonhuer]] of the [[House of Conspiracies]] will not inter [[Edarin the Seer]].
@@ -21,6 +20,6 @@
 		- Advises discretion with the [[Seals of Heresy]].
 - [[Elzaren]] goes to [[Hide and Seek]] to have studded leather armor fixed and tailored.
 - Town guards approach [[Church]] with word from [[Jonas]]: heavily armed [[Blackswords]] entered town with "smallfolk" ([[Goblins]]).
-## Next Steps
+# Next Steps
 - Tell [[Captain Eli Deuli]] about the armed men.
 - Dinner and a long rest.

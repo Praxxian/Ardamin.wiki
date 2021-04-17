@@ -14,7 +14,7 @@ Elzaren would not yet be known, but is outgoing enough to work with strangers.
 Escaping some heat from the earldom of [[Witpool]]. Pretending to be a mage previously employed by [[Earl Peter Hawkstone]] to see what good will he can generate to shield him.
 
 ### How did you come to the attention of the captain of the town watch, Eli Deuli? Why would he offer you a job?
-His false identity, [[Geron the Wizard]], caught his attention. His magic might be useful in solving the town's problems.
+His false identity, [[Geron Grunewald]], caught his attention. His magic might be useful in solving the town's problems.
 
 ### Do you have any rivals or close friends/allies?
 A wizard name [[Sigurd Bartosz]] was all but guaranteed a position as the tutor for the Earl's son. Elzaren got the job instead after a night of carousing with the Earl. After a few weeks, Sigurd eventually revealed the magic formulae in the student's notes were gibberish, and was able to divine that Elzaren was using a false identity. Elzaren was one step ahead and managed to leave town before his duplicity had been revealed at court, though. Sigurd had foolishly wanted to wait until daytime where the local nobility and knights would be present for maximum humiliation, but a serving girl keen on Elzaren had tipped him off that the notes were in Sigurd's possession.  

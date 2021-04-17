@@ -1,0 +1,1 @@
+The #eld king of [[Orrandor]].

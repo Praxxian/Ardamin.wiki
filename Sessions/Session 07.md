@@ -1,0 +1,58 @@
+# 2020-12-18
+# Summay
+- [[Furion's Crossing]]
+	- The party sells their loot.
+		- Sell the silver items for 35x5 GP.
+		- Sell the armor and weapons for 5x13 GP.
+		- [[Darius]] the mercenary offers a map of the area as well.
+	- The party learns [[Camp Theod]] is three days of travel by foot.
+	- The party collects their bounty from [[Captain Eli Deuli]] and learns some things.
+		- He seems to think the party has a history together.
+		- [[Obras the Flame-Wielder]] is waiting for us at [[Our Lady of Wonder]].
+		- The party collects the remaining 30GP.
+		- The party should warn [[Camp Theod]] about the [[Gnolls]].
+		- [[Gamblesons]] makes wagons.
+		- Eli can get us draft horses.
+		- [[Temple of the Blessed River]] is a nature temple in town.
+	- The party finds a bathhouse
+	- The party goes to the [[House of Conspiracies]] to drop off the urn.
+		- A priestess recognizes the urn as belonging to [[Indel Davencolt]].
+		- The mother of the local [[Baron Robert Davencolt]].
+		- She wanted her ashes scattered in the [[Orrandor]], the town of her birth.
+		- The party get directions to the baron's estate.
+	- The party go to [[Our Lady of Wonder]]
+		- [[Obras the Flame-Wielder]] is waiting for us. He seems to have heard of [[Geron Grunewald]].
+		- The party show him the [[Shield of Eadwild]].
+		- It is an artifact from [[King Toborg]]'s rebellion (400 years ago).
+		- The [[Sorceress of Wyrmstone]] found knowledge of a [[Dying God]].
+		- Opened a portal to the [[Dying God's Domain]].
+		- From there she siphoned magic and knowledge.
+		- [[King Toborg]] was defeated in his fortress, the [[Bastion of Dread]]
+		- 3 champions: [[Sir Peter Eadwild]], [[Baldune Gravehammer]], and [[Princess Tariel Erralei]]
+			- They captured the portal's energy and stored it in the [[Seals of Heresy]].
+				- [[Shield of Eadwild]]
+				- [[Helm of Gravehammer]] (Possibly worn by one of his sons)
+				- [[Tariel's Spear]]
+		- The [[Raeyan Empire]]'s mages were known as the [[Azure Ward]].
+		- This lore is not widely known
+		- He indicates [[Edarin the Seer]] knew more about us than the party know.
+		- He lays out 4 tomes
+			- [[The Onis of the Forest]]
+			- [[The Elves of the Hollow Mountain]]
+			- [[Great Bards of History Volume IV]]
+			- [[Gnome of Brass, Men of Metal]]
+		- Contacts in [[Witpool]] revealed [[Earl Peter Hawkstone]] tried to hire [[Blackswords]] to catch me, but they were hired to go after [[Edarin the Seer]].
+		- It's not clear if the [[Seals of Heresy]] can be destroyed or used to open and defeat whatever is beyond the portal.
+		- [[Obras the Flame-Wielder]] will look into why the [[Unkown Drow]] would be pursuing the seal.
+		- [[Obras the Flame-Wielder]] produces a signed and sealed note to grant us an audience. The party gives it to [[Cass]].
+		- Marks the [[Tower of Dramorn]] on our map.
+		- The party is getting some gold from him.
+# Next Steps
+-   Get money from [[Obras the Flame-Wielder]]'s bodyguard.
+-   Get info from [[Our Lady of Wonder]] on [[Gnolls]].
+-   Talk to [[Baron Robert Davencolt]].
+-   Supplies
+-   Studded leather
+-   Funeral for [[Edarin the Seer]].
+-   Travel to [[Camp Theod]].
+-   Check out the [[Tower of Dramorn]]?

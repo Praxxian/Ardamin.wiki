@@ -1,1 +1,1 @@
-A #woodelf #hunter #ranger.
+A #woodelf #hunter #ranger. He is searching for whoever is hunting Ibex around the [[Hollow Mountain]].

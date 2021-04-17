@@ -1,6 +1,5 @@
-# Session 02
-## 2020-10-16
-## Summay
+# 2020-10-16
+# Summay
 -  [[Furion's Crossing]]
 	-  [[The Glass Dragon Tavern]]
 		-  [[Church]] receives a vision of hell. He hears a voice say "He has returned, and [[The Hunger]] will consume the crossing."
@@ -26,7 +25,7 @@
 		-  Tracking south.
 		-  [[Church]] hars beings speaking something close to Abyssal on the ledge above.
 		-  The Party defeats the [[Gnolls]] and hyenas
-## Next Steps
+# Next Steps
 - Search the bodies.
 - Take evidence of the fight.
 - Address [[Church]] and [[Usunaar]]'s powers.

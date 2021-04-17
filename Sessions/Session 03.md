@@ -1,6 +1,5 @@
-# Session 03
-## 2020-10-30
-## Summay
+# 2020-10-30
+# Summay
 - [[Furion's Crossing Ruins]]
 	- [[Usunaar]] is making a map of our travels.
 	- [[Church]] recognizes the foes as [[Gnolls]].
@@ -26,7 +25,7 @@
 		- [[Elzaren]] takes ill-fitting studded leather armor.
 		- We head back to [[Furion's Crossing]] with [[Father Rain]] tied up.
 		- Clouds and thunder overhead. Dark clouds of black and green over the [[Sunrise Mountains]].
-## Next Steps
+# Next Steps
 - Take [[Father Rain]] to [[Captain Eli Deuli]].
 - Come back to clear the ruins near the [[Abandoned Alehouse]].
 - Investigate the north trail in the [[Furion's Crossing Ruins]].
