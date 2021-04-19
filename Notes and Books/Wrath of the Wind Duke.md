@@ -9,3 +9,7 @@ A tome from [[Our Lady of Wonder]]. [[Edarin the Seer]] used it to research [[Ca
 -   [[Amophor]] discovered the plot too late, but managed to curse his servants for their treachery.
 -   The [[Kenku]], stripped of their wings and voices, could neither return to the [[Plane of Air]] nor compel Kenk to grant them wishes.
 -   [[Kenk's vessel]] faded into obscurity as flocks stole it from one another until it's value and contents had become lost to time.
+
+---
+### References
+- [[Session 05]]

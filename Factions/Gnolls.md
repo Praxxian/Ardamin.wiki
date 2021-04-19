@@ -13,3 +13,13 @@ Research revealed
 	- Witherlings come from ritual sacrifice (multiple mean pack isn't doing so well)
 	- Small demons (mass of teeth, eyes, claws) and are even hungrier.
 - Rituals: blood sacrifice to transform a leader into a Fang of [[Yeenoghu]], which can turn hyenas into gnolls.
+
+---
+### References
+- [[Session 02]]
+- [[Session 03]]
+- [[Session 05]]
+- [[Session 06]]
+- [[Session 07]]
+- [[Session 08]]
+- [[Session 10]]

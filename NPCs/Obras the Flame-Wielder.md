@@ -3,3 +3,10 @@ A #human #wizard and royal advisor to [[King Tacitus Gilbard]]. Former rival to 
 - Dark robes.
 - Long black hair with grey streaks.
 - Mustache and beard.
+
+---
+### References
+- [[Session 04]]
+- [[Session 07]]
+- [[Session 09]]
+- [[Session 10]]

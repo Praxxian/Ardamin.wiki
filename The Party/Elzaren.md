@@ -28,3 +28,12 @@ His older brother [[Aldric]] is a priest like their father. He disapproves Elzar
 
 ### Does your character have any personal goals/quests?
 Elzaren does not like to stay in one place too long, and typically desires to share his ill gotten goods with the common folk to earn their admiration. Generally, he is just trying to avoid anyone he's crossed or setting down roots. He loves to learn stories, especially if they are magical or fantastical in nature so that he can embellish them and repeat them to crowds.
+
+---
+### References
+- [[Session 00]]
+- [[Session 02]]
+- [[Session 03]]
+- [[Session 04]]
+- [[Session 08]]
+- [[Session 09]]
