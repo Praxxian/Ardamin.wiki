@@ -3,3 +3,13 @@ Gnolls are offspring of the demon [[Yeenoghu]]. They are driven by hunger for th
 Their forces are comprised of Flinds, Gnolls, hyenas, and Witherlings (undead gnolls).
 
 When they kill something, the meat is tainted and can curse/infect someone with madness.
+
+Research revealed 
+- They attack weak targets
+- Care not for honor/glory
+- Leave no survivors
+- Only take spoils with a utilitarian purpose.
+- Creatures in the pack other than Gnolls/hyenas:
+	- Witherlings come from ritual sacrifice (multiple mean pack isn't doing so well)
+	- Small demons (mass of teeth, eyes, claws) and are even hungrier.
+- Rituals: blood sacrifice to transform a leader into a Fang of [[Yeenoghu]], which can turn hyenas into gnolls.

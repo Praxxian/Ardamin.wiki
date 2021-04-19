@@ -1,0 +1,1 @@
+Mayor of [[Furion's Crossing]]. Very rude to the party.

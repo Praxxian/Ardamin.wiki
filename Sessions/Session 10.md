@@ -1,0 +1,31 @@
+# 2021-01-29
+# Summay
+- [[Furion's Crossing]]
+	- We continue to interrogate the Mysterious Kenku.
+		- He was taking the [[Shield of Eadwild]] to the [[Tower of Dramorn]].
+		- He was going to meet [[Blackswords]].
+		- Indicates a crime group known as [[The Ship Bells]] was hired for the job.
+		- His name is [[Click-Clack]].
+	- [[Father Rain]] says [[Obras the Flame-Wielder]] questioned them and killed them immediately.
+		- [[Obras the Flame-Wielder]] asked about the drow and who hired them.
+		- The [[Goblins]] were picked up for reinforcements.
+- Back at [[Our Lady of Wonder]]
+	- The party updates [[Obras the Flame-Wielder]]
+	- He mentions that [[Lady Rhaziem the Spirit-Warden]]'s magical training and rise are relatively unknown.
+	- She left the church already.
+	- The Drow was named [[Cain]]. Not a [[Blacksword]], but was in charge of directing them.
+	- [[Goblins]] are at the [[Tower of Dramorn]].
+	- [[Legate Bayton]] is in charge of the [[Blackswords]] at the tower. He hired the [[Goblins]] due to something that spooked the troops. Maybe [[Gnolls]]?
+	- No sight of [[Lady Rhaziem the Spirit-Warden]] leaving town.
+	- The party stays the night at [[The Glass Dragon Tavern]].
+	- Back to [[Our Lady of Wonder]] to research [[Gnolls]].
+		- Tactics: they attack weak targets, no honor/glory, no survivors, and only take spoils with a utilitarian purpose.
+		- Creatures: undead gnolls come from ritual sacrifice (multiple mean pack isn't doing so well), small demons (mass of teeth, eyes, claws) and are even hungrier.
+		- Rituals: blood sacrifice to transform a leader into a Fang of Yeenoghu, which can turn hyenas into gnolls.
+		- They eat intelligent beings
+	- We go to [[Baron Robert Davencolt]]'s estate to get the horses and head out.
+- [[Sylvan Road]] to [[Camp Theod]]
+	- The party finds an [[Unknown Wood Elf]] on a wagon with a dead horse asking us to head back to town.
+	- After trading insults, they try to spring an attack.
+# Next Steps
+-  Survive!

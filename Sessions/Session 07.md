@@ -43,7 +43,7 @@
 			- [[Gnome of Brass, Men of Metal]]
 		- Contacts in [[Witpool]] revealed [[Earl Peter Hawkstone]] tried to hire [[Blackswords]] to catch me, but they were hired to go after [[Edarin the Seer]].
 		- It's not clear if the [[Seals of Heresy]] can be destroyed or used to open and defeat whatever is beyond the portal.
-		- [[Obras the Flame-Wielder]] will look into why the [[Unkown Drow]] would be pursuing the seal.
+		- [[Obras the Flame-Wielder]] will look into why the [[Cain]] would be pursuing the seal.
 		- [[Obras the Flame-Wielder]] produces a signed and sealed note to grant us an audience. The party gives it to [[Cass]].
 		- Marks the [[Tower of Dramorn]] on our map.
 		- The party is getting some gold from him.

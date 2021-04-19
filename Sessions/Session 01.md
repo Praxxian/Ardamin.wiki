@@ -6,7 +6,7 @@
 	- He offered 50 GP each.
 - [[Edarin the Seer]] appears out of a portal holding the [[Shield of Eadwild]].
 	- He says "The Seals are not safe!" (referring to the [[Seals of Heresy]])
-	- Two [[Blackswords]] mercenaries and the [[Unkown Drow]] follow him.
+	- Two [[Blackswords]] mercenaries and the [[Cain]] follow him.
 	- The party defeats the attackers.
 	- The party finds a [[Bloody Note]] on [[Edarin the Seer]]'s corpse.
 	- [[Captain Eli Deuli]] did not recognize [[Edarin the Seer]].
