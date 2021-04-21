@@ -3,7 +3,15 @@ A shield once belonging to [[Sir Peter Eadwild]], which became one of the [[Seal
 It has an aura of #abjuration magic.
 
 ---
-### References
+# References
+## Factions
+- [[Blackswords]]
+## NPCs
+- [[Click-Clack]]
+- [[Earl Peter Hawkstone]]
+- [[Edarin the Seer]]
+- [[Sir Peter Eadwild]]
+## Sessions
 - [[Session 01]]
 - [[Session 04]]
 - [[Session 05]]

@@ -1,5 +1,6 @@
 A leathworking shop in [[Furion's Crossing]]. Its proprietor is [[Adrina]].
 
 ---
-### References
+# References
+## Sessions
 - [[Session 04]]

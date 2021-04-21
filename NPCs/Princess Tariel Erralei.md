@@ -3,5 +3,8 @@ The (deceased?) Elven princess of Orrandor. She lead the Elvish forces at the [[
 Her father [[King Folas Erralei]] still rules [[Orrandor]].
 
 ---
-### References
+# References
+## Magic Items
+- [[Tariel's Spear]]
+## Sessions
 - [[Session 07]]

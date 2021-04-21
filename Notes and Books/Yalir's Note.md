@@ -3,5 +3,6 @@
 >Thank you Usunaar and Magfiel for your hospitality. If you ever need me, call 'Yalir, come down from the meadow, I want thee!' and I will assist you.
 
 ---
-### References
+# References
+## Sessions
 - [[Session 02]]

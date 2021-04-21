@@ -1,7 +1,8 @@
 A disheveled old #human the party found at the [[Abandoned Alehouse]]. He pretended to be a captive, but really was some sort of follower of the [[Gnolls]].
 
 ---
-### References
+# References
+## Sessions
 - [[Session 03]]
 - [[Session 04]]
 - [[Session 05]]

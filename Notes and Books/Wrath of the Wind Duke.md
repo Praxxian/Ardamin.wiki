@@ -11,5 +11,6 @@ A tome from [[Our Lady of Wonder]]. [[Edarin the Seer]] used it to research [[Ca
 -   [[Kenk's vessel]] faded into obscurity as flocks stole it from one another until it's value and contents had become lost to time.
 
 ---
-### References
+# References
+## Sessions
 - [[Session 05]]

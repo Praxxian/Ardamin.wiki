@@ -1,6 +1,7 @@
 A #tiefling Ibex hunter in [[Camp Theod]].
 
 ---
-### References
+# References
+## Sessions
 - [[Session 02]]
 - [[Session 12]]

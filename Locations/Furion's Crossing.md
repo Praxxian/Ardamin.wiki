@@ -3,7 +3,31 @@ A town in [[Eastern Dreminia]] and has a river to the east as a barrier against 
 The other side of the river are [[Furion's Crossing Ruins]] caused by a [[Wood Elves]] attack 40-50 years ago.
 
 ---
-### References
+# References
+## Factions
+- [[Goblins]]
+## Locations
+- [[Camp Theod]]
+- [[Davencolt Estate]]
+- [[Furion's Crossing Ruins]]
+- [[Gamblesons]]
+- [[Hide and Seek]]
+- [[House of Conspiracies]]
+- [[Inkwoods]]
+- [[Our Lady of Wonder]]
+- [[Sunrise Mountains]]
+- [[Sylvan Road]]
+- [[Temple of the Blessed River]]
+- [[The Glass Dragon Tavern]]
+## NPCs
+- [[Baron Robert Davencolt]]
+- [[Captain Eli Deuli]]
+- [[Earl Darcy Valan]]
+- [[Jonas]]
+- [[Lord Bertrand Godling]]
+- [[Mirophir]]
+- [[The Hunger]]
+## Sessions
 - [[Session 01]]
 - [[Session 02]]
 - [[Session 03]]
@@ -14,3 +38,5 @@ The other side of the river are [[Furion's Crossing Ruins]] caused by a [[Wood E
 - [[Session 09]]
 - [[Session 10]]
 - [[Session 12]]
+## The Party
+- [[Sir Henrik]]

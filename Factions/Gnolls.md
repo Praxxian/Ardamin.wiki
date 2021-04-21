@@ -15,7 +15,15 @@ Research revealed
 - Rituals: blood sacrifice to transform a leader into a Fang of [[Yeenoghu]], which can turn hyenas into gnolls.
 
 ---
-### References
+# References
+## Locations
+- [[Abandoned Alehouse]]
+## NPCs
+- [[Father Rain]]
+- [[Mirophir]]
+- [[Reecio]]
+- [[The Hunger]]
+## Sessions
 - [[Session 02]]
 - [[Session 03]]
 - [[Session 05]]

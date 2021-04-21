@@ -1,7 +1,13 @@
 A #woodelf #hunter #ranger. He is searching for whoever is hunting Ibex around the [[Hollow Mountain]].
 
 ---
-### References
+# References
+## Notes and Books
+- [[The Elves of the Hollow Mountain]]
+- [[Yalir's Note]]
+## NPCs
+- [[Yalir]]
+## Sessions
 - [[Session 00]]
 - [[Session 02]]
 - [[Session 05]]

@@ -7,5 +7,6 @@ While most records of Morning Sun were destroyed during the war and in the follo
 The chaos of war allowed Shivius to slip away with several specimens to his personal laboratory. No one knows his fate. Nothing indicates he ever emerged from his lair. As for the Warforged, most were destroyed in the war, leaving few scattered about the continent.
 
 ---
-### References
+# References
+## Sessions
 - [[Session 07]]

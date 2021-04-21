@@ -5,5 +5,6 @@ Unqua-Oron, or the [[Hollow Mountain]], was home to a civilization of [[Wood Elv
 Rare accounts from former Gatharam security forces say that not all the Elves had been enslaved by the Orcs or killed by Gatharam forces. Some scattered, and one notable group set off into those mines in search of something to reclaim their homeland.
 
 ---
-### References
+# References
+## Sessions
 - [[Session 07]]

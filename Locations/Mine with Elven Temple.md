@@ -5,6 +5,12 @@ Operations ceased when a magical explosion killed a miner. He had accidentally u
 The temple is the resting place of [[Zirris]]. It is infested with [[Kobolds]].
 
 ---
-### References
+# References
+## Factions
+- [[Kobolds]]
+## NPCs
+- [[Amim]]
+- [[Zirris]]
+## Sessions
 - [[Session 13]]
 - [[Session 14]]

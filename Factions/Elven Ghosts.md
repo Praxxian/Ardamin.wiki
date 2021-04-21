@@ -7,6 +7,9 @@ These pale green spectres haunt [[Camp Theod]].
 - The wail "Return to us the head of King [[Zirris]]".
 
 ---
-### References
+# References
+## NPCs
+- [[Zirris]]
+## Sessions
 - [[Session 12]]
 - [[Session 13]]

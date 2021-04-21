@@ -5,7 +5,13 @@ A mercenary band of ill repute. They operate out of a prestigious keep near [[Wi
 They consist primarily of martial fighters. They are not known for spellcasting.
 
 ---
-### References
+# References
+## Locations
+- [[Tower of Dramorn]]
+## NPCs
+- [[Earl Peter Hawkstone]]
+- [[Edarin the Seer]]
+## Sessions
 - [[Session 01]]
 - [[Session 04]]
 - [[Session 05]]

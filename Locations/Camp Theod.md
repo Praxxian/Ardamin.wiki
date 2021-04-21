@@ -5,7 +5,23 @@ It sits between hills and the [[Inkwoods]], just north of the [[Sylvan Road]]. I
 It is mostly comprised of tents with a few wood buildings but has a palisade.
 
 ---
-### References
+# References
+## Factions
+- [[Elven Ghosts]]
+- [[Shayford Mining Company]]
+## Locations
+- [[Hollow Mountain]]
+- [[Inkwoods]]
+- [[Mine with Elven Temple]]
+## Magic Items
+- [[Star Metal]]
+## NPCs
+- [[Amim]]
+- [[Earl Darcy Valan]]
+- [[Robert]]
+- [[Sir Aaron Colesmith]]
+- [[Zirris]]
+## Sessions
 - [[Session 02]]
 - [[Session 05]]
 - [[Session 07]]

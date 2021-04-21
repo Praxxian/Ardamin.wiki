@@ -1,7 +1,10 @@
 A #kenku #arcanetrickster #rogue.
 
 ---
-### References
+# References
+## Notes and Books
+- [[Wrath of the Wind Duke]]
+## Sessions
 - [[Session 00]]
 - [[Session 02]]
 - [[Session 03]]

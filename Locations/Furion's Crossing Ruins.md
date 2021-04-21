@@ -1,7 +1,11 @@
 Across the river from [[Furion's Crossing]] are ruins.
 
 ---
-### References
+# References
+## Locations
+- [[Abandoned Alehouse]]
+- [[Furion's Crossing]]
+## Sessions
 - [[Session 01]]
 - [[Session 02]]
 - [[Session 03]]

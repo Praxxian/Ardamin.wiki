@@ -1,5 +1,6 @@
 The squire for [[Sir Gilmont]].
 
 ---
-### References
+# References
+## Sessions
 - [[Session 08]]

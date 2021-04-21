@@ -3,9 +3,14 @@ A #warforged #fiend #warlock who has a pact with [[Asmodeus]]. He poses as a hum
 He resents human rule and has a pact to kill someone in power.
 
 ---
-### References
+# References
+## Notes and Books
+- [[Gnome of Brass, Men of Metal]]
+## Sessions
 - [[Session 00]]
 - [[Session 02]]
 - [[Session 03]]
 - [[Session 04]]
 - [[Session 09]]
+## The Party
+- [[Sir Henrik]]

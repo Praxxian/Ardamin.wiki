@@ -1,5 +1,8 @@
 A town in [[Orrandor]].
 
 ---
-### References
+# References
+## NPCs
+- [[Indel Davencolt]]
+## Sessions
 - [[Session 08]]

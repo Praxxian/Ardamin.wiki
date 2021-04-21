@@ -4,7 +4,14 @@ A #temple in [[Furion's Crossing]] that worships [[Mystra]].
 -  Also doubles as a library, staffed with clerics who function like researchers.
 
 ---
-### References
+# References
+## Notes and Books
+- [[Bloody Note]]
+- [[Wrath of the Wind Duke]]
+## NPCs
+- [[Sage Ceril Greenfield]]
+- [[Steward Lucas]]
+## Sessions
 - [[Session 02]]
 - [[Session 04]]
 - [[Session 05]]

@@ -1,7 +1,8 @@
 Captain of the town watch in [[Furion's Crossing]].
 
 ---
-### References
+# References
+## Sessions
 - [[Session 00]]
 - [[Session 01]]
 - [[Session 03]]

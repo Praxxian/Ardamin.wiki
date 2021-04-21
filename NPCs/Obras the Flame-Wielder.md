@@ -5,7 +5,12 @@ A #human #wizard and royal advisor to [[King Tacitus Gilbard]]. Former rival to 
 - Mustache and beard.
 
 ---
-### References
+# References
+## Notes and Books
+- [[Bloody Note]]
+## NPCs
+- [[Sir Gilmont]]
+## Sessions
 - [[Session 04]]
 - [[Session 07]]
 - [[Session 09]]

@@ -1,6 +1,7 @@
 A high ranking #human(?) official of the [[Shayford Mining Company]].
 
 ---
-### References
+# References
+## Sessions
 - [[Session 12]]
 - [[Session 13]]

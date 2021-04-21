@@ -5,5 +5,12 @@ Has animosity towards [[Elzaren]] for scamming him under the alias of [[Geron Gr
 He attempted to hire [[Blackswords]] to kill or capture [[Elzaren]], but they were hired by [[Cain]] to obtain the [[Shield of Eadwild]] from [[Edarin the Seer]].
 
 ---
-### References
+# References
+## Factions
+- [[Blackswords]]
+## Locations
+- [[Witpool]]
+## Sessions
 - [[Session 07]]
+## The Party
+- [[Elzaren]]

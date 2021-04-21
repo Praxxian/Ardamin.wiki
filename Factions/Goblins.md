@@ -1,7 +1,8 @@
 A group of #goblin mercenaries have been aiding the [[Blacksword]] in [[Furion's Crossing]] and the [[Tower of Dramorn]].
 
 ---
-### References
+# References
+## Sessions
 - [[Session 04]]
 - [[Session 05]]
 - [[Session 10]]

@@ -5,6 +5,9 @@ A #temple dedicated to the [[Raven Queen]] located in [[Furion's Crossing]].
 -  There is an inner temple for cremations and a public chapel.
 
 ---
-### References
+# References
+## NPCs
+- [[Mother Bonhuer]]
+## Sessions
 - [[Session 04]]
 - [[Session 07]]

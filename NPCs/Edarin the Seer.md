@@ -3,7 +3,24 @@ A #deceased #human #wizard. One of the world's foremost divination wizards. Form
 He was trained by a wizard named [[Dramorn]]. He used the [[Tower of Dramorn]] as a base of operations before the [[Blackswords]] and [[Cain]] killed him.
 
 ---
-### References
+# References
+## Factions
+- [[Blackswords]]
+## Locations
+- [[Tower of Dramorn]]
+## Notes and Books
+- [[Bloody Note]]
+- [[Gnome of Brass, Men of Metal]]
+- [[Great Bards of History Volume IV]]
+- [[The Elves of the Hollow Mountain]]
+- [[The Onis of the Forest]]
+- [[Wrath of the Wind Duke]]
+## NPCs
+- [[Cain]]
+- [[Earl Darcy Valan]]
+- [[Earl Peter Hawkstone]]
+- [[Obras the Flame-Wielder]]
+## Sessions
 - [[Session 01]]
 - [[Session 04]]
 - [[Session 07]]

@@ -1,7 +1,15 @@
 A #halfelfoni #paladin with the #oathofglory.
 
 ---
-### References
+# References
+## Magic Items
+- [[Star Metal]]
+## Notes and Books
+- [[The Onis of the Forest]]
+- [[Yalir's Note]]
+## NPCs
+- [[Yalir]]
+## Sessions
 - [[Session 00]]
 - [[Session 02]]
 - [[Session 03]]

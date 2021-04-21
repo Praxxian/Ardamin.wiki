@@ -1,5 +1,6 @@
 [[Baron Robert Davencolt]]'s estate in [[Furion's Crossing]].
 
 ---
-### References
+# References
+## Sessions
 - [[Session 08]]

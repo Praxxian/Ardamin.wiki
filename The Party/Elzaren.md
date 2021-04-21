@@ -30,7 +30,12 @@ His older brother [[Aldric]] is a priest like their father. He disapproves Elzar
 Elzaren does not like to stay in one place too long, and typically desires to share his ill gotten goods with the common folk to earn their admiration. Generally, he is just trying to avoid anyone he's crossed or setting down roots. He loves to learn stories, especially if they are magical or fantastical in nature so that he can embellish them and repeat them to crowds.
 
 ---
-### References
+# References
+## Notes and Books
+- [[Great Bards of History Volume IV]]
+## NPCs
+- [[Earl Peter Hawkstone]]
+## Sessions
 - [[Session 00]]
 - [[Session 02]]
 - [[Session 03]]
@@ -40,3 +45,5 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 - [[Session 12]]
 - [[Session 13]]
 - [[Session 14]]
+## The Party
+- [[Geron Grunewald]]

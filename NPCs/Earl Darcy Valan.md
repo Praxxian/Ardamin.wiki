@@ -5,6 +5,9 @@ He resides in [[Camp Theod]]. On the way to [[Edarin the Seer]]'s funeral, he wa
 Hawks and five-pointed stars are the insignia of the Earl.
 
 ---
-### References
+# References
+## NPCs
+- [[Sir Aaron Colesmith]]
+## Sessions
 - [[Session 09]]
 - [[Session 12]]
