@@ -37,3 +37,6 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 - [[Session 04]]
 - [[Session 08]]
 - [[Session 09]]
+- [[Session 12]]
+- [[Session 13]]
+- [[Session 14]]

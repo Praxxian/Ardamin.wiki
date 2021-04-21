@@ -1,6 +1,6 @@
 A mercenary band of ill repute. They operate out of a prestigious keep near [[Witpool]]. They are known for having a tattoo on the back of their neck: a black sword in a circle.
 
-[[Earl Peter Hawkstone]] allows them to operate out of there for some reason.
+[[Earl Peter Hawkstone]] allows them to operate out of there for some reason. He tried to hire them to kill [[Geron Grunewald]], but they were already hired to kill [[Edarin the Seer]] and obtain the [[Shield of Eadwild]].
 
 They consist primarily of martial fighters. They are not known for spellcasting.
 
@@ -11,3 +11,4 @@ They consist primarily of martial fighters. They are not known for spellcasting.
 - [[Session 05]]
 - [[Session 07]]
 - [[Session 10]]
+- [[Session 12]]

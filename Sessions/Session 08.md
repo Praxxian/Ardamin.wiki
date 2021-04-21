@@ -17,4 +17,4 @@
 	- The party gains 50 XP (total of 858 XP).
 # Next Steps
 -   2 downtime days waiting for the funeral.
--   [[Ames]] has secured the suite at [[The Glass Dragon Tavern]], so we stay in normal rooms.
+-   [[Squire Ames]] has secured the suite at [[The Glass Dragon Tavern]], so we stay in normal rooms.

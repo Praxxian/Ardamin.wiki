@@ -1,5 +1,6 @@
-The squire for [[Sir Gilmont]].
+A high ranking #human(?) official of the [[Shayford Mining Company]].
 
 ---
 ### References
-- [[Session 08]]
+- [[Session 12]]
+- [[Session 13]]

@@ -12,3 +12,4 @@ A #temple in [[Furion's Crossing]] that worships [[Mystra]].
 - [[Session 08]]
 - [[Session 09]]
 - [[Session 10]]
+- [[Session 12]]

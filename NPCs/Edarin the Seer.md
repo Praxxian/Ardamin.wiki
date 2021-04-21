@@ -8,3 +8,4 @@ He was trained by a wizard named [[Dramorn]]. He used the [[Tower of Dramorn]] a
 - [[Session 04]]
 - [[Session 07]]
 - [[Session 08]]
+- [[Session 12]]

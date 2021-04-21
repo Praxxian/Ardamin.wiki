@@ -23,3 +23,4 @@ Research revealed
 - [[Session 07]]
 - [[Session 08]]
 - [[Session 10]]
+- [[Session 12]]
