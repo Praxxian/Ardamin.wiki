@@ -1,4 +1,4 @@
-The #deceased silver dragon king of the Elves of the [[Fallow Lands]]. His remains are interred in the [[Mine with Elven Temple]].
+The #deceased silver dragon king of the Elves of the [[Fallow Lands]]. His remains are interred in the [[Mine with Zirris' Tomb]].
 
 His skull is missing, and [[Elven Ghosts]] have been haunting [[Camp Theod]] to demand its return.
 
@@ -6,8 +6,12 @@ His skull is missing, and [[Elven Ghosts]] have been haunting [[Camp Theod]] to 
 # References
 ## Factions
 - [[Elven Ghosts]]
-- [[Kobolds]]
+- [[Zosso Kobolds]]
 ## Locations
-- [[Mine with Elven Temple]]
+- [[Mine with Zirris' Tomb]]
+## Notes and Books
+- [[King Zirris' Obituary]]
+## NPCs
+- [[Chief Zosso]]
 ## Sessions
-- [[Session 14]]
+- [[Session 15]]

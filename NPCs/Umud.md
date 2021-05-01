@@ -5,3 +5,4 @@ The #human(?) foreman of the [[Shayford Mining Company]].
 ## Sessions
 - [[Session 12]]
 - [[Session 13]]
+- [[Session 16]]

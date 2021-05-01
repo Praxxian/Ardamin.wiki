@@ -12,3 +12,5 @@ A #kenku #arcanetrickster #rogue.
 - [[Session 05]]
 - [[Session 07]]
 - [[Session 09]]
+- [[Session 15]]
+- [[Session 16]]

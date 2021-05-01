@@ -33,6 +33,7 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 # References
 ## Notes and Books
 - [[Great Bards of History Volume IV]]
+- [[King Zirris' Obituary]]
 ## NPCs
 - [[Earl Peter Hawkstone]]
 ## Sessions
@@ -45,5 +46,7 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 - [[Session 12]]
 - [[Session 13]]
 - [[Session 14]]
+- [[Session 15]]
+- [[Session 16]]
 ## The Party
 - [[Geron Grunewald]]

@@ -12,7 +12,7 @@ It is mostly comprised of tents with a few wood buildings but has a palisade.
 ## Locations
 - [[Hollow Mountain]]
 - [[Inkwoods]]
-- [[Mine with Elven Temple]]
+- [[Mine with Zirris' Tomb]]
 ## Magic Items
 - [[Star Metal]]
 ## NPCs
@@ -29,3 +29,4 @@ It is mostly comprised of tents with a few wood buildings but has a palisade.
 - [[Session 11]]
 - [[Session 12]]
 - [[Session 13]]
+- [[Session 16]]

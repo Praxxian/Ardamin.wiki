@@ -20,15 +20,15 @@
 		- "Star Metal" is an old term.
 	- The party gets a ten foot pole and a lantern.
 	- The party heads to bed in their tent near the barracks.
-- [[Mine with Elven Temple]]
+- [[Mine with Zirris' Tomb]]
 	- The party finds a dwarf named [[Amim]], who is frustrated after losing his lucky card deck: red and gold filigree.
 	- The party pries down the boards in the back, and there is #evocation magic lining the room and cavern.
 	- There is a carved black stone room. Elven statues and another breach.
-	- The party hears the sound of footprints, as if from unseen creatures. We hear a discussion in an unknown language. We are attacked by 4 [[Kobolds]].
+	- The party hears the sound of footprints, as if from unseen creatures. We hear a discussion in an unknown language. We are attacked by 4 [[Zosso Kobolds]].
 	- They run into a tunnel as the party tries to stop them.
 	- Platform in the room has a giant dug hole, leading to a dragon skeleton.
 	- Kobolds: "We are doing nothing but appeasing our god!"
 	- [[Usunaar]] gets knocked into a waste pit.
 		- When he tries to intimidate them, they respond "He's no use to us now, protect the nest brothers!"
 # Next Steps
--  Deal with the [[Kobolds]].
+-  Deal with the [[Zosso Kobolds]].

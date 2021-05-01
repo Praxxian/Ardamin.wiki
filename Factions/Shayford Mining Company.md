@@ -4,12 +4,15 @@ An outfit from [[Dreminia]] that operates out of [[Camp Theod]] mining for [[Sta
 # References
 ## Locations
 - [[Camp Theod]]
-- [[Mine with Elven Temple]]
+- [[Mine with Zirris' Tomb]]
 ## Magic Items
 - [[Star Metal]]
 ## NPCs
-- [[Ames]]
+- [[Ames (Shayford)]]
+- [[Felrun]]
 - [[Umud]]
+- [[Zix]]
 ## Sessions
 - [[Session 12]]
 - [[Session 14]]
+- [[Session 15]]
