@@ -33,7 +33,7 @@
 		- Coach is not viable in the swamp.
 		- Might need antitoxin.
 		- The party discusses scouting out the [[Tower of Dramorn]].
-			- There is a possible plan to trick the [[Blacksword]] force into meeting with [[Cass]] disguised as [[Click-Clack]] if needed.
+			- There is a possible plan to trick the [[Blackswords]] into meeting with [[Cass]] disguised as [[Click-Clack]] if needed.
 	- Going to see [[Father Cyne]] about antitoxin.
 		- He is digging up a coffin, but it is just filled with rocks.
 		- It was a placeholder for a dead miner, which was created to obfuscate that miners were going missing, not just dying in accidents.
@@ -57,3 +57,8 @@
 	- [[Church]] goes to the tent to wait out the day.
 # Next Steps
 - Head to the [[Gloommire]] the next morning
+
+---
+# References
+## Ardamin.wiki
+- [[Home]]

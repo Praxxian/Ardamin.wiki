@@ -30,8 +30,3 @@
 # Next Steps
 - Resume negotiations.
 - Next day: head to [[Gloommire]] for [[Scale Stool]].
-
----
-# References
-## Ardamin.wiki
-- [[Home]]

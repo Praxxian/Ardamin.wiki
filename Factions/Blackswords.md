@@ -6,6 +6,8 @@ They consist primarily of martial fighters. They are not known for spellcasting.
 
 ---
 # References
+## Factions
+- [[Goblins]]
 ## Locations
 - [[Tower of Dramorn]]
 ## NPCs
@@ -18,3 +20,4 @@ They consist primarily of martial fighters. They are not known for spellcasting.
 - [[Session 07]]
 - [[Session 10]]
 - [[Session 12]]
+- [[Session 17]]
