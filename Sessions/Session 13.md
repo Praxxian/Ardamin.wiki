@@ -2,7 +2,7 @@
 # Summay
 - [[Camp Theod]]
 	- The party heads into the mining HQ to talk to [[Umud]]. Some of the [[Elven Ghosts]] disappear, but some linger.
-	- [[Ames]] seems nervous for onlookers.
+	- [[Ames (Shayford)]] seems nervous for onlookers.
 	- [[Umud]] says they found something, but instructed his miners to leave it.
 		- Miners breached a wall, something killed a man, and they boarded up the wall.
 		- Corpse had strange burns that left trails and branches (electricity).

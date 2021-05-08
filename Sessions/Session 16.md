@@ -1,4 +1,4 @@
-# 2021-04-23
+# 2021-04-30
 # Summay
 - [[Mine with Zirris' Tomb]]
 	- The party fights [[Chief Zosso]] with [[Zix]] and [[Sneg]].
@@ -30,3 +30,8 @@
 # Next Steps
 - Resume negotiations.
 - Next day: head to [[Gloommire]] for [[Scale Stool]].
+
+---
+# References
+## Ardamin.wiki
+- [[Home]]

@@ -39,8 +39,3 @@
 - Fight [[Chief Zosso]] and install [[Zix]] as chief.
 - Return [[Zirris]]'s skull to his tomb.
 - Broker a deal with [[Shayford Mining Company]].
-
----
-# References
-## Ardamin.wiki
-- [[Home]]

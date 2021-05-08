@@ -19,3 +19,4 @@ The temple is the resting place of [[Zirris]]. It is infested with [[Zosso Kobol
 - [[Session 14]]
 - [[Session 15]]
 - [[Session 16]]
+- [[Session 17]]

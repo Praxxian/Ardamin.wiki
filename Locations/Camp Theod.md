@@ -10,6 +10,7 @@ It is mostly comprised of tents with a few wood buildings but has a palisade.
 - [[Elven Ghosts]]
 - [[Shayford Mining Company]]
 ## Locations
+- [[Gloommire]]
 - [[Hollow Mountain]]
 - [[Inkwoods]]
 - [[Mine with Zirris' Tomb]]
@@ -18,6 +19,7 @@ It is mostly comprised of tents with a few wood buildings but has a palisade.
 ## NPCs
 - [[Amim]]
 - [[Earl Darcy Valan]]
+- [[Father Cyne]]
 - [[Robert]]
 - [[Sir Aaron Colesmith]]
 - [[Zirris]]
@@ -30,3 +32,4 @@ It is mostly comprised of tents with a few wood buildings but has a palisade.
 - [[Session 12]]
 - [[Session 13]]
 - [[Session 16]]
+- [[Session 17]]

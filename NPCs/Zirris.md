@@ -15,3 +15,4 @@ His skull is missing, and [[Elven Ghosts]] have been haunting [[Camp Theod]] to 
 - [[Chief Zosso]]
 ## Sessions
 - [[Session 15]]
+- [[Session 17]]

@@ -1,0 +1,9 @@
+Swamps located in the [[Fallow Lands]], south of [[Camp Theod]].
+
+---
+# References
+## Locations
+- [[Tower of Dramorn]]
+## Sessions
+- [[Session 16]]
+- [[Session 17]]

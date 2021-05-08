@@ -7,6 +7,7 @@ Wild, untamed lands between civilizations. They can have intelligent creatures, 
 ## Locations
 - [[Fey Forest]]
 - [[Furion's Crossing]]
+- [[Gloommire]]
 - [[Hollow Mountain]]
 - [[Inkwoods]]
 - [[Sunrise Mountains]]

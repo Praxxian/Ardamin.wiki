@@ -9,6 +9,7 @@ Hawks and five-pointed stars are the insignia of the Earl.
 ## Magic Items
 - [[Scale Stool]]
 ## NPCs
+- [[Father Cyne]]
 - [[Sir Aaron Colesmith]]
 ## Sessions
 - [[Session 09]]

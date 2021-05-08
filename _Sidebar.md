@@ -25,6 +25,7 @@
 - [[Furion's Crossing Ruins]]
 - [[Furion's Crossing]]
 - [[Gamblesons]]
+- [[Gloommire]]
 - [[Hide and Seek]]
 - [[Hollow Mountain]]
 - [[House of Conspiracies]]
@@ -40,6 +41,7 @@
 - [[Tower of Dramorn]]
 - [[Witpool]]
 # Magic Items
+- [[Charm of Nightguard]]
 - [[Helm of Gravehammer]]
 - [[Scale Stool]]
 - [[Seals of Heresy]]
@@ -67,6 +69,7 @@
 - [[Earl Darcy Valan]]
 - [[Earl Peter Hawkstone]]
 - [[Edarin the Seer]]
+- [[Father Cyne]]
 - [[Father Rain]]
 - [[Felrun]]
 - [[Indel Davencolt]]
@@ -113,6 +116,7 @@
 - [[Session 14]]
 - [[Session 15]]
 - [[Session 16]]
+- [[Session 17]]
 # The Party
 - [[Cass]]
 - [[Church]]

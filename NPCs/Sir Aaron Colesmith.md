@@ -5,3 +5,4 @@ A lord of [[Eastern Dreminia]] and acting in [[Earl Darcy Valan]]'s place at [[C
 ## Sessions
 - [[Session 12]]
 - [[Session 16]]
+- [[Session 17]]
