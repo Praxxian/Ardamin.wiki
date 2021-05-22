@@ -117,11 +117,12 @@
 - [[Session 15]]
 - [[Session 16]]
 - [[Session 17]]
+- [[Session 18]]
 # The Party
 - [[Cass]]
 - [[Church]]
 - [[Elzaren]]
 - [[Geron Grunewald]]
-- [[Magfiel]]
+- [[Magfeel]]
 - [[Sir Henrik]]
 - [[Usunaar]]

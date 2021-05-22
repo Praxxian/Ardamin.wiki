@@ -8,7 +8,7 @@
 - [[Davencolt Estate]]
 	- The party meets [[Baron Robert Davencolt]].
 	- [[Elzaren]] uses his real name.
-	- [[Magfiel]] impresses him by killing a rat.
+	- [[Magfeel]] impresses him by killing a rat.
 	- [[Indel Davencolt]] wanted to be burried at [[Nanel]].
 	- [[Baron Robert Davencolt]] will pay us 10 GP each.
 	- [[Usunaar]] mentions he is from the [[Fey Forest]], where the party might be able to scatter her ashes in a portal to the [[Feywild]].

@@ -2,12 +2,12 @@
 # Summay
 - [[Mine with Zirris' Tomb]]
 	- Outside the mine
-		- [[Cass]] and [[Magfiel]] play cards with the kobolds
+		- [[Cass]] and [[Magfeel]] play cards with the kobolds
 		- Cards match [[Amim]]'s cards' description and have lewd Dwarf ladies on them.
-		-  [[Magfiel]] tries to up the ante to win the card deck.
+		-  [[Magfeel]] tries to up the ante to win the card deck.
 		- They are not doing well.
 		- [[Cass]] offers money for them, but fails negotiating, driving the price up.
-		- [[Cass]] steals them via Mage Hand with [[Magfiel]] providing a distraction.
+		- [[Cass]] steals them via Mage Hand with [[Magfeel]] providing a distraction.
 	- Inside the mine
 		- [[Zix]] wants something for [[Star Metal]].
 		- Based on [[Usunaar]]'s observations, [[Elzaren]] advises offering a lower than fair amount, but in copper pieces so the offer seems better.
@@ -48,7 +48,7 @@
 		- Tells him the party is leaving tomorrow for the [[Gloommire]].
 		- Scouts have not returned in expected time.
 		- [[Sir Aaron Colesmith]] wants to patch up holes in the wall and erect a tower on the north side of camp. He needs more lumber, though, but the [[Inkwoods]] are too dangerous.
-	- [[Magfiel]] goes for a walk outside of camp.
+	- [[Magfeel]] goes for a walk outside of camp.
 		- Two red glowing eyes are watching him from high in the canopy.
 		- A raspy woman's voice asks him to join them.
 		- He asks it to come out, but it receeds into the woods.
@@ -57,8 +57,3 @@
 	- [[Church]] goes to the tent to wait out the day.
 # Next Steps
 - Head to the [[Gloommire]] the next morning
-
----
-# References
-## Ardamin.wiki
-- [[Home]]

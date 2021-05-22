@@ -4,15 +4,15 @@
 	-  [[The Glass Dragon Tavern]]
 		-  [[Church]] receives a vision of hell. He hears a voice say "He has returned, and [[The Hunger]] will consume the crossing."
 		-  [[Elzaren]] cleans the [[Bloody Note]] to learn the meeting location is [[Our Lady of Wonder]].
-	-  On the outskirts of town, [[Magfiel]] and [[Usunaar]] set up camp.
-		-  [[Magfiel]] is OK with [[Usunaar]]'s half-Oni form.
+	-  On the outskirts of town, [[Magfeel]] and [[Usunaar]] set up camp.
+		-  [[Magfeel]] is OK with [[Usunaar]]'s half-Oni form.
 		-  [[Yalir]] approaches them, and they offer him a spot by the fire.
 		-  In the morning, half their rations are gone, but are left with [[Yalir's Note]].
 		-  They forage for food.
 	-  [[Cass]] buys manacles.
 	-  [[Usunaar]] trades a longbow for cartographer's tools.
 	-  [[Elzaren]] bought a healer's kit after failing to convince the shopkeep it was for his sick child.
-	-  [[Magfiel]] finds a red #dragonborn who is selling ibex horns he bought from [[Robert]] in [[Camp Theod]].
+	-  [[Magfeel]] finds a red #dragonborn who is selling ibex horns he bought from [[Robert]] in [[Camp Theod]].
 		-  [[Cass]] steals his bullseye lantern.
 	-  Crossing
 		-  [[Jonas]] mentions that heavily armed men came into town 2 nights ago.

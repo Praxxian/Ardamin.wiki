@@ -1,4 +1,4 @@
-A peculiar old #gnome(?) who enjoyed [[Usunaar]] and [[Magfiel]]'s campsite hospitality.
+A peculiar old #gnome(?) who enjoyed [[Usunaar]] and [[Magfeel]]'s campsite hospitality.
 
 ---
 # References

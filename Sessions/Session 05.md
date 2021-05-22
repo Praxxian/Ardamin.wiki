@@ -17,7 +17,7 @@
 	- [[Usunaar]] determines that this place was used to raise the [[Gnolls]]' Witherlings.
 	- The party clean up the runes.
 	- The ruins were once a temple for [[Silvanus]]. There is a twin temple ([[Temple of the Blessed River]]?) in [[Furion's Crossing]].
-	- [[Magfiel]] determines the [[Gnolls]] went south.
+	- [[Magfeel]] determines the [[Gnolls]] went south.
 - [[Furion's Crossing Ruins]]
 	- The party picks up the trail north.
 	- There is a small building with bandits that do not want to talk.

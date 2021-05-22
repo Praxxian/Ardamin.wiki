@@ -33,3 +33,4 @@ It is mostly comprised of tents with a few wood buildings but has a palisade.
 - [[Session 13]]
 - [[Session 16]]
 - [[Session 17]]
+- [[Session 18]]

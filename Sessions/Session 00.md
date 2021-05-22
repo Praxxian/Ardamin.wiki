@@ -10,7 +10,7 @@
 	- [[Church]]
 	- [[Cass]]
 	- [[Usunaar]]
-	- [[Magfiel]]
+	- [[Magfeel]]
 	- [[Elzaren]]
 # Next Steps
 - Meet [[Captain Eli Deuli]] to discuss a job.

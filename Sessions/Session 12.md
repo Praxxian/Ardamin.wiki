@@ -31,13 +31,13 @@
 	- A young man [[Hamut]] approaches us asks if [[Umud]] sent the party because there's trouble at the mines. Men going missing or dead. Equipment missing. [[Umud]] is keeping a lid on it. Men are being visited in the night by apparitions asking them to "give something back". One of the shafts has been closed.
 - Trading Stalls
 	- The party goes to find [[Robert]] the tiefling. He sells Ibex pelts and horns.
-	- [[Magfiel]] decides not to attack him after a coin toss and lengthy conversation about Ibex.
+	- [[Magfeel]] decides not to attack him after a coin toss and lengthy conversation about Ibex.
 - Tavern Tent
 	- [[Elzaren]] buys a round for ~20 dudes
 	- A wind blows out the bar tent light
 	- Seems to be some sort of discord
 	- [[Elven Ghosts]] surround the camp, repeating "Return to us the head of King Zirris".
-	- [[Magfiel]] senses the presence of undead, but it stops where the mines are.
+	- [[Magfeel]] senses the presence of undead, but it stops where the mines are.
 	- [[Usunaar]] senses something desecrated in the [[Shayford Mining Company]] building. [[Ames]] doesn't want him in there.
 	- [[Umud]] wants to talk to us about the haunting.
 # Next Steps

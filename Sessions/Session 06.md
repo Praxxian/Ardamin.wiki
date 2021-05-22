@@ -9,7 +9,7 @@
 		- [[Reecio]] keeps a giant snake
 		- We will let him go for info.
 		- They get across using a board from the other side. The rope is a trap.
-	- We kill the bandits and [[Magfiel]] charms the giant snake.
+	- We kill the bandits and [[Magfeel]] charms the giant snake.
 	- Loot from the hideout
 		- Fancy Urn of green and gold (the remains of [[Baron Robert Davencolt]]'s mother)
 		- 50 ft hemp rope
