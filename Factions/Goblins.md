@@ -7,3 +7,4 @@ A group of #goblin mercenaries have been aiding the [[Blackswords]] in [[Furion'
 - [[Session 05]]
 - [[Session 10]]
 - [[Session 12]]
+- [[Session 19]]
