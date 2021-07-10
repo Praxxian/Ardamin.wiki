@@ -39,5 +39,6 @@ The other side of the river are [[Furion's Crossing Ruins]] caused by a [[Wood E
 - [[Session 10]]
 - [[Session 12]]
 - [[Session 19]]
+- [[Session 20]]
 ## The Party
 - [[Sir Henrik]]

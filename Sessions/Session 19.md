@@ -13,12 +13,7 @@
 	- A Halfling woman and man look beat up: [[Landa]] and [[Neals]].
 	- They are surrounded by [[Goblins]] on wargs with some sort of leader.
 	- The party scares them off through [[Elzaren]]'s lying, [[Church]]'s illusionary sound of drums, and [[Usunaar]] riding down the path towards them.
-	- The halflings were on their way to [[Furion's Crossing]].
+	- The halflings were on their way to [[Camp Theod]] from [[Furion's Crossing]].
 # Next Steps
 - Speak with [[Landa]] and [[Neals]].
 - Continue to the [[Gloommire]] to find the cure for [[Earl Darcy Valan]].
-
----
-# References
-## Ardamin.wiki
-- [[Home]]

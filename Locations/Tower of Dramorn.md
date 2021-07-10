@@ -12,3 +12,4 @@ A tower located in the [[Gloommire]]. It was created by [[Dramorn]] and later oc
 - [[Session 07]]
 - [[Session 10]]
 - [[Session 17]]
+- [[Session 20]]
