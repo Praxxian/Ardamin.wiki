@@ -20,6 +20,8 @@ It is mostly comprised of tents with a few wood buildings but has a palisade.
 - [[Amim]]
 - [[Earl Darcy Valan]]
 - [[Father Cyne]]
+- [[Landa]]
+- [[Neals]]
 - [[Robert]]
 - [[Sir Aaron Colesmith]]
 - [[Zirris]]

@@ -13,6 +13,7 @@ They consist primarily of martial fighters. They are not known for spellcasting.
 ## NPCs
 - [[Earl Peter Hawkstone]]
 - [[Endarin the Seer]]
+- [[Legate Bayton]]
 ## Sessions
 - [[Session 01]]
 - [[Session 04]]

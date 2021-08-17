@@ -24,8 +24,11 @@ The other side of the river are [[Furion's Crossing Ruins]] caused by a [[Wood E
 - [[Captain Eli Deuli]]
 - [[Earl Darcy Valan]]
 - [[Jonas]]
+- [[Landa]]
+- [[Legate Bayton]]
 - [[Lord Bertrand Godling]]
 - [[Mirophir]]
+- [[Neals]]
 - [[The Hunger]]
 ## Sessions
 - [[Session 01]]

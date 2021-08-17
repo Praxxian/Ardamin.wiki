@@ -10,6 +10,7 @@ A worn sandstone tower, perched upon one of the few stretches of solid land.
 - [[Bloody Note]]
 ## NPCs
 - [[Endarin the Seer]]
+- [[Legate Bayton]]
 ## Sessions
 - [[Session 07]]
 - [[Session 10]]

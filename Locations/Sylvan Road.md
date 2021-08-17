@@ -9,7 +9,9 @@ A major road that connects [[Furion's Crossing]] and [[Old Shore]].
 - [[Hollow Mountain]]
 - [[Inkwoods]]
 ## NPCs
+- [[Landa]]
 - [[Mirophir]]
+- [[Neals]]
 - [[Unknown Wood Elf]]
 ## Sessions
 - [[Session 10]]

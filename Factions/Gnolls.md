@@ -18,6 +18,7 @@ Research revealed
 # References
 ## Locations
 - [[Abandoned Alehouse]]
+- [[Broken Spire]]
 ## NPCs
 - [[Father Rain]]
 - [[Mirophir]]

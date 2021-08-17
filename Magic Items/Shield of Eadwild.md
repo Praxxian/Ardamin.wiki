@@ -10,6 +10,7 @@ It has an aura of #abjuration magic.
 - [[Click-Clack]]
 - [[Earl Peter Hawkstone]]
 - [[Endarin the Seer]]
+- [[Legate Bayton]]
 - [[Sir Peter Eadwild]]
 ## Sessions
 - [[Session 01]]
