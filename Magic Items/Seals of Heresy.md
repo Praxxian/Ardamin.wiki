@@ -10,7 +10,7 @@ It is not clear if the [[Seals of Heresy]] can be destroyed or used to open and 
 - [[Tariel's Spear]]
 ## NPCs
 - [[Baldune Gravehammer]]
-- [[Edarin the Seer]]
+- [[Endarin the Seer]]
 - [[Obras the Flame-Wielder]]
 - [[Princess Tariel Erralei]]
 - [[Sir Peter Eadwild]]

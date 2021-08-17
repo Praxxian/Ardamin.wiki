@@ -9,7 +9,7 @@ It has an aura of #abjuration magic.
 ## NPCs
 - [[Click-Clack]]
 - [[Earl Peter Hawkstone]]
-- [[Edarin the Seer]]
+- [[Endarin the Seer]]
 - [[Sir Peter Eadwild]]
 ## Sessions
 - [[Session 01]]

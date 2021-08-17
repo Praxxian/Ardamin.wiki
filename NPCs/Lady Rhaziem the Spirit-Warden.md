@@ -7,3 +7,4 @@ A #human woman with auburn hair. Spellcaster and royal advisor to [[King Marx Bl
 ## Sessions
 - [[Session 09]]
 - [[Session 10]]
+- [[Session 22]]

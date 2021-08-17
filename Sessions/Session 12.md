@@ -17,7 +17,7 @@
 		- [[Wood Elves]] attack on the road and [[Mirophir]] aiding the [[Gnolls]]
 	- [[Wood Elves]] of the [[Inkwoods]] have had animosity towards [[Furion's Crossing]] since they razed it 40-50 years ago.
 		- They were allied with [[Goliaths]] and that relationship turned sour.
-	- [[Sir Aaron Colesmith]] knew [[Edarin the Seer]] as a hermit who came to town occasionally.
+	- [[Sir Aaron Colesmith]] knew [[Endarin the Seer]] as a hermit who came to town occasionally.
 	- The party has in-out privileges in the camp.
 	- The party shows [[Sir Aaron Colesmith]] where the [[Gnolls]] are on our map.
 	- There is a ruined tower there where they might be: the [[Broken Spire]].

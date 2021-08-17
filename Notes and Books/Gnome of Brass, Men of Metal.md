@@ -1,4 +1,4 @@
-A tome used by [[Edarin the Seer]] to research [[Church]].
+A tome used by [[Endarin the Seer]] to research [[Church]].
 
 [[Shivius Brasscog]] was a renown artificer of his time. At the height of his fame, he was considered quite old for even a gnome, and it is unclear what he may have contributed to the forging of magic items in his early years. He was recruited for the [[Morning Sun]], the name at the time for the development of the Warforged. This made him the only member of the project who was not recruited from the Emperor’s own [[Azure Ward]]. The first generation of Warforged were crude constructs, fit only to guard war camps or relieve tired soldiers on watch.
 

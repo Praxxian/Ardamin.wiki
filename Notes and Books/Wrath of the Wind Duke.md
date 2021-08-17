@@ -1,4 +1,4 @@
-A tome from [[Our Lady of Wonder]]. [[Edarin the Seer]] used it to research [[Cass]].
+A tome from [[Our Lady of Wonder]]. [[Endarin the Seer]] used it to research [[Cass]].
 
 -   The realm of [[Aaqa]] on the [[Elemental Plane of Air]]was home to the [[Vaati]].     
 -   The Vaati were ruled by 7 [[Wind Dukes]] who spread order throughout the planes until The [[Queen of Chaos]] waged her war against them.

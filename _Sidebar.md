@@ -68,7 +68,7 @@
 - [[Click-Clack]]
 - [[Earl Darcy Valan]]
 - [[Earl Peter Hawkstone]]
-- [[Edarin the Seer]]
+- [[Endarin the Seer]]
 - [[Father Cyne]]
 - [[Father Rain]]
 - [[Felrun]]
@@ -120,6 +120,8 @@
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
+- [[Session 21]]
+- [[Session 22]]
 # The Party
 - [[Cass]]
 - [[Church]]

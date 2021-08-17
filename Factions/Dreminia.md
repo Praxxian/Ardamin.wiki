@@ -11,6 +11,6 @@ A human kingdom in [[Kalas]] near [[Fallow Lands]].
 - [[Witpool]]
 ## NPCs
 - [[Earl Peter Hawkstone]]
-- [[Edarin the Seer]]
+- [[Endarin the Seer]]
 - [[King Tacitus Gilbard]]
 - [[King Toborg]]

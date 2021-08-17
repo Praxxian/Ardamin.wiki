@@ -1,0 +1,37 @@
+# 2021-08-06
+# Summary
+- A couple of miles away from the [[Tower of Dramorn]].
+- The party moves at a careful pace to avoid hazards.
+- The party comes across a fallen dead log, humming with dangerous insects, but manages to avoid it.
+- The base of the tower has several black tents and encampments.
+- [[Cass]] stealths ahead to find a patrol we can capture and interrogate.
+- One of the camps has a wooden pen.
+- Four [[Blackswords]] mercs leave the camp. [[Cass]] continues to track them, avoiding detection.
+- The party captures a [[Blackswords]] merc.
+	- She mentions a man named [[Almak]], one of the men in town.
+	- The camp contains the [[Legate]], half dozen men, half dozen goblin.
+	- Sent to kill a wizard and recover something.
+	- Ordered to wait for delivery.
+	- Employers sent a mage with them, but she doesn't know their identities.
+	- The tower has treasure, but also traps. Some of the mercs have been studying the works up there.
+	- The wood pen holds 2 worgs for the goblins, one more in the tower.
+	- After delivery, the employer was supposed to arrive to retrieve: possibly as soon as this evening.
+- The party leaves the [[Blackswords]] merc tied up.
+	- Remove her weapons.
+	- The other mercs have 18 SP, 18 GP, 15 SP, crude local map (indicating [[Goblins]] to the east at the [[Forest Ruins]]).
+- The plan
+	- Present Cass as the Kenku thief.
+	- Say that the party broke him out of prison and brought him here for payment.
+- Entering camp
+	- We meet a dwarf [[Blackswords]] 
+	- Inside the tower, there is indeed a Worg and a [[Fat Snub-nosed Goblin]]
+	- Alcove containing a wooden box.
+		- Enscription above in Elvish "My allies heed the call, and I will know them by their deeds."
+		- 4 small holes with enscriptions:
+			- ![[Pasted image 20210806205930.png]]
+	- Top floor
+		- The [[Legate]] expects the [[Lady Rhaziem the Spirit-Warden]] here within a day.
+		- The party tells him that they sprung [[Click-Clack]] (actually [[Cass]]) from [[Furion's Crossing]], getting loss due to bad directions.
+		- The [[Legate]] seems to be remotely contacted, informing us that the [[Lady Rhaziem the Spirit-Warden]] is soon to arrive.
+# Next Steps
+- Plan some sort of move before [[Lady Rhaziem the Spirit-Warden]] arrives.
