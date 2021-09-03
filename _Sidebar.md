@@ -53,6 +53,7 @@
 - [[Tariel's Spear]]
 # Notes and Books
 - [[Bloody Note]]
+- [[Dramorn's Encyclopedia Magicka]]
 - [[Gnome of Brass, Men of Metal]]
 - [[Great Bards of History Volume IV]]
 - [[King Zirris' Obituary]]
@@ -128,6 +129,7 @@
 - [[Session 20]]
 - [[Session 21]]
 - [[Session 22]]
+- [[Session 23]]
 # The Party
 - [[Cass]]
 - [[Church]]

@@ -4,6 +4,8 @@ He was trained by a wizard named [[Dramorn]]. He used the [[Tower of Dramorn]] a
 
 ---
 # References
+## Ardamin.wiki
+- [[Dramorn]]
 ## Factions
 - [[Blackswords]]
 ## Locations

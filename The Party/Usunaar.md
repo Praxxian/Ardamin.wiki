@@ -23,3 +23,4 @@ A #halfelfoni #paladin with the #oathofglory.
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
+- [[Session 23]]
