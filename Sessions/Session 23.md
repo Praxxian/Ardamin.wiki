@@ -12,9 +12,9 @@
 		- Jar with [[Scale Stool]]
 		- Locked footlocker
 	- Altar box holds several vials
-		- **A finger bone and black feather** 
+		- **A finger bone and black feather**
 		- Fish Scales and a shark tooth 
-		- **Lock of silver hair in a spider clip **
+		- **Lock of silver hair in a spider clip**
 		- Tuft of thick white fur and a large fang 
 		- **Shed snake skin**
 		- Clutch of spider eggs

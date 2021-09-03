@@ -70,6 +70,7 @@
 - [[Captain Eli Deuli]]
 - [[Chief Zosso]]
 - [[Click-Clack]]
+- [[Dramorn]]
 - [[Earl Darcy Valan]]
 - [[Earl Peter Hawkstone]]
 - [[Endarin the Seer]]

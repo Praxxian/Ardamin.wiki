@@ -4,8 +4,6 @@ He was trained by a wizard named [[Dramorn]]. He used the [[Tower of Dramorn]] a
 
 ---
 # References
-## Ardamin.wiki
-- [[Dramorn]]
 ## Factions
 - [[Blackswords]]
 ## Locations
@@ -19,6 +17,7 @@ He was trained by a wizard named [[Dramorn]]. He used the [[Tower of Dramorn]] a
 - [[Wrath of the Wind Duke]]
 ## NPCs
 - [[Cain]]
+- [[Dramorn]]
 - [[Earl Darcy Valan]]
 - [[Earl Peter Hawkstone]]
 - [[Obras the Flame-Wielder]]
