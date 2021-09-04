@@ -20,7 +20,7 @@
 		- Clutch of spider eggs
 		- Insect shell husks
 		- **Canine Fang and primitive arrow head**
-		- A transulecent door in the alcove appears!
+		- A translucent door in the alcove appears!
 
 # Next Steps
 - Puzzle Doorway

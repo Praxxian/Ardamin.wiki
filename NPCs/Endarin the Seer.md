@@ -12,6 +12,7 @@ He was trained by a wizard named [[Dramorn]]. He used the [[Tower of Dramorn]] a
 - [[Bloody Note]]
 - [[Gnome of Brass, Men of Metal]]
 - [[Great Bards of History Volume IV]]
+- [[Note from Endarin's Study]]
 - [[The Elves of the Hollow Mountain]]
 - [[The Onis of the Forest]]
 - [[Wrath of the Wind Duke]]
@@ -27,3 +28,4 @@ He was trained by a wizard named [[Dramorn]]. He used the [[Tower of Dramorn]] a
 - [[Session 07]]
 - [[Session 08]]
 - [[Session 12]]
+- [[Session 24]]

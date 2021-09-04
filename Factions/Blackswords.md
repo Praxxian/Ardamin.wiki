@@ -24,3 +24,4 @@ They consist primarily of martial fighters. They are not known for spellcasting.
 - [[Session 17]]
 - [[Session 22]]
 - [[Session 23]]
+- [[Session 24]]

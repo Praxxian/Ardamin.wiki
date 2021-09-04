@@ -4,6 +4,8 @@ An Elvish realm in [[Kalas]].
 # References
 ## Locations
 - [[Nanel]]
+## Notes and Books
+- [[Note from Endarin's Study]]
 ## NPCs
 - [[Baron Robert Davencolt]]
 - [[King Folas Erralei]]

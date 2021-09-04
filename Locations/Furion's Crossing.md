@@ -19,6 +19,7 @@ The other side of the river are [[Furion's Crossing Ruins]] caused by a [[Wood E
 - [[Sylvan Road]]
 - [[Temple of the Blessed River]]
 - [[The Glass Dragon Tavern]]
+- [[The Painted Church]]
 ## NPCs
 - [[Baron Robert Davencolt]]
 - [[Captain Eli Deuli]]

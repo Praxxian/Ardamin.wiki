@@ -2,6 +2,8 @@ A shield once belonging to [[Sir Peter Eadwild]], which became one of the [[Seal
 
 It has an aura of #abjuration magic.
 
+It was not able to pass into [[Endarin's Study]], an extradimensional space.
+
 ---
 # References
 ## Factions
@@ -19,3 +21,4 @@ It has an aura of #abjuration magic.
 - [[Session 07]]
 - [[Session 09]]
 - [[Session 10]]
+- [[Session 24]]

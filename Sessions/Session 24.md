@@ -1,0 +1,37 @@
+# 2021-09-03
+# Summary
+- [[Tower of Dramorn]]
+	- A translucent door in the alcove appears.
+	- [[Scelturog]] arrives and sees one of the [[Goblins]] looking over the body of the [[Blackswords]] merc [[Usunaar]] threw from the tower.
+		- It warns him of the peril inside the tower.
+		- He kills the Goblin before he can flee with the loot from the corpse and then cooks it.
+	- The party goes down to meet him and they agree to let him travel with them.
+	- The party approaches the translucent doorway. It leads to a small study in some sort of extradimensional space.
+- [[Endarin's Study]]
+	- As [[Usunaar]] tries to enter, it is as if it is warded against the [[Shield of Eadwild]].
+		- [[Elzaren]] suspects it might be a feature of the shield itself.
+	- In the middle is a stand.
+	- A [[Note from Endarin's Study]]
+	- A smashed Atlas: There is a pin stuck in a southern desert region, east of [[Verlania]].
+	- An overturned brass brazer.
+		- Underneath is a small, red [[Pseudodragon]] with a leather collar and a key to [[Endarin's Spellbook]].
+		- [[Scelturog]] gives it some cooked Goblin to befriend it and it gives us the key.
+		- [[Church]] takes the brazer
+	- Inside the desk, [[Scelturog]] finds pieces of parchment for a potion of water breathing potion. It is given to [[Usunaar]].
+	- One of the rooms looks like a type of dungeon.
+		- There is a gargoylelike creature name [[Focul]] rummaging through bones.
+		- The Psuedodragon indicates "Scavenger"
+		- [[Focul]] seems to want bones, especially skulls, to read.
+		- The party bars the door using the desk to deal with him later.
+	- Another room leads to a shallow pool water.
+		- Water comes from some statue heads.
+		- A Water Weird attacks, and is defeated.
+		- There is a magic fountain as well.
+			- [[Elzaren]], [[Cass]], and [[Scelturog]] drink and becomes afraid of water.
+			- [[Usunaar]] drinks and a water creature appears, but is not hostile.
+			- [[Usunaar]] fills a vial of the enchanted fountain water.		
+- XP: 148 (2870 to 3018)
+# Next Steps
+- Address the water creature.
+- Find [[Endarin the Seer]]'s spellbook.
+- Explore the rest of [[Endarin's Study]]

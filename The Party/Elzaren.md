@@ -52,5 +52,6 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
+- [[Session 24]]
 ## The Party
 - [[Geron Grunewald]]

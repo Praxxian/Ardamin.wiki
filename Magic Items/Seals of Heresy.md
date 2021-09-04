@@ -8,6 +8,8 @@ It is not clear if the [[Seals of Heresy]] can be destroyed or used to open and 
 - [[Helm of Gravehammer]]
 - [[Shield of Eadwild]]
 - [[Tariel's Spear]]
+## Notes and Books
+- [[Note from Endarin's Study]]
 ## NPCs
 - [[Baldune Gravehammer]]
 - [[Endarin the Seer]]

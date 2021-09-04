@@ -16,5 +16,6 @@ He resents human rule and has a pact to kill someone in power.
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
+- [[Session 24]]
 ## The Party
 - [[Sir Henrik]]
