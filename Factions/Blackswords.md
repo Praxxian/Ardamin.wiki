@@ -3,25 +3,3 @@ A mercenary band of ill repute. They operate out of a prestigious keep near [[Wi
 [[Earl Peter Hawkstone]] allows them to operate out of there for some reason. He tried to hire them to kill [[Geron Grunewald]], but they were already hired to kill [[Endarin the Seer]] and obtain the [[Shield of Eadwild]].
 
 They consist primarily of martial fighters. They are not known for spellcasting.
-
----
-# References
-## Factions
-- [[Goblins]]
-## Locations
-- [[Tower of Dramorn]]
-## NPCs
-- [[Earl Peter Hawkstone]]
-- [[Endarin the Seer]]
-- [[Legate Bayton]]
-## Sessions
-- [[Session 01]]
-- [[Session 04]]
-- [[Session 05]]
-- [[Session 07]]
-- [[Session 10]]
-- [[Session 12]]
-- [[Session 17]]
-- [[Session 22]]
-- [[Session 23]]
-- [[Session 24]]

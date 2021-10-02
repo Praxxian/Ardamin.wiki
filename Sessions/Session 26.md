@@ -1,0 +1,36 @@
+# 2021-09-10
+# Summary
+- [[Endarin's Alcove]]
+	- XP last session: 90 XP (3018 to 3108)
+	- [[Scelturog]] is watching the shield.
+	- [[Focul]] continues to rummage through bones. He seems to channel information from a skull he uncovers.
+		- "That wretched [[Githyanki]] will pay!"
+		- He disappears.
+	- Room with a desk and open cage.
+		- Fiendish statues on each side.
+		- Chest with a painted symbol of a key on a red diamond.
+		- Church compells [[Vano]] to reveal this was his room.
+		- [[Elzaren]] tries to unlock with the key from the [[Pseudodragon]], but the party is attacked by mimics
+		- 180 XP (3108 to 3288)
+		- 11GP 10SP
+		- 20 SP
+		- [[Elzaren]] looks at [[Church]]'s leg injury to find a mixture of metal and wood instead. [[Elzaren]] mistakes these for prosthetics.
+	- Short Rest
+		- The prism found in the lab is revealed to be a Gem of Brightness.
+	- [[Vano]] claims [[Endarin's Spellbook]] was left in the study, but something inside the alcove may have taken it.
+	- Trying to open a door leads to both being magically locked. [[Cass]] picks the lock.
+	- [[Vano]] warns us that he trashed a lot of Dramorn's curios and collections.
+	- A pressure plate sets off a poisonous gas trap, filling the room.
+	- The party flees and goes around a different way.
+	- The other hallway fills with grasping hands of stone and restrain [[Elzaren]]. The [[Water Elemental]] breaks him free.
+	- Room with lava pits
+		- Large crystaline structure with shadowy creature inside. Its profile looks like a robed figure with pointed hat.
+		- Some sort of large mechanism, unburned and undamaged. The pieces seems to phase in and out of this plane and rearrange themselves.
+		- Stone and metal fixture covered in arcane runes with a visible teal aura. Steam or smoke leaks from it.
+		- A table with burnt manuscripts.
+		- A small study
+			- Wood display case with shattered glass and a kite shield.
+			- A creature of shadows atacks! It wears a tome strapped to it with leather.
+			- The central crystal is revealed to be an illusion covering an already shattered crytal.
+# Next Steps
+- Fight the shadow creature

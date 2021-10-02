@@ -8,10 +8,3 @@ The blood smear was later cleaned to read
 >Our Lady of Wonder.
 
 The author is [[Obras the Flame-Wielder]] who planned to meet [[Endarin the Seer]] at [[Our Lady of Wonder]]. It references the [[Tower of Dramorn]] and [[King Toborg]].
-
----
-# References
-## Sessions
-- [[Session 01]]
-- [[Session 02]]
-- [[Session 04]]

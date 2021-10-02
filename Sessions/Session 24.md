@@ -7,7 +7,7 @@
 		- He kills the Goblin before he can flee with the loot from the corpse and then cooks it.
 	- The party goes down to meet him and they agree to let him travel with them.
 	- The party approaches the translucent doorway. It leads to a small study in some sort of extradimensional space.
-- [[Endarin's Study]]
+- [[Endarin's Alcove]]
 	- As [[Usunaar]] tries to enter, it is as if it is warded against the [[Shield of Eadwild]].
 		- [[Elzaren]] suspects it might be a feature of the shield itself.
 	- In the middle is a stand.
@@ -28,10 +28,10 @@
 		- A Water Weird attacks, and is defeated.
 		- There is a magic fountain as well.
 			- [[Elzaren]], [[Cass]], and [[Scelturog]] drink and becomes afraid of water.
-			- [[Usunaar]] drinks and a water creature appears, but is not hostile.
+			- [[Usunaar]] drinks and a [[Water Elemental]] appears, but is not hostile.
 			- [[Usunaar]] fills a vial of the enchanted fountain water.		
 - XP: 148 (2870 to 3018)
 # Next Steps
 - Address the water creature.
 - Find [[Endarin the Seer]]'s spellbook.
-- Explore the rest of [[Endarin's Study]]
+- Explore the rest of [[Endarin's Alcove]]
