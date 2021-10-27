@@ -1,6 +1,39 @@
 # 2021-10-01
 # Summary
-- [[Endarin's Alcove]]
-	- 
+- [[Edarin's Alcove]]
+	- The party fights [[Shade Edarin]].
+	- During the fight fight, the stone structure shoots an arc of energy towards it.
+	- [[Shade Endarin]] uses the material tome to cast spells.
+	- After it is defeated, [[Church]] recovers the tome from the bonfire he created to destroy the Shade.
+	- It opens with the key from the [[Pseudodragon]].
+		- Inside is a scrap of paper similar to the [[Note from Edarin's Study]].
+		- "Steal yourself and know that above all else the sorrow for what is to come."
+		- [[Elzaren]] finds the spellbook explains a little the mechanical device in the room. It allows the tower to move its location.
+		- The stone rune structure is the [[Forge]] referenced in [[Dramorn's Ruined Notes]].
+	- The kite shield has a green dragon with green leaves. A +1 shield.
+	- A chest containing
+		- 1500 cp, 1000 sp, 90 gp
+		- 300 CP, 200 SP, 18 GP each (5-way split)
+	- Additional loot
+		- Polished Stone Jar (25 gp)
+		- Carved Wooden Rod (25 gp)
+		- Iron Armlet (25 gp, [[Scelturog]])
+		- Iron Candlesticks (25 gp)
+		- Brooch ([[Elzaren]])
+		- Circlet ([[Elzaren]])
+		- Wand ([[Church]])
+		- Spell Scroll of Locate Object
+		- 170 XP each (to 3458)
+	- [[Elzaren]] warns the dragon about the fake Deva and to lure intruders to the poison trap.
+- [[Tower of Dramorn]]
+	-  [[Usunaar]] grabs the vials to shut the doorway to [[Edarin's Alcove]].
+	-  The [[Goblins]] (3 atop worgs) return with [[Adow]] (the [[Blackswords]] merc we tied up). Atto is still manacled.
+	-  It is almost sundown.
+	-  The party attempts to scare the goblins off after failing to untether the horses in time, but the [[Fat Snub-nosed Goblin]] does not give in.
+	-  The party kills the [[Goblins]] with [[Adow]]'s help.
+		-  Loot: 40 SP (8 SP each), 9 GP (18 SP each)
+		-  130 XP each (to 3588)
+	-  They stashed [[Legate Bayton]]'s body out in the swamp.
+	-  In the distance, hoofbeats approach.
 # Next Steps
-- 
+- Get the fuck out of here.

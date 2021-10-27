@@ -1,3 +1,22 @@
 Magical artifacts created during [[King Toborg]]'s rebellion 400 years ago.
 
 It is not clear if the [[Seals of Heresy]] can be destroyed or used to open and defeat whatever is beyond the portal to the [[Dying God's Domain]].
+
+---
+# References
+## Sessions
+- [[Session 01]]
+- [[Session 07]]
+- [[Session 04]]
+## Notes and Books
+- [[Note from Edarin's Study]]
+## NPCs
+- [[Obras the Flame-Wielder]]
+- [[Edarin the Seer]]
+- [[Sir Peter Eadwild]]
+- [[Baldune Gravehammer]]
+- [[Princess Tariel Erralei]]
+## Magic Items
+- [[Shield of Eadwild]]
+- [[Tariel's Spear]]
+- [[Helm of Gravehammer]]

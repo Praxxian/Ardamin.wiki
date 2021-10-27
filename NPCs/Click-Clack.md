@@ -1,1 +1,9 @@
 A #kenku thief hired as part of the gang the [[The Ship Bells]] by [[Lady Rhaziem the Spirit-Warden]] to steal the [[Shield of Eadwild]] from the party.
+
+---
+# References
+## Sessions
+- [[Session 22]]
+- [[Session 10]]
+- [[Session 09]]
+- [[Session 17]]

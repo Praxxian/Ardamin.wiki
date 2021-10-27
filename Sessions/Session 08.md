@@ -4,7 +4,7 @@
 	- The party obtains travel funds from [[Sir Gilmont]]: 35 GP 15 SP.
 	- The party asks [[Scribe Julia]] to obtain research on [[Gnolls]].
 		- [[Sage Ceril Greenfield]] must approve demon-related subjects.
-		- [[Elzaren]] agrees to obtain [[Endarin the Seer]]'s spellbook for [[Sage Ceril Greenfield]] in return.
+		- [[Elzaren]] agrees to obtain [[Edarin the Seer]]'s spellbook for [[Sage Ceril Greenfield]] in return.
 - [[Davencolt Estate]]
 	- The party meets [[Baron Robert Davencolt]].
 	- [[Elzaren]] uses his real name.

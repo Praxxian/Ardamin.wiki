@@ -1,6 +1,6 @@
 # 2021-09-10
 # Summary
-- [[Endarin's Alcove]]
+- [[Edarin's Alcove]]
 	- The [[Water Elemental]] does not understand our languages, but seems protective of [[Usunaar]].
 	- It still seems impossible to bring the [[Shield of Eadwild]] into the room.
 	- There is a lever that allows the door to the alcove disappear.
@@ -16,14 +16,14 @@
 		- There is a case with an Abjuration spell scroll the creature claims can release.
 		- There is a [[Nothic]] in the adjoining room, behind a portculis.
 		- [[Usunaar]] sends his loyal [[Water Elemental]] after it.
-		- [[Usunaar]] finds the [[Nothic's Scroll]]
+		- [[Usunaar]] finds the [[Dramorn's Ruined Notes]]
 		- All signs point to the [[Nothic]] having been [[Dramorn]].
 		- Loot: ink, parchment (4), greater healing potion, 9GP.
 		- Loot: 5 PP, large prism
 	- [[Vano]] warns us of a dangerous shadow creature ahead.
 	- [[Elzaren]] asks [[Usunaar]] to wait a bit before freeing the [[Disguised Fiend]], who seems to have charmed him.
-	- [[Focul]] reveals that [[Dramorn]] would bring him corpses to get information.
-	- [[Focul]] kept journals of the dead he spoke to.
+	- [[Focal]] reveals that [[Dramorn]] would bring him corpses to get information.
+	- [[Focal]] kept journals of the dead he spoke to.
 		- There is a vibrational frequency to the [[City of Sigil]].
 # Next Steps
 - 

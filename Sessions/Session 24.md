@@ -7,11 +7,11 @@
 		- He kills the Goblin before he can flee with the loot from the corpse and then cooks it.
 	- The party goes down to meet him and they agree to let him travel with them.
 	- The party approaches the translucent doorway. It leads to a small study in some sort of extradimensional space.
-- [[Endarin's Alcove]]
+- [[Edarin's Alcove]]
 	- As [[Usunaar]] tries to enter, it is as if it is warded against the [[Shield of Eadwild]].
 		- [[Elzaren]] suspects it might be a feature of the shield itself.
 	- In the middle is a stand.
-	- A [[Note from Endarin's Study]]
+	- A [[Note from Edarin's Study]]
 	- A smashed Atlas: There is a pin stuck in a southern desert region, east of [[Verlania]].
 	- An overturned brass brazer.
 		- Underneath is a small, red [[Pseudodragon]] with a leather collar and a key to [[Endarin's Spellbook]].
@@ -19,9 +19,9 @@
 		- [[Church]] takes the brazer
 	- Inside the desk, [[Scelturog]] finds pieces of parchment for a potion of water breathing potion. It is given to [[Usunaar]].
 	- One of the rooms looks like a type of dungeon.
-		- There is a gargoylelike creature name [[Focul]] rummaging through bones.
+		- There is a gargoylelike creature name [[Focal]] rummaging through bones.
 		- The Psuedodragon indicates "Scavenger"
-		- [[Focul]] seems to want bones, especially skulls, to read.
+		- [[Focal]] seems to want bones, especially skulls, to read.
 		- The party bars the door using the desk to deal with him later.
 	- Another room leads to a shallow pool water.
 		- Water comes from some statue heads.
@@ -33,5 +33,5 @@
 - XP: 148 (2870 to 3018)
 # Next Steps
 - Address the water creature.
-- Find [[Endarin the Seer]]'s spellbook.
-- Explore the rest of [[Endarin's Alcove]]
+- Find [[Edarin the Seer]]'s spellbook.
+- Explore the rest of [[Edarin's Alcove]]

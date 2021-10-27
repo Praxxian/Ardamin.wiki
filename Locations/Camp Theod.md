@@ -3,3 +3,38 @@ A fort in [[Eastern Dreminia]]. Its primary purpose is to secure the operations 
 It sits between hills and the [[Inkwoods]], just north of the [[Sylvan Road]]. It is about halfway between [[Furion's Crossing]] and the [[Hollow Mountain]].
 
 It is mostly comprised of tents with a few wood buildings but has a palisade.
+
+---
+# References
+## Sessions
+- [[Session 07]]
+- [[Session 12]]
+- [[Session 11]]
+- [[Session 10]]
+- [[Session 13]]
+- [[Session 16]]
+- [[Session 02]]
+- [[Session 05]]
+- [[Session 17]]
+- [[Session 18]]
+- [[Session 19]]
+- [[Session 20]]
+## Factions
+- [[Elven Ghosts]]
+- [[Shayford Mining Company]]
+## Locations
+- [[Hollow Mountain]]
+- [[Inkwoods]]
+- [[Mine with Zirris' Tomb]]
+- [[Gloommire]]
+## NPCs
+- [[Landa]]
+- [[Neals]]
+- [[Earl Darcy Valan]]
+- [[Robert]]
+- [[Sir Aaron Colesmith]]
+- [[Zirris]]
+- [[Amim]]
+- [[Father Cyne]]
+## Magic Items
+- [[Star Metal]]

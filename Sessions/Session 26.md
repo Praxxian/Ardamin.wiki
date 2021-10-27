@@ -1,9 +1,9 @@
 # 2021-09-10
 # Summary
-- [[Endarin's Alcove]]
+- [[Edarin's Alcove]]
 	- XP last session: 90 XP (3018 to 3108)
 	- [[Scelturog]] is watching the shield.
-	- [[Focul]] continues to rummage through bones. He seems to channel information from a skull he uncovers.
+	- [[Focal]] continues to rummage through bones. He seems to channel information from a skull he uncovers.
 		- "That wretched [[Githyanki]] will pay!"
 		- He disappears.
 	- Room with a desk and open cage.

@@ -35,13 +35,13 @@
 				- [[Tariel's Spear]]
 		- The [[Raeyan Empire]]'s mages were known as the [[Azure Ward]].
 		- This lore is not widely known
-		- He indicates [[Endarin the Seer]] knew more about us than the party know.
+		- He indicates [[Edarin the Seer]] knew more about us than the party know.
 		- He lays out 4 tomes
 			- [[The Onis of the Forest]]
 			- [[The Elves of the Hollow Mountain]]
 			- [[Great Bards of History Volume IV]]
 			- [[Gnome of Brass, Men of Metal]]
-		- Contacts in [[Witpool]] revealed [[Earl Peter Hawkstone]] tried to hire [[Blackswords]] to catch me, but they were hired to go after [[Endarin the Seer]].
+		- Contacts in [[Witpool]] revealed [[Earl Peter Hawkstone]] tried to hire [[Blackswords]] to catch me, but they were hired to go after [[Edarin the Seer]].
 		- It's not clear if the [[Seals of Heresy]] can be destroyed or used to open and defeat whatever is beyond the portal.
 		- [[Obras the Flame-Wielder]] will look into why the [[Cain]] would be pursuing the seal.
 		- [[Obras the Flame-Wielder]] produces a signed and sealed note to grant us an audience. The party gives it to [[Cass]].
@@ -53,6 +53,6 @@
 -   Talk to [[Baron Robert Davencolt]].
 -   Supplies
 -   Studded leather
--   Funeral for [[Endarin the Seer]].
+-   Funeral for [[Edarin the Seer]].
 -   Travel to [[Camp Theod]].
 -   Check out the [[Tower of Dramorn]]?

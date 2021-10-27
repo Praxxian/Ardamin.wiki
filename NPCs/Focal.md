@@ -1,0 +1,14 @@
+Once a prisoner in [[Edarin's Alcove]]. [[Dramorn]] was his captor. He is a gargoyle-like creature that collects bones: Berbalang. He seems to be able to read them. What he learns from bones, especially skulls, nourishes him.
+
+Berbalangs are natives of the [[Astral Plane]] and prefer to speak to the dead, including channeling spirits and compelling them to speak. They hoard secrets. They like to record knowledge on bones.
+
+---
+# References
+## Sessions
+- [[Session 26]]
+- [[Session 25]]
+- [[Session 24]]
+## Locations
+- [[Edarin's Alcove]]
+## Notes and Books
+- [[Dramorn's Ruined Notes]]

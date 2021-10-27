@@ -1,1 +1,17 @@
 A group of #goblin mercenaries have been aiding the [[Blackswords]] in [[Furion's Crossing]] and the [[Tower of Dramorn]].
+
+---
+# References
+## Sessions
+- [[Session 22]]
+- [[Session 27]]
+- [[Session 04]]
+- [[Session 12]]
+- [[Session 24]]
+- [[Session 10]]
+- [[Session 05]]
+- [[Session 19]]
+## Locations
+- [[Forest Ruins]]
+## NPCs
+- [[Legate Bayton]]
