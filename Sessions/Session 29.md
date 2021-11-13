@@ -2,14 +2,14 @@
 > These notes were found in discarded pants found in a bath house.
 
 - [[Camp Theod]]
-	- Outside the gates a post was put up with the body of a scout fastened to the top.  
-	- On the ground a dead body peppered with arrows.  
-	- Volley of arrows lands in front of the party  
-		- They try to engage  
-		- MORE arrows, this time at them  
-	- The party gallops for the gates and makes it inside
+	- Outside the gates a post was put up with the body of a scout fastened to the top.
+	- On the ground a dead camp soldier peppered with arrows.
+	- Volley of arrows lands in front of the party.
+		- They try to engage.
+		- MORE arrows, this time at them.
+	- The party gallops for the gates and makes it inside.
 	- [[Sir Aaron Colesmith]] says [[Obras the Flame-Wielder]] got [[Earl Peter Hawkstone]] to ride out with troops to secure [[Furion's Crossing]].
-		- His scouts say [[Gnolls]] are fanning out in large numbers in the southern [[Inkwoods]]  
+		- His scouts say [[Gnolls]] are fanning out in large numbers in the southern [[Inkwoods]] 
 	- [[Usunaar]] helps [[Father Cyne]] with a drought for [[Earl Darcy Valan]] using the [[Scale Stool]].
 	- A [[Goliath]] arrived at camp, injured and with info on [[Mirophir]]  
 		- [[Xamal]] is the last of his clan after [[Mirophir]] turned the [[Namarro'dar ]] against his people  

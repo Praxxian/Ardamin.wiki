@@ -9,6 +9,7 @@ A group of #woodelf from the [[Inkwoods]] and/or the [[Hollow Mountain]] has bee
 - [[Session 16]]
 - [[Session 17]]
 - [[Session 12]]
+- [[Session 30]]
 ## NPCs
 - [[Mirophir]]
 - [[Earl Darcy Valan]]

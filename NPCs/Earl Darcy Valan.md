@@ -14,6 +14,7 @@ Hawks and five-pointed stars are the insignia of the Earl.
 - [[Session 19]]
 - [[Session 12]]
 - [[Session 29]]
+- [[Session 30]]
 ## NPCs
 - [[Sir Aaron Colesmith]]
 - [[Father Cyne]]

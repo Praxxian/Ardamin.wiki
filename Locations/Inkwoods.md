@@ -7,6 +7,7 @@ A forest in the [[Fallow Lands]] between [[Furion's Crossing]] and [[Camp Theod]
 - [[Session 17]]
 - [[Session 12]]
 - [[Session 29]]
+- [[Session 30]]
 ## Factions
 - [[Namarro'dar]]
 ## Locations

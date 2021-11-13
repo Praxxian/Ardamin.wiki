@@ -20,6 +20,7 @@ It is mostly comprised of tents with a few wood buildings but has a palisade.
 - [[Session 07]]
 - [[Session 12]]
 - [[Session 29]]
+- [[Session 30]]
 ## NPCs
 - [[Robert]]
 - [[Sir Aaron Colesmith]]

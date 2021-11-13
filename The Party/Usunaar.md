@@ -24,6 +24,7 @@ A #halfelfoni #paladin with the #oathofglory.
 - [[Session 25]]
 - [[Session 27]]
 - [[Session 29]]
+- [[Session 30]]
 ## NPCs
 - [[Yalir]]
 ## Magic Items

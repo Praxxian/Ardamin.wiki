@@ -54,6 +54,7 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 - [[Session 25]]
 - [[Session 26]]
 - [[Session 27]]
+- [[Session 30]]
 ## NPCs
 - [[Earl Peter Hawkstone]]
 ## The Party

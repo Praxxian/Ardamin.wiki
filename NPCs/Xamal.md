@@ -1,6 +1,9 @@
 The last survivor of the [[Goliath]] clan after [[Mirophir]] turned the [[Namarro'dar]] on them.
 
+He permits the party to call him Keenax after proving their worth.
+
 ---
 # References
 ## Sessions
 - [[Session 29]]
+- [[Session 30]]
