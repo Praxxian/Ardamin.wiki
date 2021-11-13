@@ -2,11 +2,11 @@ The eastern earldom of [[Dreminia]].
 
 ---
 # References
+## NPCs
+- [[Sir Aaron Colesmith]]
+- [[Earl Darcy Valan]]
 ## Factions
-- [[Wood Elves]]
+- [[Namarro'dar]]
 ## Locations
 - [[Camp Theod]]
 - [[Furion's Crossing]]
-## NPCs
-- [[Earl Darcy Valan]]
-- [[Sir Aaron Colesmith]]

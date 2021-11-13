@@ -21,7 +21,7 @@
 		- Points of light coalesce into a winged form, like a living constellation.
 		- A dragon face of [[Zirris]] gazes at the party and congratulates us on returning his skull and bringing peace to enemies.
 		- [[Zirris]] mentions the Storm Giant [[Bylaster]] fell the city that stood there, which he laments.
-			- This is possibly the source of friction between the [[Wood Elves]] and the [[Goliaths]].
+			- This is possibly the source of friction between the [[Namarro'dar]] and the [[Goliath]].
 		- He says the [[Elven Ghosts]] will no longer trouble [[Camp Theod]].
 		- Within his chest, five points of light form a [[Charm of Nightguard]] for each of us.
 		- We assure [[Zirris]] that Kobolds will not defile his tomb.

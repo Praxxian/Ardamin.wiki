@@ -10,13 +10,13 @@
 		- [[Earl Darcy Valan]]'s condition is not improving.
 		- [[Usunaar]] knows where a remedy can be found.
 	- Man in brown robes attending him: [[Father Cyne]]
-	- [[Sir Aaron Colesmith]] complains of [[Wood Elves]] attacks.
+	- [[Sir Aaron Colesmith]] complains of [[Namarro'dar]] attacks.
 	- [[Elzaren]] dumps a lot of info on him:
 		- [[Blackswords]]/[[Goblins]]
 		- Undead attack at [[Our Lady of Wonder]]
-		- [[Wood Elves]] attack on the road and [[Mirophir]] aiding the [[Gnolls]]
-	- [[Wood Elves]] of the [[Inkwoods]] have had animosity towards [[Furion's Crossing]] since they razed it 40-50 years ago.
-		- They were allied with [[Goliaths]] and that relationship turned sour.
+		- [[Namarro'dar]] attack on the road and [[Mirophir]] aiding the [[Gnolls]]
+	- [[Namarro'dar]] of the [[Inkwoods]] have had animosity towards [[Furion's Crossing]] since they razed it 40-50 years ago.
+		- They were allied with [[Goliath]]s and that relationship turned sour.
 	- [[Sir Aaron Colesmith]] knew [[Edarin the Seer]] as a hermit who came to town occasionally.
 	- The party has in-out privileges in the camp.
 	- The party shows [[Sir Aaron Colesmith]] where the [[Gnolls]] are on our map.

@@ -3,9 +3,9 @@ A #human woman with auburn hair. Spellcaster and royal advisor to [[King Marx Bl
 ---
 # References
 ## Sessions
-- [[Session 22]]
 - [[Session 10]]
 - [[Session 09]]
+- [[Session 22]]
 ## NPCs
-- [[Legate Bayton]]
 - [[Click-Clack]]
+- [[Legate Bayton]]

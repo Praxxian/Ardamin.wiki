@@ -5,6 +5,7 @@ His employer is [[Lady Rhaziem the Spirit-Warden]]. He is currently trying to ob
 ---
 # References
 ## Sessions
+- [[Session 10]]
 - [[Session 22]]
 - [[Session 27]]
-- [[Session 10]]
+- [[Session 28]]

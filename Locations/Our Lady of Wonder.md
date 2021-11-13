@@ -5,18 +5,18 @@ A #temple in [[Furion's Crossing]] that worships [[Mystra]].
 
 ---
 # References
+## Notes and Books
+- [[Wrath of the Wind Duke]]
+- [[Bloody Note]]
 ## Sessions
-- [[Session 07]]
-- [[Session 04]]
-- [[Session 12]]
-- [[Session 08]]
 - [[Session 10]]
 - [[Session 09]]
 - [[Session 02]]
 - [[Session 05]]
-## Notes and Books
-- [[Wrath of the Wind Duke]]
-- [[Bloody Note]]
+- [[Session 04]]
+- [[Session 08]]
+- [[Session 07]]
+- [[Session 12]]
 ## NPCs
 - [[Steward Lucas]]
 - [[Sage Ceril Greenfield]]

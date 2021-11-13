@@ -17,9 +17,6 @@ Research revealed
 ---
 # References
 ## Sessions
-- [[Session 07]]
-- [[Session 12]]
-- [[Session 08]]
 - [[Session 03]]
 - [[Session 10]]
 - [[Session 06]]
@@ -27,11 +24,16 @@ Research revealed
 - [[Session 05]]
 - [[Session 18]]
 - [[Session 19]]
-## Locations
-- [[Broken Spire]]
-- [[Abandoned Alehouse]]
+- [[Session 08]]
+- [[Session 07]]
+- [[Session 12]]
+- [[Session 28]]
+- [[Session 29]]
 ## NPCs
 - [[The Hunger]]
 - [[Father Rain]]
 - [[Mirophir]]
 - [[Reecio]]
+## Locations
+- [[Abandoned Alehouse]]
+- [[Broken Spire]]

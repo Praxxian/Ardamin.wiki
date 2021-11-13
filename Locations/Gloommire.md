@@ -8,8 +8,9 @@ Swamps located in the [[Fallow Lands]], south of [[Camp Theod]].
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
+- [[Session 28]]
 ## Factions
 - [[Lizardfolk]]
 ## Locations
-- [[Forest Ruins]]
 - [[Tower of Dramorn]]
+- [[Forest Ruins]]

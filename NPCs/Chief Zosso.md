@@ -5,7 +5,7 @@ A #kobold chief that stole [[Zirris]]' skull from his tomb in the [[Mine with Zi
 ## Sessions
 - [[Session 15]]
 - [[Session 16]]
-## Factions
-- [[Zosso Kobolds]]
 ## NPCs
 - [[Zix]]
+## Factions
+- [[Zosso Kobolds]]

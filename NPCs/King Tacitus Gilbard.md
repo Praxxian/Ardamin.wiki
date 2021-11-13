@@ -3,5 +3,5 @@ The king of [[Dreminia]].
 ---
 # References
 ## NPCs
-- [[Obras the Flame-Wielder]]
 - [[Edarin the Seer]]
+- [[Obras the Flame-Wielder]]

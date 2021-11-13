@@ -4,29 +4,29 @@ He was trained by a wizard named [[Dramorn]]. He used the [[Tower of Dramorn]] a
 
 ---
 # References
+## Notes and Books
+- [[Wrath of the Wind Duke]]
+- [[The Elves of the Hollow Mountain]]
+- [[Gnome of Brass, Men of Metal]]
+- [[Great Bards of History Volume IV]]
+- [[The Onis of the Forest]]
+- [[Bloody Note]]
+- [[Note from Edarin's Study]]
+- [[Dramorn's Ruined Notes]]
 ## Sessions
-- [[Session 01]]
-- [[Session 07]]
 - [[Session 04]]
-- [[Session 12]]
+- [[Session 01]]
 - [[Session 08]]
+- [[Session 07]]
+- [[Session 12]]
 - [[Session 24]]
+## NPCs
+- [[Obras the Flame-Wielder]]
+- [[Earl Darcy Valan]]
+- [[Earl Peter Hawkstone]]
+- [[Cain]]
+- [[Dramorn]]
 ## Factions
 - [[Blackswords]]
 ## Locations
 - [[Tower of Dramorn]]
-## Notes and Books
-- [[Dramorn's Ruined Notes]]
-- [[The Elves of the Hollow Mountain]]
-- [[Wrath of the Wind Duke]]
-- [[The Onis of the Forest]]
-- [[Great Bards of History Volume IV]]
-- [[Note from Edarin's Study]]
-- [[Bloody Note]]
-- [[Gnome of Brass, Men of Metal]]
-## NPCs
-- [[Dramorn]]
-- [[Cain]]
-- [[Obras the Flame-Wielder]]
-- [[Earl Peter Hawkstone]]
-- [[Earl Darcy Valan]]

@@ -4,11 +4,11 @@ Berbalangs are natives of the [[Astral Plane]] and prefer to speak to the dead, 
 
 ---
 # References
-## Sessions
-- [[Session 26]]
-- [[Session 25]]
-- [[Session 24]]
-## Locations
-- [[Edarin's Alcove]]
 ## Notes and Books
 - [[Dramorn's Ruined Notes]]
+## Sessions
+- [[Session 24]]
+- [[Session 25]]
+- [[Session 26]]
+## Locations
+- [[Edarin's Alcove]]

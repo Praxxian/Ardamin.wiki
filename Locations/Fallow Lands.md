@@ -2,6 +2,8 @@ Wild, untamed lands between civilizations. They can have intelligent creatures, 
 
 ---
 # References
+## NPCs
+- [[Zirris]]
 ## Factions
 - [[Dreminia]]
 ## Locations
@@ -11,5 +13,3 @@ Wild, untamed lands between civilizations. They can have intelligent creatures, 
 - [[Furion's Crossing]]
 - [[Inkwoods]]
 - [[Gloommire]]
-## NPCs
-- [[Zirris]]

@@ -6,6 +6,6 @@ A mountain range in [[Fallow Lands]], east of [[Furion's Crossing]].
 - [[Session 03]]
 - [[Session 05]]
 ## Factions
-- [[Goliaths]]
+- [[Goliath]]
 ## Locations
 - [[Broken Spire]]

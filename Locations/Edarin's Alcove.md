@@ -3,10 +3,10 @@ An extradimensional space located within the [[Tower of Dramorn]]. It previously
 ---
 # References
 ## Sessions
+- [[Session 24]]
+- [[Session 25]]
 - [[Session 26]]
 - [[Session 27]]
-- [[Session 25]]
-- [[Session 24]]
 ## NPCs
 - [[Focal]]
 ## Magic Items

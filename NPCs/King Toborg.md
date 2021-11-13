@@ -4,18 +4,18 @@ He used evil magic in his rebellion. #TODO
 
 ---
 # References
+## Notes and Books
+- [[Bloody Note]]
 ## Sessions
-- [[Session 07]]
 - [[Session 04]]
+- [[Session 07]]
+## NPCs
+- [[Sir Peter Eadwild]]
+- [[Baldune Gravehammer]]
 ## Factions
 - [[Raeyan Empire]]
 ## Locations
 - [[Ballicaster]]
-## Notes and Books
-- [[Bloody Note]]
-## NPCs
-- [[Sir Peter Eadwild]]
-- [[Baldune Gravehammer]]
 ## Magic Items
 - [[Seals of Heresy]]
 - [[Tariel's Spear]]

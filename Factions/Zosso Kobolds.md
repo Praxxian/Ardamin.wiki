@@ -6,8 +6,8 @@ Residents of the [[Mine with Zirris' Tomb]]. They are loyal to [[Chief Zosso]] a
 - [[Session 14]]
 - [[Session 15]]
 - [[Session 13]]
-## Locations
-- [[Mine with Zirris' Tomb]]
 ## NPCs
 - [[Sneg]]
 - [[Zix]]
+## Locations
+- [[Mine with Zirris' Tomb]]

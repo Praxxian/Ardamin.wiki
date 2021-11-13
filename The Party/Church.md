@@ -4,12 +4,9 @@ He resents human rule and has a pact to kill someone in power.
 
 ---
 # References
+## Notes and Books
+- [[Gnome of Brass, Men of Metal]]
 ## Sessions
-- [[Session 26]]
-- [[Session 27]]
-- [[Session 04]]
-- [[Session 25]]
-- [[Session 24]]
 - [[Session 03]]
 - [[Session 00]]
 - [[Session 09]]
@@ -18,7 +15,10 @@ He resents human rule and has a pact to kill someone in power.
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
-## Notes and Books
-- [[Gnome of Brass, Men of Metal]]
+- [[Session 04]]
+- [[Session 24]]
+- [[Session 25]]
+- [[Session 26]]
+- [[Session 27]]
 ## The Party
 - [[Sir Henrik]]

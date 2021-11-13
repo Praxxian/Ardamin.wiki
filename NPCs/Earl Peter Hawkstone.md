@@ -8,6 +8,7 @@ He attempted to hire [[Blackswords]] to kill or capture [[Elzaren]], but they we
 # References
 ## Sessions
 - [[Session 07]]
+- [[Session 29]]
 ## Factions
 - [[Blackswords]]
 ## Locations

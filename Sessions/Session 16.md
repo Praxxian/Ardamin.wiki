@@ -11,7 +11,7 @@
 	- XP Rewards: 350 XP each
 - [[Camp Theod]]
 	- The party goes to see [[Earl Darcy Valan]].
-	- [[Sir Aaron Colesmith]] and [[Umud]] are arguing about defending workers from the [[Wood Elves]].
+	- [[Sir Aaron Colesmith]] and [[Umud]] are arguing about defending workers from the [[Namarro'dar]].
 	- [[Sir Aaron Colesmith]] wants to harvest trees for more towers, better defenses.
 	- [[Umud]] was at first opposed to any deal with Kobolds, but he likes the idea of recovering the [[Star Metal]] they've acquired.
 		- [[Sir Aaron Colesmith]] will not provide security for negotiations.

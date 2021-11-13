@@ -3,10 +3,12 @@ A forest in the [[Fallow Lands]] between [[Furion's Crossing]] and [[Camp Theod]
 ---
 # References
 ## Sessions
-- [[Session 12]]
 - [[Session 13]]
 - [[Session 17]]
+- [[Session 12]]
+- [[Session 29]]
 ## Factions
-- [[Wood Elves]]
+- [[Namarro'dar]]
 ## Locations
 - [[Camp Theod]]
+- [[Shadow Temple]]

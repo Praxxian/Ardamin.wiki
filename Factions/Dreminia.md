@@ -2,6 +2,11 @@ A human kingdom in [[Kalas]] near [[Fallow Lands]].
 
 ---
 # References
+## NPCs
+- [[King Tacitus Gilbard]]
+- [[King Toborg]]
+- [[Edarin the Seer]]
+- [[Earl Peter Hawkstone]]
 ## Factions
 - [[Raeyan Empire]]
 - [[Shayford Mining Company]]
@@ -9,8 +14,3 @@ A human kingdom in [[Kalas]] near [[Fallow Lands]].
 - [[Ballicaster]]
 - [[Witpool]]
 - [[Eastern Dreminia]]
-## NPCs
-- [[Earl Peter Hawkstone]]
-- [[Edarin the Seer]]
-- [[King Tacitus Gilbard]]
-- [[King Toborg]]

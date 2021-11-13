@@ -3,8 +3,8 @@ A disheveled old #human the party found at the [[Abandoned Alehouse]]. He preten
 ---
 # References
 ## Sessions
-- [[Session 04]]
 - [[Session 03]]
 - [[Session 10]]
 - [[Session 09]]
 - [[Session 05]]
+- [[Session 04]]

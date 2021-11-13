@@ -2,13 +2,10 @@ A #halfelfoni #paladin with the #oathofglory.
 
 ---
 # References
+## Notes and Books
+- [[Yalir's Note]]
+- [[The Onis of the Forest]]
 ## Sessions
-- [[Session 23]]
-- [[Session 27]]
-- [[Session 12]]
-- [[Session 08]]
-- [[Session 25]]
-- [[Session 24]]
 - [[Session 03]]
 - [[Session 15]]
 - [[Session 13]]
@@ -20,9 +17,13 @@ A #halfelfoni #paladin with the #oathofglory.
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
-## Notes and Books
-- [[The Onis of the Forest]]
-- [[Yalir's Note]]
+- [[Session 08]]
+- [[Session 12]]
+- [[Session 23]]
+- [[Session 24]]
+- [[Session 25]]
+- [[Session 27]]
+- [[Session 29]]
 ## NPCs
 - [[Yalir]]
 ## Magic Items

@@ -1,18 +1,19 @@
 Earl of [[Eastern Dreminia]] and lord of [[Furion's Crossing]]. He is in his 30's.
 
-He resides in [[Camp Theod]]. On the way to [[Edarin the Seer]]'s funeral, he was ambushed and attacked by [[Wood Elves]]. A poison arrow left him deathly ill.
+He resides in [[Camp Theod]]. On the way to [[Edarin the Seer]]'s funeral, he was ambushed and attacked by [[Namarro'dar]]. A poison arrow left him deathly ill.
 
 Hawks and five-pointed stars are the insignia of the Earl.
 
 ---
 # References
 ## Sessions
-- [[Session 12]]
 - [[Session 15]]
 - [[Session 16]]
 - [[Session 09]]
 - [[Session 18]]
 - [[Session 19]]
+- [[Session 12]]
+- [[Session 29]]
 ## NPCs
 - [[Sir Aaron Colesmith]]
 - [[Father Cyne]]
