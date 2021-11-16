@@ -1,4 +1,4 @@
-Wainwright in [[Furion's Crossing]]
+Wainwright in [[Furion's Crossing]].
 
 ---
 # References

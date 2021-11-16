@@ -1,6 +1,5 @@
 A worn sandstone tower, perched upon one of the few stretches of solid land in the [[Gloommire]]. It was created by [[Dramorn]] and later occupied by [[Edarin the Seer]]. A company of [[Blackswords]] occupied it until the party defeated them.
 
-
 ---
 # References
 ## Sessions

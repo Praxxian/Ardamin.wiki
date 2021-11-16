@@ -1,4 +1,4 @@
-A #kenku Arcane Trickster Rogue.
+A [[Kenku]] Arcane Trickster Rogue. #kenku
 
 ---
 # References

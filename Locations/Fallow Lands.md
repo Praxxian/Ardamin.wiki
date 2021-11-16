@@ -1,4 +1,4 @@
-Wild, untamed lands between civilizations. They can have intelligent creatures, but usually as tribes, criminals, or othe outcasts.
+Wild, untamed lands between civilizations. They can have intelligent creatures, but usually as tribes, criminals, or outcasts.
 
 ---
 # References
