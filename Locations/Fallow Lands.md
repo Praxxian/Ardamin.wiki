@@ -2,14 +2,15 @@ Wild, untamed lands between civilizations. They can have intelligent creatures, 
 
 ---
 # References
-## NPCs
-- [[Zirris]]
 ## Factions
 - [[Dreminia]]
 ## Locations
 - [[Sunrise Mountains]]
 - [[Hollow Mountain]]
 - [[Fey Forest]]
-- [[Furion's Crossing]]
 - [[Inkwoods]]
 - [[Gloommire]]
+## NPCs
+- [[Zirris]]
+## Settlements
+- [[Furion's Crossing]]

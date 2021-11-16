@@ -1,4 +1,4 @@
-The #eld king of [[Orrandor]].
+The #elf king of [[Orrandor]].
 
 ---
 # References

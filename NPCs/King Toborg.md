@@ -1,22 +1,25 @@
 A king who fought a rebellion against the [[Raeyan Empire]]. The fallout left only the kingdoms of [[Dreminia]] and [[Verlania]].
 
-He used evil magic in his rebellion. #TODO
+He used evil magic in his rebellion from the [[Sorceress of Wyrmstone]], who drew it from the [[Dying God's Domain]].
 
 ---
 # References
-## Notes and Books
-- [[Bloody Note]]
 ## Sessions
-- [[Session 04]]
 - [[Session 07]]
-## NPCs
-- [[Sir Peter Eadwild]]
-- [[Baldune Gravehammer]]
+- [[Session 04]]
 ## Factions
 - [[Raeyan Empire]]
 ## Locations
-- [[Ballicaster]]
+- [[Bastion of Dread]]
+## Notes and Books
+- [[Bloody Note]]
+## NPCs
+- [[Sir Peter Eadwild]]
+- [[Baldune Gravehammer]]
+- [[Sorceress of Wyrmstone]]
 ## Magic Items
 - [[Seals of Heresy]]
 - [[Tariel's Spear]]
 - [[Helm of Gravehammer]]
+## Settlements
+- [[Ballicaster]]

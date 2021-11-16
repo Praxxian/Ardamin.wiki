@@ -3,9 +3,13 @@ They are from the northern [[Sunrise Mountains]]. They used to be allied with [[
 ---
 # References
 ## Sessions
-- [[Session 17]]
 - [[Session 12]]
+- [[Session 17]]
 - [[Session 29]]
+## Notes and Books
+- [[King Zirris' Obituary]]
 ## NPCs
 - [[Mirophir]]
 - [[Xamal]]
+## Settlements
+- [[Furion's Crossing Ruins]]

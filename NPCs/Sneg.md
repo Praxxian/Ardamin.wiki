@@ -1,4 +1,4 @@
-A #kobold formerly of the [[Zosso Kobolds]], but is backing [[Zix]] as the new chieftan with help from the party.
+A #kobold of the [[Mine Kobolds]] that backed [[Zix]] as the new chieftan with help from the party.
 
 ---
 # References

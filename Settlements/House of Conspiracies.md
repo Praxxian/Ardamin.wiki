@@ -1,4 +1,4 @@
-A #temple dedicated to the [[Raven Queen]] located in [[Furion's Crossing]].
+A temple dedicated to the [[Raven Queen]] located in [[Furion's Crossing]].
 
 -  They bury commoners and those who cannot afford a plot.
 -  They are not fond of necromancy or cheating fate.
@@ -7,7 +7,7 @@ A #temple dedicated to the [[Raven Queen]] located in [[Furion's Crossing]].
 ---
 # References
 ## Sessions
-- [[Session 04]]
 - [[Session 07]]
+- [[Session 04]]
 ## NPCs
 - [[Mother Bonhuer]]

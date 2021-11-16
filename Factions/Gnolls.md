@@ -14,9 +14,14 @@ Research revealed
 	- Small demons (mass of teeth, eyes, claws) and are even hungrier.
 - Rituals: blood sacrifice to transform a leader into a Fang of [[Yeenoghu]], which can turn hyenas into gnolls.
 
+They are presently attacking [[Furion's Crossing]].
+
 ---
 # References
 ## Sessions
+- [[Session 07]]
+- [[Session 12]]
+- [[Session 08]]
 - [[Session 03]]
 - [[Session 10]]
 - [[Session 06]]
@@ -24,16 +29,15 @@ Research revealed
 - [[Session 05]]
 - [[Session 18]]
 - [[Session 19]]
-- [[Session 08]]
-- [[Session 07]]
-- [[Session 12]]
-- [[Session 28]]
 - [[Session 29]]
+- [[Session 28]]
+## Locations
+- [[Broken Spire]]
+- [[Abandoned Alehouse]]
 ## NPCs
+- [[Earl Peter Hawkstone]]
 - [[The Hunger]]
 - [[Father Rain]]
 - [[Mirophir]]
 - [[Reecio]]
-## Locations
-- [[Abandoned Alehouse]]
-- [[Broken Spire]]
+- [[Yeenoghu]]

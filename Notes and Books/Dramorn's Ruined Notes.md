@@ -1,4 +1,4 @@
--References [[Edarin the Seer]] as his pupil.
+This note references [[Edarin the Seer]] as his pupil.
 
 >Finally, that villain [[Focal]] has proved useful. He managed to extract the location of a viable [[Forge]] Fragment. The place is called “The [[Valley of Woe]]”, and my young apprentice Edarin would like to accompany me. He's unprepared for the danger ahead but I can not keep him cloistered here forever. He has a good heart but time he learned of the world and its grim reality.
 >
@@ -21,7 +21,9 @@ This journey has taken its toll on us both. We lost 2/3 of the mercenaries I hir
 ---
 # References
 ## Sessions
-- [[Session 25]]
 - [[Session 27]]
+- [[Session 25]]
 ## NPCs
 - [[Dramorn]]
+## Magic Items
+- [[Forge]]

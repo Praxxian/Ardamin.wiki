@@ -12,5 +12,5 @@ Swamps located in the [[Fallow Lands]], south of [[Camp Theod]].
 ## Factions
 - [[Lizardfolk]]
 ## Locations
-- [[Tower of Dramorn]]
 - [[Forest Ruins]]
+- [[Tower of Dramorn]]

@@ -2,7 +2,7 @@
 # Summay
 - [[Camp Theod]]
 	- The party heads into the mining HQ to talk to [[Umud]]. Some of the [[Elven Ghosts]] disappear, but some linger.
-	- [[Ames (Shayford)]] seems nervous for onlookers.
+	- [[Ames]] seems nervous for onlookers.
 	- [[Umud]] says they found something, but instructed his miners to leave it.
 		- Miners breached a wall, something killed a man, and they boarded up the wall.
 		- Corpse had strange burns that left trails and branches (electricity).
@@ -24,11 +24,11 @@
 	- The party finds a dwarf named [[Amim]], who is frustrated after losing his lucky card deck: red and gold filigree.
 	- The party pries down the boards in the back, and there is #evocation magic lining the room and cavern.
 	- There is a carved black stone room. Elven statues and another breach.
-	- The party hears the sound of footprints, as if from unseen creatures. We hear a discussion in an unknown language. We are attacked by 4 [[Zosso Kobolds]].
+	- The party hears the sound of footprints, as if from unseen creatures. We hear a discussion in an unknown language. We are attacked by 4 [[Mine Kobolds]].
 	- They run into a tunnel as the party tries to stop them.
 	- Platform in the room has a giant dug hole, leading to a dragon skeleton.
 	- Kobolds: "We are doing nothing but appeasing our god!"
 	- [[Usunaar]] gets knocked into a waste pit.
 		- When he tries to intimidate them, they respond "He's no use to us now, protect the nest brothers!"
 # Next Steps
--  Deal with the [[Zosso Kobolds]].
+-  Deal with the [[Mine Kobolds]].

@@ -2,13 +2,17 @@ Once a prisoner in [[Edarin's Alcove]]. [[Dramorn]] was his captor. He is a garg
 
 Berbalangs are natives of the [[Astral Plane]] and prefer to speak to the dead, including channeling spirits and compelling them to speak. They hoard secrets. They like to record knowledge on bones.
 
+He seems to have some sort of conflict with a [[Githyanki]].
+
 ---
 # References
-## Notes and Books
-- [[Dramorn's Ruined Notes]]
 ## Sessions
-- [[Session 24]]
-- [[Session 25]]
 - [[Session 26]]
+- [[Session 25]]
+- [[Session 24]]
 ## Locations
 - [[Edarin's Alcove]]
+## Notes and Books
+- [[Dramorn's Ruined Notes]]
+## NPCs
+- [[Dramorn]]

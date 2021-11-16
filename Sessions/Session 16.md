@@ -23,7 +23,7 @@
 	- [[Elzaren]] persuades [[Umud]] to bring some miners for appearances in negotiation.
 - [[Mine with Zirris' Tomb]]
 	- [[Cass]] and [[Magfeel]] will spot trouble on the outside.
-	- The rest of the party will be with [[Umud]], [[Ames (Shayford)]], and some miners.
+	- The rest of the party will be with [[Umud]], [[Ames]], and some miners.
 	- Outside: more kobolds guarding the secret entrance. One might have [[Amim]]'s cards.
 	- [[Zix]] comes to treat.
 		- He wants something for [[Star Metal]].

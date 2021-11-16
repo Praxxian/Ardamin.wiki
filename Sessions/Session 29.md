@@ -11,7 +11,7 @@
 	- [[Sir Aaron Colesmith]] says [[Obras the Flame-Wielder]] got [[Earl Peter Hawkstone]] to ride out with troops to secure [[Furion's Crossing]].
 		- His scouts say [[Gnolls]] are fanning out in large numbers in the southern [[Inkwoods]] 
 	- [[Usunaar]] helps [[Father Cyne]] with a drought for [[Earl Darcy Valan]] using the [[Scale Stool]].
-	- A [[Goliath]] arrived at camp, injured and with info on [[Mirophir]]  
+	- A [[Goliath]] arrived at camp, injured and with info on [[Mirophir]] 
 		- [[Xamal]] is the last of his clan after [[Mirophir]] turned the [[Namarro'dar ]] against his people  
 		- [[Xamal]] know [[Mirophir]] gets his power from a "fairy queen" ([[Queen of Chaos]]?) who makes him watch over the [[Shadow Temple]].
 		- Only a native of the [[Inkwoods]] can find this temple and he is willing to show you since he is too injurred.

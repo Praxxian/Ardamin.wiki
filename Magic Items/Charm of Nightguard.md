@@ -4,3 +4,5 @@ This charm has 3 charges. It can only be used at night. As a bonus action, for 1
 # References
 ## Sessions
 - [[Session 17]]
+## NPCs
+- [[Zirris]]

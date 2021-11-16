@@ -16,11 +16,11 @@
 - Traveling back to [[Camp Theod]]
 	- There is a [[Namarro'dar]] patrol, but the party sneaks past them.
 	- Bringing the trophies back to [[Xamal]], who is surprised by the party's success and agrees to lead us to the [[Shadow Temple]].
-	- He claims the [[Inkwoods]] would not allow him to simply put it on a map
-		- Follow the stream into the [[Inkwoods]]
-		- A great oaktree with black bark and white leaves
-		- There is a giant owl who will flee.
-		- Travel in the opposite direction from which it flees.
+	- He claims the [[Inkwoods]] would not allow him to simply put it on a map:
+		1. Follow the stream into the [[Inkwoods]].
+		2. A great oaktree with black bark and white leaves.
+		3. There is a giant owl who will flee.
+		4. Travel in the opposite direction from which it flees.
 	- He warns the forest itself will try to stop us because we are outsiders.
 - Checking in on [[Earl Darcy Valan]]
 	- He is looking better, but is still recovering.

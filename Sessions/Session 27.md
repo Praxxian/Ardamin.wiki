@@ -27,7 +27,7 @@
 	- [[Elzaren]] warns the dragon about the fake Deva and to lure intruders to the poison trap.
 - [[Tower of Dramorn]]
 	-  [[Usunaar]] grabs the vials to shut the doorway to [[Edarin's Alcove]].
-	-  The [[Goblins]] (3 atop worgs) return with [[Adow]] (the [[Blackswords]] merc we tied up). [[Adow]] is still manacled.
+	-  The [[Goblins]] (3 atop worgs) return with [[Adow]] (the merc we tied up). [[Adow]] is still manacled.
 	-  It is almost sundown.
 	-  The party attempts to scare the goblins off after failing to untether the horses in time, but the [[Fat Snub-nosed Goblin]] does not give in.
 	-  The party kills the [[Goblins]] with [[Adow]]'s help.

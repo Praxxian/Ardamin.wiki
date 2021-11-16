@@ -1,10 +1,14 @@
 A town in [[Eastern Dreminia]] and has a river to the east as a barrier against the [[Fallow Lands]]. It is at the west end of the [[Sylvan Road]]. Ferries transport passengers across the river.
 
-The other side of the river are [[Furion's Crossing Ruins]] caused by a [[Namarro'dar]] attack 40-50 years ago.
-
 ---
 # References
 ## Sessions
+- [[Session 22]]
+- [[Session 01]]
+- [[Session 07]]
+- [[Session 04]]
+- [[Session 12]]
+- [[Session 08]]
 - [[Session 03]]
 - [[Session 10]]
 - [[Session 09]]
@@ -12,30 +16,34 @@ The other side of the river are [[Furion's Crossing Ruins]] caused by a [[Namarr
 - [[Session 05]]
 - [[Session 19]]
 - [[Session 20]]
-- [[Session 04]]
-- [[Session 01]]
-- [[Session 08]]
-- [[Session 07]]
-- [[Session 12]]
-- [[Session 22]]
 - [[Session 29]]
+## Factions
+- [[Gnolls]]
+- [[Goblins]]
+## Locations
+- [[Sunrise Mountains]]
+- [[Sylvan Road]]
+- [[Inkwoods]]
 ## NPCs
+- [[Landa]]
+- [[Legate Bayton]]
+- [[Neals]]
+- [[Earl Peter Hawkstone]]
+- [[Earl Darcy Valan]]
+- [[Edarin the Seer]]
 - [[The Hunger]]
 - [[Jonas]]
 - [[Captain Eli Deuli]]
+- [[Father Rain]]
 - [[Baron Robert Davencolt]]
 - [[Lord Bertrand Godling]]
 - [[Mirophir]]
-- [[Earl Darcy Valan]]
-- [[Legate Bayton]]
-- [[Landa]]
-- [[Neals]]
-## Factions
-- [[Goblins]]
-## Locations
+- [[Click-Clack]]
+## The Party
+- [[Sir Henrik]]
+## Settlements
+- [[The Painted Church]]
 - [[Furion's Crossing Ruins]]
-- [[Sunrise Mountains]]
-- [[Sylvan Road]]
 - [[House of Conspiracies]]
 - [[Our Lady of Wonder]]
 - [[Hide and Seek]]
@@ -44,7 +52,3 @@ The other side of the river are [[Furion's Crossing Ruins]] caused by a [[Namarr
 - [[The Glass Dragon Tavern]]
 - [[Camp Theod]]
 - [[Davencolt Estate]]
-- [[Inkwoods]]
-- [[The Painted Church]]
-## The Party
-- [[Sir Henrik]]

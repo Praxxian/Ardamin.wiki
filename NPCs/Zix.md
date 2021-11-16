@@ -1,4 +1,4 @@
-A #kobold formerly loyal to [[Zosso Kobolds]], but the party agreed to help him take over in return for a peace deal with [[Shayford Mining Company]].
+A #kobold of the [[Mine Kobolds]], formerly loyal to [[Chief Zosso]], but the party agreed to help him take over in return for a peace deal with [[Shayford Mining Company]].
 
 The party and Zix were able to overthrow [[Chief Zosso]] and establish him as chief.
 
@@ -8,6 +8,8 @@ The party and Zix were able to overthrow [[Chief Zosso]] and establish him as ch
 - [[Session 15]]
 - [[Session 16]]
 - [[Session 17]]
+## Factions
+- [[Mine Kobolds]]
 ## NPCs
 - [[Sneg]]
 - [[Chief Zosso]]

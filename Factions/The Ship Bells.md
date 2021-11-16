@@ -1,4 +1,4 @@
-A gang of #kenku criminals operating out of [[Essoport]].
+A gang of #kenku criminals operating out of [[Esaport]].
 
 ---
 # References

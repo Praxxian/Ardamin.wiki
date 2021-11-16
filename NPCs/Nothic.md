@@ -4,3 +4,6 @@ The remains of a wizard that sought magic secrets to a perilous end. They are ob
 # References
 ## Sessions
 - [[Session 25]]
+## NPCs
+- [[Dramorn]]
+- [[Vano]]

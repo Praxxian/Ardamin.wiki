@@ -2,7 +2,7 @@ A peculiar old #gnome(?) who enjoyed [[Usunaar]] and [[Magfeel]]'s campsite hosp
 
 ---
 # References
-## Notes and Books
-- [[Yalir's Note]]
 ## Sessions
 - [[Session 02]]
+## Notes and Books
+- [[Yalir's Note]]

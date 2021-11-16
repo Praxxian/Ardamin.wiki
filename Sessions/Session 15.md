@@ -7,9 +7,9 @@
 	- [[Felrun]] is a white dragonborn. Unlike other prisoners he was spared, likely due to his appearance.
 	- [[Cass]] asks [[Felrun]] about [[Amim]]'s cards, but he hasn't seen them.
 	- [[Cass]] uses mage hand thieve's tools to spring [[Felrun]] and [[Sneg]].
-	- The [[Zosso Kobolds]] here split off from [[Original Kobold Tribe]]
-		- [[Original Kobold Tribe]] is located north.
-		- [[Chief Zosso]] split off and founded these [[Zosso Kobolds]].
+	- The [[Mine Kobolds]] here split off from [[Northen Kobold Tribe]]
+		- [[Northen Kobold Tribe]] is located north.
+		- [[Chief Zosso]] split off and founded these [[Mine Kobolds]].
 			- He was worried about surface dwellers.
 		- He took [[Zirris]]' skull from the tomb.
 		- He worships a dragon god [[Kurtulmak]]. The skull was taken to commune with him.
@@ -29,7 +29,7 @@
 	- [[Elzaren]] gives a dagger to [[Sneg]].
 - Into the secret passage
 	- [[Elzaren]] sleeps the guard.
-	- [[Usunaar]] accidentally alerts more [[Zosso Kobolds]] who the party fights and kills 2.
+	- [[Usunaar]] accidentally alerts more [[Mine Kobolds]] who the party fights and kills 2.
 	- [[Zix]] is able to talk the rest onto taking on the chief.
 	- [[Chief Zosso]] is not receptive, so we go to give him one last chance for peace.
 	- [[Zirris]]'s skull is in the throne room.

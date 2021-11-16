@@ -4,3 +4,5 @@ Sometimes refererd to as "star folk". Raiders from another world, rumored to hav
 # References
 ## Sessions
 - [[Session 26]]
+## NPCs
+- [[Focal]]

@@ -24,7 +24,7 @@
 	- The camp was established for [[Star Metal]]. [[Shayford Mining Company]] is extracting it.
 	- There is also a tribe of [[Firbolgs]] in the southern [[Inkwoods]].
 - [[Shayford Mining Company]] HQ
-	- [[Usunaar]] is talking to [[Umud]] the foreman and his right hand man [[Ames (Shayford)]].
+	- [[Usunaar]] is talking to [[Umud]] the foreman and his right hand man [[Ames]].
 	- ([[Elzaren]] was not present for this conversation)
 	- [[Star Metal]] is strong and light.
 - Work Camp
