@@ -13,7 +13,7 @@
 	- [[Usunaar]] helps [[Father Cyne]] with a drought for [[Earl Darcy Valan]] using the [[Scale Stool]].
 	- A [[Goliath]] arrived at camp, injured and with info on [[Mirophir]] 
 		- [[Xamal]] is the last of his clan after [[Mirophir]] turned the [[Namarro'dar ]] against his people  
-		- [[Xamal]] know [[Mirophir]] gets his power from a "fairy queen" ([[Queen of Chaos]]?) who makes him watch over the [[Shadow Temple]].
+		- [[Xamal]] know [[Mirophir]] gets his power from a [[Fairy Queen]] who makes him watch over the [[Shadow Temple]].
 		- Only a native of the [[Inkwoods]] can find this temple and he is willing to show you since he is too injurred.
 		- However, honor dictates that he suffer the same fate as any he sends in his place and must know you are worthy for the challenge.
 		- He asks you to kill a wyvern to prove it.

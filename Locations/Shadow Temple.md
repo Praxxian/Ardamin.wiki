@@ -1,4 +1,4 @@
-The Shadow Temple is a prison for an [[Archshade]] who was cast into the material plane by the [[Queen of Chaos]].
+The Shadow Temple is a prison for an [[Archshade]] who was cast into the material plane by a [[Fairy Queen]].
 
 It is thought this is the genesis for the [[Inkwoods]]. Only a native of the [[Inkwoods]] can find this temple.
 
@@ -17,4 +17,3 @@ It is thought this is the genesis for the [[Inkwoods]]. Only a native of the [[I
 - [[Inkwoods]]
 ## NPCs
 - [[Mirophir]]
-- [[Queen of Chaos]]

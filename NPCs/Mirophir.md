@@ -4,7 +4,7 @@ He is possibly the [[Unknown Wood Elf]] that lead an ambush of the party along t
 
 He turned the [[Namarro'dar]] against the [[Goliath]] tribe.
 
-[[Xamal]] claims he gets his power from the [[Queen of Chaos]], who makes him watch over the [[Shadow Temple]].
+[[Xamal]] claims he gets his power from a [[Fairy Queen]], who makes him watch over the [[Shadow Temple]].
 
 ---
 # References
@@ -15,6 +15,5 @@ He turned the [[Namarro'dar]] against the [[Goliath]] tribe.
 ## NPCs
 - [[Unknown Wood Elf]]
 - [[Xamal]]
-- [[Queen of Chaos]]
 ## Settlements
 - [[Furion's Crossing Ruins]]
