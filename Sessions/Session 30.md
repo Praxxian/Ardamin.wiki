@@ -18,7 +18,7 @@
 	- Bringing the trophies back to [[Xamal]], who is surprised by the party's success and agrees to lead us to the [[Shadow Temple]].
 	- He claims the [[Inkwoods]] would not allow him to simply put it on a map:
 		1. Follow the stream into the [[Inkwoods]].
-		2. A great oaktree with black bark and white leaves.
+		2. A great oak tree with black bark and white leaves.
 		3. There is a giant owl who will flee.
 		4. Travel in the opposite direction from which it flees.
 	- He warns the forest itself will try to stop us because we are outsiders.

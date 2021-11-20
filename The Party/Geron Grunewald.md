@@ -4,9 +4,9 @@
 # References
 ## Sessions
 - [[Session 07]]
-## Factions
-- [[Blackswords]]
 ## NPCs
 - [[Earl Peter Hawkstone]]
+## Factions
+- [[Blackswords]]
 ## The Party
 - [[Elzaren]]

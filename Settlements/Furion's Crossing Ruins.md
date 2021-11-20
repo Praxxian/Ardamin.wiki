@@ -3,10 +3,10 @@ On the other side of the river from [[Furion's Crossing]] are ruins caused by a 
 ---
 # References
 ## Sessions
-- [[Session 01]]
 - [[Session 03]]
 - [[Session 06]]
 - [[Session 02]]
 - [[Session 05]]
+- [[Session 01]]
 ## Locations
 - [[Abandoned Alehouse]]

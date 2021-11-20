@@ -9,8 +9,6 @@ It is currently besieged by guerrilla fighting [[Namarro'dar]].
 ---
 # References
 ## Sessions
-- [[Session 07]]
-- [[Session 12]]
 - [[Session 11]]
 - [[Session 10]]
 - [[Session 13]]
@@ -21,8 +19,20 @@ It is currently besieged by guerrilla fighting [[Namarro'dar]].
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
-- [[Session 30]]
+- [[Session 07]]
+- [[Session 12]]
 - [[Session 29]]
+- [[Session 30]]
+- [[Session 31]]
+## NPCs
+- [[Robert]]
+- [[Sir Aaron Colesmith]]
+- [[Zirris]]
+- [[Amim]]
+- [[Father Cyne]]
+- [[Earl Darcy Valan]]
+- [[Landa]]
+- [[Neals]]
 ## Factions
 - [[Elven Ghosts]]
 - [[Shayford Mining Company]]
@@ -32,14 +42,5 @@ It is currently besieged by guerrilla fighting [[Namarro'dar]].
 - [[Inkwoods]]
 - [[Mine with Zirris' Tomb]]
 - [[Gloommire]]
-## NPCs
-- [[Landa]]
-- [[Neals]]
-- [[Earl Darcy Valan]]
-- [[Robert]]
-- [[Sir Aaron Colesmith]]
-- [[Zirris]]
-- [[Amim]]
-- [[Father Cyne]]
 ## Magic Items
 - [[Star Metal]]

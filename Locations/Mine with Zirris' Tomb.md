@@ -6,19 +6,19 @@ The temple is the resting place of [[Zirris]]. It is infested with [[Mine Kobold
 
 ---
 # References
+## Notes and Books
+- [[King Zirris' Obituary]]
 ## Sessions
 - [[Session 14]]
 - [[Session 15]]
 - [[Session 13]]
 - [[Session 16]]
 - [[Session 17]]
-## Factions
-- [[Shayford Mining Company]]
-- [[Mine Kobolds]]
-## Notes and Books
-- [[King Zirris' Obituary]]
 ## NPCs
 - [[Zirris]]
 - [[Amim]]
 - [[Chief Zosso]]
 - [[Bylaster]]
+## Factions
+- [[Shayford Mining Company]]
+- [[Mine Kobolds]]

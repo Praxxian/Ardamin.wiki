@@ -21,8 +21,8 @@ This journey has taken its toll on us both. We lost 2/3 of the mercenaries I hir
 ---
 # References
 ## Sessions
-- [[Session 27]]
 - [[Session 25]]
+- [[Session 27]]
 ## NPCs
 - [[Dramorn]]
 ## Magic Items

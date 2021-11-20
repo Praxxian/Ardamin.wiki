@@ -1,0 +1,25 @@
+# 2021-11-12
+- [[Camp Theod]]
+	- Procuring items for the trip.
+		- Potion of Healing x2
+		- Rations x6
+		- Rope
+		- Climber's kit
+	- [[Elzaren]] determines his mystery magic items are Brooch of Shielding and Circlet of Blasting. The latter he gives to [[Usunaar]].
+	- [[Church]] learns he has a Wand of Magic Missiles.
+	- The plan is to exit the back gate, and get to the stream.
+	- [[Sir Aaron Colesmith]] will help by drawing attention out the front gates.
+- [[Inkwoods]]
+	- There is a volley of arrows as we approach, but the attacks cease.
+	- Shadows shift at our presence and our footprints are left obvious to others.
+	- There is a muffled voice: male, older.
+		- There is a horse and [[Obras the Flame-Wielder]] tied up to the horse.
+		- [[Lady Rhaziem the Spirit-Warden]] is his captor. She is laying out shallow dishes.
+		- She pulls out a long spine-handled dagger.
+		- [[Usunaar]] suspects it is a trick of the [[Inkwoods]].
+		- [[Elzaren]] and [[Magfeel]] chat her up while [[Cass]] sneaks around, but she hears his Mage Hand and begins to attack us.
+		- Her summoned skeletons are illusory, and she seems like she might be as well.
+		- She summons a portal to [[Esaport]] and travels through it.
+		- The party agrees with [[Usunaar]] that they should head back to the stream.
+# Next Steps
+- Continue the search for the [[Shadow Temple]].
