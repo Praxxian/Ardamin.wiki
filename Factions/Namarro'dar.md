@@ -1,4 +1,4 @@
-A group of #woodelf from the [[Inkwoods]] that has been harassing [[Eastern Dreminia]]. Some of their rank can shapeshift into beasts.
+A group of #woodelf from the [[Inkwoods]] that has been harassing [[Eastern Dreminia]]. Some of their rank can shapeshift into beasts. They value follow leaders that show great skill or cunning, not bloodlines.
 
 ---
 # References
