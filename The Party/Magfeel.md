@@ -20,6 +20,7 @@ A #woodelf Hunter Ranger. He is searching for whoever is hunting Ibex around the
 - [[Session 12]]
 - [[Session 30]]
 - [[Session 31]]
+- [[Session 32]]
 ## NPCs
 - [[Amim]]
 - [[Yalir]]

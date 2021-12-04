@@ -14,6 +14,7 @@ It is thought this is the genesis for the [[Inkwoods]]. Only a native of the [[I
 - [[Session 29]]
 - [[Session 30]]
 - [[Session 31]]
+- [[Session 32]]
 ## NPCs
 - [[Mirophir]]
 ## Locations

@@ -1,4 +1,4 @@
-A group of #woodelf from the [[Inkwoods]] that has been harassing [[Eastern Dreminia]].
+A group of #woodelf from the [[Inkwoods]] that has been harassing [[Eastern Dreminia]]. Some of their rank can shapeshift into beasts.
 
 ---
 # References
@@ -10,6 +10,7 @@ A group of #woodelf from the [[Inkwoods]] that has been harassing [[Eastern Drem
 - [[Session 17]]
 - [[Session 12]]
 - [[Session 30]]
+- [[Session 32]]
 ## NPCs
 - [[Unknown Wood Elf]]
 - [[Mirophir]]

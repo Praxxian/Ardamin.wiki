@@ -22,5 +22,6 @@ A [[Kenku]] Arcane Trickster Rogue. #kenku
 - [[Session 24]]
 - [[Session 26]]
 - [[Session 31]]
+- [[Session 32]]
 ## NPCs
 - [[Amim]]

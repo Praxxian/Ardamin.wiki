@@ -155,6 +155,7 @@
 - [[Session 29]]
 - [[Session 30]]
 - [[Session 31]]
+- [[Session 32]]
 # Settlements
 - [[Ballicaster]]
 - [[Camp Theod]]
