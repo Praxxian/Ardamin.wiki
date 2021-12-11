@@ -20,7 +20,7 @@
 		1. Follow the stream into the [[Inkwoods]].
 		2. A great oak tree with black bark and white leaves.
 		3. There is a giant owl who will flee.
-		4. Travel in the opposite direction from which it flees.
+		4. Travel away from the direction from which it flees.
 	- He warns the forest itself will try to stop us because we are outsiders.
 - Checking in on [[Earl Darcy Valan]]
 	- He is looking better, but is still recovering.

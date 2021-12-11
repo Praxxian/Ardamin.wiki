@@ -11,6 +11,7 @@ He is currently leading an army to defend [[Furion's Crossing]] against [[Gnolls
 ## Sessions
 - [[Session 07]]
 - [[Session 29]]
+- [[Session 33]]
 ## Factions
 - [[Blackswords]]
 ## The Party

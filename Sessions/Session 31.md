@@ -1,4 +1,4 @@
-# 2021-11-12
+# 2021-11-19
 - [[Camp Theod]]
 	- Procuring items for the trip.
 		- Potion of Healing x2

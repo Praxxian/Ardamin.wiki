@@ -4,3 +4,4 @@ Worth 150 gp, 3 book set weighing 15 lbs. Grants the user advantage on Arcana ch
 # References
 ## Sessions
 - [[Session 23]]
+- [[Session 33]]

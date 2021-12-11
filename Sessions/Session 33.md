@@ -1,0 +1,25 @@
+# 2021-12-10
+- [[Inkwoods]]
+	- Sun is setting.
+	- The party decides to make camp in the tree fort.
+	- [[Elzaren]] warns the party not to mention [[Geron Grunewald]] to [[Earl Peter Hawkstone]].
+	- [[Magfeel]] has first watch, then [[Cass]], and [[Elzaren]].
+	- Swarms of ravens attack in the night along with a bipedal insect creature. It can teleport and speak telepathically.
+		- 110 XP
+	- [[Elzaren]] consults [[Dramorn's Encyclopedia Magicka]] and discovers it is a Meenlock.
+		- It is born out fear.
+		- Skulk in the dark.
+		- Telepathically assault victims.
+	- The next morning the party resumes their search for the black oak.
+	- After about an hour of walking, [[Usunaar]] sees the party is heading downstream mistakenly.
+	- The party continues to be unsure what the right direction is, until they arrive at the edge of the woods.
+	- [[Magfeel]] marks the trees when the right direction is known.
+	- Eventually they find the Black Oak with White Leaves.
+		- It is unnaturally symmetrical.
+		- Two identical giant owls are perched on opposite sides.
+		- [[Usunaar]] throws a rock at the owl on the right to test if it is real.
+		- They scatter in opposite directions.
+		- [[Elzaren]] casts Detect Magic. There is necrotic energy all around coming from the tree, but nothing from the owls.
+# Next Steps
+- Use climber's kit to climb the tree for any more clues or secret passages.
+- Otherwise, continue traveling orthogonal to both Owl directions.

@@ -1,4 +1,4 @@
-# 2021-11-12
+# 2021-12-03
 - [[Inkwoods]]
 	- 45 XP for last session.
 	- The party continues to follow the stream, searching for the oak tree with black bark and white leaves.
