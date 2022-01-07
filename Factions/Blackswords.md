@@ -7,22 +7,22 @@ They consist primarily of martial fighters. They are not known for spellcasting.
 ---
 # References
 ## Sessions
+- [[Session 22]]
+- [[Session 23]]
+- [[Session 01]]
+- [[Session 07]]
+- [[Session 04]]
+- [[Session 12]]
+- [[Session 24]]
 - [[Session 10]]
 - [[Session 05]]
 - [[Session 17]]
-- [[Session 04]]
-- [[Session 01]]
-- [[Session 07]]
-- [[Session 12]]
-- [[Session 22]]
-- [[Session 23]]
-- [[Session 24]]
-## NPCs
-- [[Edarin the Seer]]
-- [[Earl Peter Hawkstone]]
-- [[Legate Bayton]]
-- [[Fat Snub-nosed Goblin]]
 ## Factions
 - [[Goblins]]
 ## Locations
 - [[Tower of Dramorn]]
+## NPCs
+- [[Legate Bayton]]
+- [[Earl Peter Hawkstone]]
+- [[Edarin the Seer]]
+- [[Fat Snub-nosed Goblin]]

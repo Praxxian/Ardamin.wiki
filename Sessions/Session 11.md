@@ -4,7 +4,7 @@
 	- [[Unknown Wood Elf]] is a tall, copper skin Elf in worn clothes. Belt of scalps with tattoos. Pale grey skin.
 	- His group of [[Namarro'dar]] tries to ambush us.
 	- Some shapeshift into bears!
-	- Conjures a Satyr who says "[[The Queen]] sends her regards"
+	- Conjures a Satyr who says "The Queen ([[Titania]]) sends her regards"
 		- When he dies, he turns into light but leaves his stuff behind.
 	- Loot
 		- Potion of healing

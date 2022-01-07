@@ -1,0 +1,24 @@
+# 2021-12-17
+- [[Inkwoods]]
+	- At the black oak with white leaves.
+	- [[Usunaar]] climbs it to see if there is any trace of the  temple within the tree itself.
+	- The sap is blood-colored.
+	- From the top, a step pyramid is visible nearly 100 yards away.
+	- As soon as he sees it, the entire party does. (90 xp, 4633 xp total)
+- [[Shadow Temple]]
+	- There is a guard and two hyenas outside the temple. (125xp, 4758 xp total)
+	- Black ceramic bowl with parchment. They are written in Sylvan. [[Elzaren]] takes them.
+	- A transparent apparition appears: a woman, half plant, half fey, beautiful, emanating green light. She is [[Titania]].
+		- She warns us not to free [[Ozzikaud]].
+		- [[Mirophir]] is his warden, but she is tired of him.
+	- Upstairs more Meenlocks attack. (225xp, 4983 xp total)
+	- Strange black mold covering some of the temple.
+	- There is an unconscious Elven man [[Ianlar Duskvale]] in dirty, but nice clothing. He looks a little beaten up.
+		- [[Usunaar]] heals him to wake him up. (40xp, 5023 xp total)
+		- He was ambushed by Meenlocks on the road and brought here.
+		- The party urges him to stay here and wait for us to travel back to [[Camp Theod]].
+		- He can speak Sylvan and can read the parchment: mixture of dwarven and elven names translated.
+	- Several small stone figurines on an altar.
+	- [[Ianlar Duskvale]] translates the [[Shadow Temple Text]] from Sylvan.
+# Next Steps
+- Continue exploring the [[Shadow Temple]].

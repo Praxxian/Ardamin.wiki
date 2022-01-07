@@ -2,22 +2,22 @@ A group of #woodelf from the [[Inkwoods]] that has been harassing [[Eastern Drem
 
 ---
 # References
-## Notes and Books
-- [[The Elves of the Hollow Mountain]]
 ## Sessions
+- [[Session 12]]
 - [[Session 11]]
 - [[Session 16]]
 - [[Session 17]]
-- [[Session 12]]
 - [[Session 30]]
 - [[Session 32]]
-## NPCs
-- [[Unknown Wood Elf]]
-- [[Mirophir]]
-- [[Earl Darcy Valan]]
-- [[Xamal]]
 ## Factions
 - [[Goliath]]
+## Notes and Books
+- [[The Elves of the Hollow Mountain]]
+## NPCs
+- [[Earl Darcy Valan]]
+- [[Unknown Wood Elf]]
+- [[Mirophir]]
+- [[Xamal]]
 ## Settlements
 - [[Furion's Crossing Ruins]]
 - [[Camp Theod]]

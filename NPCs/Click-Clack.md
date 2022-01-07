@@ -5,7 +5,7 @@ His last known whereabouts is the jail in [[Furion's Crossing]].
 ---
 # References
 ## Sessions
+- [[Session 22]]
 - [[Session 10]]
 - [[Session 09]]
 - [[Session 17]]
-- [[Session 22]]

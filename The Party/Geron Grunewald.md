@@ -5,9 +5,9 @@
 ## Sessions
 - [[Session 07]]
 - [[Session 33]]
-## NPCs
-- [[Earl Peter Hawkstone]]
 ## Factions
 - [[Blackswords]]
+## NPCs
+- [[Earl Peter Hawkstone]]
 ## The Party
 - [[Elzaren]]

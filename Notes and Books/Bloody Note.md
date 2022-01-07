@@ -12,6 +12,6 @@ The author is [[Obras the Flame-Wielder]] who planned to meet [[Edarin the Seer]
 ---
 # References
 ## Sessions
-- [[Session 02]]
-- [[Session 04]]
 - [[Session 01]]
+- [[Session 04]]
+- [[Session 02]]

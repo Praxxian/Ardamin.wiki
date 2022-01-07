@@ -4,9 +4,9 @@ From [[Dramorn's Ruined Notes]], this artifact was once in several pieces which 
 
 ---
 # References
-## Notes and Books
-- [[Dramorn's Ruined Notes]]
 ## Sessions
 - [[Session 27]]
+## Notes and Books
+- [[Dramorn's Ruined Notes]]
 ## NPCs
 - [[Dramorn]]

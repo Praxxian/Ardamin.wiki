@@ -31,10 +31,14 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 
 ---
 # References
-## Notes and Books
-- [[King Zirris' Obituary]]
-- [[Great Bards of History Volume IV]]
 ## Sessions
+- [[Session 26]]
+- [[Session 27]]
+- [[Session 04]]
+- [[Session 12]]
+- [[Session 08]]
+- [[Session 25]]
+- [[Session 24]]
 - [[Session 03]]
 - [[Session 14]]
 - [[Session 15]]
@@ -47,20 +51,17 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
-- [[Session 04]]
-- [[Session 08]]
-- [[Session 12]]
-- [[Session 24]]
-- [[Session 25]]
-- [[Session 26]]
-- [[Session 27]]
 - [[Session 30]]
 - [[Session 31]]
 - [[Session 32]]
 - [[Session 33]]
+- [[Session 34]]
+## Notes and Books
+- [[Great Bards of History Volume IV]]
+- [[King Zirris' Obituary]]
 ## NPCs
+- [[Earl Peter Hawkstone]]
 - [[Jonas]]
 - [[Sage Ceril Greenfield]]
-- [[Earl Peter Hawkstone]]
 ## The Party
 - [[Geron Grunewald]]

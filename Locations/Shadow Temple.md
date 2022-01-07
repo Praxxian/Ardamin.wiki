@@ -1,21 +1,28 @@
-The Shadow Temple is a prison for an [[Archshade]] who was cast into the material plane by a [[Fairy Queen]].
+The Shadow Temple is a prison for an [[Ozzikaud]] who was cast into the material plane by  [[Titania]]. Originally, it was a temple for his worshipers, who called it Corda’Namor.
 
-It is thought this is the genesis for the [[Inkwoods]]. Only a native of the [[Inkwoods]] can find this temple.
+It is thought this is the genesis for the [[Inkwoods]], but that is actually the nearby black oak where [[Ozzikaud]] first arrived. Only a native of the [[Inkwoods]] can find this temple.
 
 [[Xamal]] revealed to the party that it could be found by following these steps:
 1. Follow the stream into the [[Inkwoods]].
-2. A great oaktree with black bark and white leaves.
+2. A great oak tree with black bark and white leaves.
 3. There is a giant owl who will flee.
-4. Travel in the opposite direction from which it flees.
+4. Travel in away from which it flees.
+
+
 
 ---
 # References
 ## Sessions
-- [[Session 29]]
 - [[Session 30]]
+- [[Session 29]]
 - [[Session 31]]
 - [[Session 32]]
-## NPCs
-- [[Mirophir]]
+- [[Session 34]]
 ## Locations
 - [[Inkwoods]]
+## Notes and Books
+- [[Shadow Temple Text]]
+## NPCs
+- [[Mirophir]]
+- [[Titania]]
+- [[Ozzikaud]]

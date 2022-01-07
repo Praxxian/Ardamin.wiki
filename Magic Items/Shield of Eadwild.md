@@ -7,20 +7,20 @@ It was not able to pass into [[Edarin's Alcove]], an extradimensional space.
 ---
 # References
 ## Sessions
+- [[Session 01]]
+- [[Session 07]]
+- [[Session 04]]
+- [[Session 25]]
+- [[Session 24]]
 - [[Session 10]]
 - [[Session 09]]
 - [[Session 05]]
-- [[Session 04]]
-- [[Session 01]]
-- [[Session 07]]
-- [[Session 24]]
-- [[Session 25]]
 - [[Session 28]]
-## NPCs
-- [[Sir Peter Eadwild]]
-- [[Edarin the Seer]]
-- [[Click-Clack]]
-- [[Earl Peter Hawkstone]]
-- [[Legate Bayton]]
 ## Factions
 - [[Blackswords]]
+## NPCs
+- [[Legate Bayton]]
+- [[Earl Peter Hawkstone]]
+- [[Edarin the Seer]]
+- [[Sir Peter Eadwild]]
+- [[Click-Clack]]
