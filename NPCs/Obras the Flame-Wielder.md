@@ -6,14 +6,14 @@ A #human wizard and royal advisor to [[King Tacitus Gilbard]]. Former rival to [
 
 ---
 # References
-## Sessions
-- [[Session 07]]
-- [[Session 04]]
-- [[Session 10]]
-- [[Session 09]]
-- [[Session 29]]
-- [[Session 31]]
 ## Notes and Books
 - [[Bloody Note]]
+## Sessions
+- [[Session 10]]
+- [[Session 09]]
+- [[Session 04]]
+- [[Session 07]]
+- [[Session 29]]
+- [[Session 31]]
 ## NPCs
 - [[Sir Gilmont]]

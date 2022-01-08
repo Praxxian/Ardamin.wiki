@@ -11,5 +11,5 @@ A fragment recovered from [[Endarin's Spellbook]]:
 ---
 # References
 ## Sessions
-- [[Session 27]]
 - [[Session 24]]
+- [[Session 27]]

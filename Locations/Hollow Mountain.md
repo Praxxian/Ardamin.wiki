@@ -4,10 +4,10 @@ This was formerly the home to Wood Elves.
 
 ---
 # References
-## Locations
-- [[Fey Forest]]
 ## Notes and Books
 - [[The Elves of the Hollow Mountain]]
+## Locations
+- [[Fey Forest]]
 ## The Party
 - [[Magfeel]]
 ## Settlements

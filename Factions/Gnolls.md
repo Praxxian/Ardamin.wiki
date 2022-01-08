@@ -19,9 +19,6 @@ They are presently attacking [[Furion's Crossing]].
 ---
 # References
 ## Sessions
-- [[Session 07]]
-- [[Session 12]]
-- [[Session 08]]
 - [[Session 03]]
 - [[Session 10]]
 - [[Session 06]]
@@ -29,15 +26,18 @@ They are presently attacking [[Furion's Crossing]].
 - [[Session 05]]
 - [[Session 18]]
 - [[Session 19]]
-- [[Session 29]]
+- [[Session 08]]
+- [[Session 07]]
+- [[Session 12]]
 - [[Session 28]]
-## Locations
-- [[Broken Spire]]
-- [[Abandoned Alehouse]]
+- [[Session 29]]
 ## NPCs
-- [[Earl Peter Hawkstone]]
 - [[The Hunger]]
 - [[Father Rain]]
 - [[Mirophir]]
 - [[Reecio]]
+- [[Earl Peter Hawkstone]]
 - [[Yeenoghu]]
+## Locations
+- [[Abandoned Alehouse]]
+- [[Broken Spire]]

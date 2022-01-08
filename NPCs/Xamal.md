@@ -5,9 +5,9 @@ He permits the party to call him Keenax after proving their worth by killing a W
 ---
 # References
 ## Sessions
-- [[Session 30]]
 - [[Session 29]]
-## Locations
-- [[Shadow Temple]]
+- [[Session 30]]
 ## NPCs
 - [[Mirophir]]
+## Locations
+- [[Shadow Temple]]

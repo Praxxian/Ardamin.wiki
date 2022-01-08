@@ -12,17 +12,19 @@ It is thought this is the genesis for the [[Inkwoods]], but that is actually the
 
 ---
 # References
+## Notes and Books
+- [[Shadow Temple Text]]
+- [[Shadow Temple Altar Inscription]]
 ## Sessions
-- [[Session 30]]
 - [[Session 29]]
+- [[Session 30]]
 - [[Session 31]]
 - [[Session 32]]
 - [[Session 34]]
-## Locations
-- [[Inkwoods]]
-## Notes and Books
-- [[Shadow Temple Text]]
+- [[Session 35]]
 ## NPCs
 - [[Mirophir]]
 - [[Titania]]
 - [[Ozzikaud]]
+## Locations
+- [[Inkwoods]]

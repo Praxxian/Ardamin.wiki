@@ -1,0 +1,41 @@
+# 2022-01-07
+- [[Shadow Temple]]
+	- [[Magfeel]] finds a hidden cache in the bed that containing: 60 EP, gold necklace (50 gp), 2x onyx (50 gp), 3x gold rings (50 gp)
+	- Altar with seven carved figures: denizens of the [[Shadowfell]]
+		- Skinny horned creature: Nightwalker
+		- Bipedal toad: Banderhob
+	- Barracks: At least 4 people bunking. 2 non-fighters. 2 that had gear for fighting.
+		- 10 Arrows  
+		- 8 Days of Rations  
+		- Holy water (flask)  
+		- Antitoxin  
+		- Scale, merchant’s  
+		- Mirror, steel
+	- Altar room
+		- Stone carvings into the walls depict the fall of [[Ozzikaud]].
+			- Soldiers marching into the woods
+			- Stout soldiers entering the woods
+			- Both soldiers walking into the temple
+		- Statues: beautiful elven woman in an ivy leaf dress, human warrior in strange armor, dwarven craftsmen working an anvil, a vague humanoid form.
+		- The altar has an inscription: [[Shadow Temple Altar Inscription]]
+		- Vague humanoid statue (likely [[Ozzikaud]]) has arms that act as levers.
+			- When only the lower brazier is lit and the levers actuated, a hidden passage opens up to a lower level. (90 XP, 5113 total)
+	- Lower level
+		- Floors marred by shallow grooves.
+		- Door flanked by two alcoves.
+		- Handle of the door was trapped, and spiked walls begin moving towards the middle of the room. A portcullis blocks the exit.
+		- The trap is stopped by rotating both torches. There is still a ratcheting sound.
+		-  Alcoves are trapped with a pressure plate and a portcullis traps [[Magfeel]].
+		- Snuffing the torches shows glowing markings and Sylvan writing. The mechanism stops and the door can open.
+		- 90 XP, 5203 total
+	- Cavern
+		- Large room
+		- Creature on the ceiling
+		- A tall, lithe wood elf emerges from the shadows.
+		- "The new moon is gone, and he's gone with it. Back to the front lines."
+			- [[Mirophir]] has returned to the front lines.
+		- The druids and giant bats attack, but the party defeats them.
+		- Several shards of glass form the singular image of a shadowy figure resembling the statue seen on the floor above. ([[Ozzikaud]]?)
+		- 250 XP, 5453 total.
+# Next Steps
+- Hear what the shadowy figure has to say.

@@ -9,10 +9,11 @@ He turned the [[Namarro'dar]] against the [[Goliath]] tribe.
 ---
 # References
 ## Sessions
-- [[Session 12]]
 - [[Session 05]]
+- [[Session 12]]
 - [[Session 29]]
 - [[Session 34]]
+- [[Session 35]]
 ## NPCs
 - [[Unknown Wood Elf]]
 - [[Xamal]]

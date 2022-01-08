@@ -57,6 +57,7 @@
 - [[Great Bards of History Volume IV]]
 - [[King Zirris' Obituary]]
 - [[Note from Edarin's Study]]
+- [[Shadow Temple Altar Inscription]]
 - [[Shadow Temple Text]]
 - [[The Elves of the Hollow Mountain]]
 - [[The Onis of the Forest]]
@@ -161,6 +162,7 @@
 - [[Session 32]]
 - [[Session 33]]
 - [[Session 34]]
+- [[Session 35]]
 # Settlements
 - [[Ballicaster]]
 - [[Camp Theod]]
