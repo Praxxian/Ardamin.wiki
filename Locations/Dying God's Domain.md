@@ -7,5 +7,7 @@ A domain of a [[Dying God]]. The magical energies were absorbed and enchanted mu
 ## NPCs
 - [[King Toborg]]
 - [[Sorceress of Wyrmstone]]
+## Locations
+- [[Bastion of Dread]]
 ## Magic Items
 - [[Seals of Heresy]]

@@ -1,4 +1,4 @@
-An abandoned alehouse south of [[Furion's Crossing Ruins]]. It was occupied by [[Gnolls]].
+An abandoned alehouse south of [[Furion's Crossing Ruins]]. It was occupied by [[Rotclaw Gnolls]].
 
 ---
 # References

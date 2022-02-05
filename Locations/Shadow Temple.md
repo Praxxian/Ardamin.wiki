@@ -2,7 +2,7 @@ The Shadow Temple is a prison for an [[Ozzikaud]] who was cast into the material
 
 It is thought this is the genesis for the [[Inkwoods]], but that is actually the nearby black oak where [[Ozzikaud]] first arrived. Only a native of the [[Inkwoods]] can find this temple.
 
-[[Xamal]] revealed to the party that it could be found by following these steps:
+[[Keenax (Xamal)]] revealed to the party that it could be found by following these steps:
 1. Follow the stream into the [[Inkwoods]].
 2. A great oak tree with black bark and white leaves.
 3. There is a giant owl who will flee.
@@ -22,6 +22,7 @@ It is thought this is the genesis for the [[Inkwoods]], but that is actually the
 - [[Session 32]]
 - [[Session 34]]
 - [[Session 35]]
+- [[Session 36]]
 ## NPCs
 - [[Mirophir]]
 - [[Titania]]

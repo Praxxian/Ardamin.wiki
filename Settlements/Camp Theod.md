@@ -25,6 +25,8 @@ It is currently besieged by guerrilla fighting [[Namarro'dar]].
 - [[Session 30]]
 - [[Session 31]]
 - [[Session 34]]
+- [[Session 36]]
+- [[Session 37]]
 ## NPCs
 - [[Robert]]
 - [[Sir Aaron Colesmith]]

@@ -11,11 +11,13 @@ A group of #woodelf from the [[Inkwoods]] that has been harassing [[Eastern Drem
 - [[Session 12]]
 - [[Session 30]]
 - [[Session 32]]
+- [[Session 36]]
+- [[Session 37]]
 ## NPCs
 - [[Unknown Wood Elf]]
 - [[Mirophir]]
 - [[Earl Darcy Valan]]
-- [[Xamal]]
+- [[Keenax (Xamal)]]
 ## Factions
 - [[Goliath]]
 ## Settlements

@@ -14,7 +14,7 @@
 		- At the stables, [[Usunaar]] leverages our carriage and draft horses to get some riding horses with a stable boy [[Tony]].
 - On the road to the [[Gloommire]]
 	- Watering the horses by a stream.
-	- The party hears the cackling of [[Gnolls]] and kills them.
+	- The party hears the cackling of [[Rotclaw Gnolls]] and kills them.
 		- One of the gnolls has an elegant Elven longsword: it is also a finese weapon. A rare weapon, as the forge masters were purged by [[Lolth]] worshippers.
 		- Additional loot: longbows, spears, 51 SP 36 CP
 		- XP: 140

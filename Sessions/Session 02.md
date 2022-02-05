@@ -24,7 +24,7 @@
 		-  Human tracks happened after paw prints.
 		-  Tracking south.
 		-  [[Church]] hars beings speaking something close to Abyssal on the ledge above.
-		-  The Party defeats the [[Gnolls]] and hyenas
+		-  The Party defeats the [[Rotclaw Gnolls]] and hyenas
 # Next Steps
 - Search the bodies.
 - Take evidence of the fight.

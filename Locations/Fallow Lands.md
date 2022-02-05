@@ -12,5 +12,6 @@ Wild, untamed lands between civilizations. They can have intelligent creatures, 
 - [[Fey Forest]]
 - [[Inkwoods]]
 - [[Gloommire]]
+- [[Bastion of Dread]]
 ## Settlements
 - [[Furion's Crossing]]

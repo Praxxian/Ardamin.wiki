@@ -1,4 +1,4 @@
-A ruined tower in the southern [[Sunrise Mountains]]. It is likely that [[Gnolls]] dwell here.
+A ruined tower in the southern [[Sunrise Mountains]]. It is likely that [[Rotclaw Gnolls]] dwell here.
 
 ---
 # References

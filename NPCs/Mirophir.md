@@ -1,10 +1,10 @@
-A leader of [[Namarro'dar]] who has been aiding the [[Gnolls]] and encouraging them to go north towards [[Furion's Crossing]].
+A leader of [[Namarro'dar]] who has been aiding the [[Rotclaw Gnolls]] and encouraging them to go north towards [[Furion's Crossing]].
 
 He is possibly the [[Unknown Wood Elf]] that lead an ambush of the party along the [[Sylvan Road]].
 
 He turned the [[Namarro'dar]] against the [[Goliath]] tribe.
 
-[[Xamal]] claims he gets his power from a Fairy Queen (later revealed to be [[Titania]]), who makes him watch over the [[Shadow Temple]].
+[[Keenax (Xamal)]] claims he gets his power from a Fairy Queen (later revealed to be [[Titania]]), who makes him watch over the [[Shadow Temple]].
 
 ---
 # References
@@ -14,9 +14,11 @@ He turned the [[Namarro'dar]] against the [[Goliath]] tribe.
 - [[Session 29]]
 - [[Session 34]]
 - [[Session 35]]
+- [[Session 36]]
+- [[Session 37]]
 ## NPCs
 - [[Unknown Wood Elf]]
-- [[Xamal]]
+- [[Keenax (Xamal)]]
 - [[Titania]]
 ## Settlements
 - [[Furion's Crossing Ruins]]

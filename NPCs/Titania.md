@@ -8,6 +8,7 @@ The Fey Queen of Summer. She charged [[Mirophir]] with guarding [[Ozzikaud]] at 
 - [[Session 11]]
 - [[Session 29]]
 - [[Session 34]]
+- [[Session 36]]
 ## NPCs
 - [[Mirophir]]
 - [[Ozzikaud]]

@@ -1,0 +1,38 @@
+# 2022-01-28 / 2022-02-04
+# Summay
+- [[Inkwoods]]
+	- Fighting [[Mirophir]] in his outpost after sneaking past the frontlines.
+	- (Ended the session early due to technical difficulties.)
+	- [[Zix]] and his [[Mine Kobolds]] join the fray as more [[Namarro'dar]] warriors join.
+	- The party slays [[Mirophir]] and [[Usunaar]] intimidates the other Elves into retreat.
+	- Loot
+		- 20 sp, 12 gp
+		- [[Mirophir's Bow]]
+		- 333XP each (6121 total)
+		- Druidic focus
+		- Jewel encrusted dagger (150 gp)
+	- The party signals [[Camp Theod]] that [[Mirophir]] is dead.
+	- [[Earl Darcy Valan]] leads his forces out of [[Camp Theod]] through the woods to meet the party.
+	- The party burns [[Mirophir]]'s body on the nearby burning tree as [[Elzaren]] eulogizes his victims.
+	- [[Magfeel]] rides with an escort, showing [[Mirophir's Bow]] as proof of his demise.
+	- [[Earl Darcy Valan]] is going to lead his troops to attack the [[Rotclaw Gnolls]] near [[Camp Theod]].
+	- The party's coach is driven out to meet them. [[Earl Darcy Valan]] needs someone to guard the wounded.
+- [[Sylvan Road]]
+	- A scout spots a party of 5 figures mounted
+		- [[Lady Rhaziem the Spirit-Warden]]
+		- 4 soldiers
+		- [[Verlania]]'s banners
+	- [[Lady Rhaziem the Spirit-Warden]] mentions she had visited the [[Tower of Dramorn]].
+	- She joins our position in the caravan.
+	- Another rider approaches from the west: there is no sign of [[Earl Peter Hawkstone]]'s forces. There are still [[Rotclaw Gnolls]] cutting him off from the town.
+	- [[Keenax (Xamal)]] suggests a secure position in the foothills of the [[Sunrise Mountains]].
+		- [[Usunaar]] gives him a belt of Goliath scalps he recovered from [[Mirophir]].
+		- He will bury them in [[Bloodfeather Cavern]].
+		- The Earl agrees with our endorsement.
+	- [[Lady Rhaziem the Spirit-Warden]] offers to take the party's "burden".
+		- She intends to the [[Bastion of Dread]].
+		- Reveals she is centuries old!
+		- [[Usunaar]] senses three desecrated objects in her cart.
+# Next Steps
+- [[Magfeel]] might try to steal the desecrated objects.
+- [[Elzaren]] and [[Usunaar]] could provide a distraction.

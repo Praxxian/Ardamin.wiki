@@ -2,7 +2,7 @@
 # Summay
 - [[Furion's Crossing Ruins]]
 	- The party is interrogating a bandit.
-		- He mentions one guy in the band went crazy and they killed him. He ate some meat from something the [[Gnolls]] killed.
+		- He mentions one guy in the band went crazy and they killed him. He ate some meat from something the [[Rotclaw Gnolls]] killed.
 		- They've been following the Gnolls and taking loot from their kills.
 		- They started south and headed north.
 		- 5 guys in the cave

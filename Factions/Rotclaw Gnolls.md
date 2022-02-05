@@ -31,6 +31,8 @@ They are presently attacking [[Furion's Crossing]].
 - [[Session 12]]
 - [[Session 28]]
 - [[Session 29]]
+- [[Session 36]]
+- [[Session 37]]
 ## NPCs
 - [[The Hunger]]
 - [[Father Rain]]

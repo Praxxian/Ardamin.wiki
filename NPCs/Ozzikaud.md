@@ -8,6 +8,7 @@ An Archshade imprisoned within the [[Shadow Temple]] by [[Titania]]. The [[Inkwo
 ## Sessions
 - [[Session 34]]
 - [[Session 35]]
+- [[Session 36]]
 ## NPCs
 - [[Titania]]
 ## Locations

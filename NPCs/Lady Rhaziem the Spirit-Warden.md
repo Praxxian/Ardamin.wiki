@@ -1,5 +1,7 @@
 A #human woman with auburn hair. Spellcaster and royal advisor to [[King Marx Blackmar]]. She resides in [[Esaport]]. She wears a golden Wyvern clasp.
 
+She is at least two centuries. Her stated goal is to awaken a [[Dying God]] in the [[Bastion of Dread]] using the [[Seals of Heresy]].
+
 ---
 # References
 ## Sessions
@@ -7,6 +9,9 @@ A #human woman with auburn hair. Spellcaster and royal advisor to [[King Marx Bl
 - [[Session 09]]
 - [[Session 22]]
 - [[Session 31]]
+- [[Session 37]]
 ## NPCs
 - [[Click-Clack]]
 - [[Legate Bayton]]
+## Locations
+- [[Bastion of Dread]]

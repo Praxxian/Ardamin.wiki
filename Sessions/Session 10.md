@@ -15,10 +15,10 @@
 	- She left the church already.
 	- The Drow was named [[Cain]]. Not part of the [[Blackswords]], but was in charge of directing them.
 	- [[Goblins]] are at the [[Tower of Dramorn]].
-	- [[Legate Bayton]] is in charge of the [[Blackswords]] at the tower. He hired the [[Goblins]] due to something that spooked the troops. Maybe [[Gnolls]]?
+	- [[Legate Bayton]] is in charge of the [[Blackswords]] at the tower. He hired the [[Goblins]] due to something that spooked the troops. Maybe [[Rotclaw Gnolls]]?
 	- No sight of [[Lady Rhaziem the Spirit-Warden]] leaving town.
 	- The party stays the night at [[The Glass Dragon Tavern]].
-	- Back to [[Our Lady of Wonder]] to research [[Gnolls]].
+	- Back to [[Our Lady of Wonder]] to research [[Rotclaw Gnolls]].
 		- Tactics: they attack weak targets, no honor/glory, no survivors, and only take spoils with a utilitarian purpose.
 		- Creatures: undead gnolls come from ritual sacrifice (multiple mean pack isn't doing so well), small demons (mass of teeth, eyes, claws) and are even hungrier.
 		- Rituals: blood sacrifice to transform a leader into a Fang of Yeenoghu, which can turn hyenas into gnolls.

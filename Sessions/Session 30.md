@@ -15,7 +15,7 @@
 	- 500 XP
 - Traveling back to [[Camp Theod]]
 	- There is a [[Namarro'dar]] patrol, but the party sneaks past them.
-	- Bringing the trophies back to [[Xamal]], who is surprised by the party's success and agrees to lead us to the [[Shadow Temple]].
+	- Bringing the trophies back to [[Keenax (Xamal)]], who is surprised by the party's success and agrees to lead us to the [[Shadow Temple]].
 	- He claims the [[Inkwoods]] would not allow him to simply put it on a map:
 		1. Follow the stream into the [[Inkwoods]].
 		2. A great oak tree with black bark and white leaves.

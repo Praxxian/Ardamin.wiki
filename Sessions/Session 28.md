@@ -4,7 +4,7 @@
 	- The party let [[Adow]] get her gear and be on her way.  
 	- Looked for [[Legate Bayton]]'s body but didn't find it (horse tracks were present)  
 	- Traveled through the swamp very slowly  
-	- Swamp seemed filled with [[Gnolls]]
+	- Swamp seemed filled with [[Rotclaw Gnolls]]
 	- After avoiding them, set up camp outside the swamp.  
 	- During the night another 2  [[Shadow creature]]s emerged from where the party was sleeping.  
 		- One was hulking tall figure, the other smaller with a beak.  

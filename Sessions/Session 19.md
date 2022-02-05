@@ -7,7 +7,7 @@
 	- An Ankheg emerges!
 	- The rest of the party hears the commotion and rides to check it out.
 	- After almost losing [[Usunaar]] and [[Magfeel]], the Ankheg is defeated.
-- The party travels back to the den where they fought [[Gnolls]] to rest and heal.
+- The party travels back to the den where they fought [[Rotclaw Gnolls]] to rest and heal.
 - The party continues south at a slower pace to spot danger.
 - They hear a woman crying further down the path, out of sight.
 	- A Halfling woman and man look beat up: [[Landa]] and [[Neals]].

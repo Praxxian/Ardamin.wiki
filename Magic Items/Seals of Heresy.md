@@ -14,6 +14,7 @@ It is not clear if the [[Seals of Heresy]] can be destroyed or used to open and 
 - [[Sir Peter Eadwild]]
 - [[Baldune Gravehammer]]
 - [[Princess Tariel Erralei]]
+- [[Lady Rhaziem the Spirit-Warden]]
 - [[Edarin the Seer]]
 - [[Obras the Flame-Wielder]]
 ## Locations

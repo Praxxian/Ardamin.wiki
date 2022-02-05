@@ -2,7 +2,7 @@
 # Summay
 - [[Our Lady of Wonder]]
 	- The party obtains travel funds from [[Sir Gilmont]]: 35 GP 15 SP.
-	- The party asks [[Scribe Julia]] to obtain research on [[Gnolls]].
+	- The party asks [[Scribe Julia]] to obtain research on [[Rotclaw Gnolls]].
 		- [[Sage Ceril Greenfield]] must approve demon-related subjects.
 		- [[Elzaren]] agrees to obtain [[Edarin the Seer]]'s spellbook for [[Sage Ceril Greenfield]] in return.
 - [[Davencolt Estate]]

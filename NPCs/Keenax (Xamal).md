@@ -7,6 +7,7 @@ He permits the party to call him Keenax after proving their worth by killing a W
 ## Sessions
 - [[Session 29]]
 - [[Session 30]]
+- [[Session 37]]
 ## NPCs
 - [[Mirophir]]
 ## Locations

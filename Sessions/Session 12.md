@@ -14,12 +14,12 @@
 	- [[Elzaren]] dumps a lot of info on him:
 		- [[Blackswords]]/[[Goblins]]
 		- Undead attack at [[Our Lady of Wonder]]
-		- [[Namarro'dar]] attack on the road and [[Mirophir]] aiding the [[Gnolls]]
+		- [[Namarro'dar]] attack on the road and [[Mirophir]] aiding the [[Rotclaw Gnolls]]
 	- [[Namarro'dar]] of the [[Inkwoods]] have had animosity towards [[Furion's Crossing]] since they razed it 40-50 years ago.
 		- They were allied with [[Goliath]]s and that relationship turned sour.
 	- [[Sir Aaron Colesmith]] knew [[Edarin the Seer]] as a hermit who came to town occasionally.
 	- The party has in-out privileges in the camp.
-	- The party shows [[Sir Aaron Colesmith]] where the [[Gnolls]] are on our map.
+	- The party shows [[Sir Aaron Colesmith]] where the [[Rotclaw Gnolls]] are on our map.
 	- There is a ruined tower there where they might be: the [[Broken Spire]].
 	- The camp was established for [[Star Metal]]. [[Shayford Mining Company]] is extracting it.
 	- There is also a tribe of [[Firbolgs]] in the southern [[Inkwoods]].

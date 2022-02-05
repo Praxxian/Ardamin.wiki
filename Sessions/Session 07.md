@@ -10,7 +10,7 @@
 		- He seems to think the party has a history together.
 		- [[Obras the Flame-Wielder]] is waiting for us at [[Our Lady of Wonder]].
 		- The party collects the remaining 30GP.
-		- The party should warn [[Camp Theod]] about the [[Gnolls]].
+		- The party should warn [[Camp Theod]] about the [[Rotclaw Gnolls]].
 		- [[Gamblesons]] makes wagons.
 		- Eli can get us draft horses.
 		- [[Temple of the Blessed River]] is a nature temple in town.
@@ -49,7 +49,7 @@
 		- The party is getting some gold from him.
 # Next Steps
 -   Get money from [[Obras the Flame-Wielder]]'s bodyguard.
--   Get info from [[Our Lady of Wonder]] on [[Gnolls]].
+-   Get info from [[Our Lady of Wonder]] on [[Rotclaw Gnolls]].
 -   Talk to [[Baron Robert Davencolt]].
 -   Supplies
 -   Studded leather

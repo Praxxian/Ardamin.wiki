@@ -17,6 +17,8 @@ With help from the party, [[Father Cyne]] was able to develop a cure from [[Scal
 - [[Session 12]]
 - [[Session 29]]
 - [[Session 30]]
+- [[Session 36]]
+- [[Session 37]]
 ## NPCs
 - [[Sir Aaron Colesmith]]
 - [[Father Cyne]]

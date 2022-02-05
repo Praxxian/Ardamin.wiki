@@ -14,6 +14,8 @@ A forest in the [[Fallow Lands]] between [[Furion's Crossing]] and [[Camp Theod]
 - [[Session 32]]
 - [[Session 33]]
 - [[Session 34]]
+- [[Session 36]]
+- [[Session 37]]
 ## NPCs
 - [[Ozzikaud]]
 ## Factions

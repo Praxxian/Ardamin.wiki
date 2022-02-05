@@ -8,3 +8,4 @@ It eventually dissolved the next morning after leaving the [[Tower of Dramorn]].
 - [[Session 24]]
 - [[Session 25]]
 - [[Session 26]]
+- [[Session 36]]

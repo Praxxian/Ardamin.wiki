@@ -28,6 +28,8 @@ A #halfelfoni Paladin with the Oath of Glory.
 - [[Session 31]]
 - [[Session 33]]
 - [[Session 34]]
+- [[Session 36]]
+- [[Session 37]]
 ## NPCs
 - [[Yalir]]
 - [[Water Elemental]]

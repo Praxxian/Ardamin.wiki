@@ -8,6 +8,7 @@ They had [[Zirris]]' skull until the party defeated [[Chief Zosso]] and retrieve
 - [[Session 14]]
 - [[Session 15]]
 - [[Session 13]]
+- [[Session 37]]
 ## NPCs
 - [[Sneg]]
 - [[Amim]]

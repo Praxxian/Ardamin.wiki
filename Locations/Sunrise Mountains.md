@@ -5,6 +5,7 @@ A mountain range in [[Fallow Lands]], east of [[Furion's Crossing]].
 ## Sessions
 - [[Session 03]]
 - [[Session 05]]
+- [[Session 37]]
 ## Factions
 - [[Goliath]]
 ## Locations

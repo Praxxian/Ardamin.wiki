@@ -8,6 +8,7 @@ The party and Zix were able to overthrow [[Chief Zosso]] and establish him as ch
 - [[Session 15]]
 - [[Session 16]]
 - [[Session 17]]
+- [[Session 37]]
 ## NPCs
 - [[Sneg]]
 - [[Chief Zosso]]

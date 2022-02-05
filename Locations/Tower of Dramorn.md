@@ -15,6 +15,7 @@ A worn sandstone tower, perched upon one of the few stretches of solid land in t
 - [[Session 23]]
 - [[Session 24]]
 - [[Session 27]]
+- [[Session 37]]
 ## NPCs
 - [[Edarin the Seer]]
 - [[Legate Bayton]]

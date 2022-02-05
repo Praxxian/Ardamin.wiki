@@ -2,12 +2,12 @@
 # Summay
 - [[Furion's Crossing Ruins]]
 	- [[Usunaar]] is making a map of our travels.
-	- [[Church]] recognizes the foes as [[Gnolls]].
+	- [[Church]] recognizes the foes as [[Rotclaw Gnolls]].
 		- Nothing of note on their bodies.
 - We follow the trail South to an [[Abandoned Alehouse]].
 		- Bloody drag marks towards the Alehouse. 
 		- Faint sound of crunching
-		- [[Cass]] scouts to find [[Gnolls]] with an undead bone creature, who we kill.
+		- [[Cass]] scouts to find [[Rotclaw Gnolls]] with an undead bone creature, who we kill.
 		- Inside the party finds [[Father Rain]]
     		- He was leaving to his village. He claims to be the lone survivor.
     		- East in the Southern Inkwoods. Quarter Day's travel.

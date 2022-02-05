@@ -17,6 +17,7 @@ A town in [[Eastern Dreminia]] and has a river to the east as a barrier against 
 - [[Session 12]]
 - [[Session 22]]
 - [[Session 29]]
+- [[Session 36]]
 ## NPCs
 - [[The Hunger]]
 - [[Jonas]]
@@ -33,7 +34,7 @@ A town in [[Eastern Dreminia]] and has a river to the east as a barrier against 
 - [[Landa]]
 - [[Neals]]
 ## Factions
-- [[Gnolls]]
+- [[Rotclaw Gnolls]]
 - [[Goblins]]
 ## Locations
 - [[Sunrise Mountains]]
