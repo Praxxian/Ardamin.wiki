@@ -30,8 +30,8 @@
 		- 4 small holes with enscriptions:
 			- ![[Pasted image 20210806205930.png]]
 	- Top floor
-		- [[Legate Bayton]] expects the [[Lady Rhaziem the Spirit-Warden]] here within a day.
+		- [[Legate Bayton]] expects the [[Lady Rhaziem]] here within a day.
 		- The party tells him that they sprung [[Click-Clack]] (actually [[Cass]]) from [[Furion's Crossing]], getting loss due to bad directions.
-		- [[Legate Bayton]] seems to be remotely contacted, informing us that the [[Lady Rhaziem the Spirit-Warden]] is soon to arrive.
+		- [[Legate Bayton]] seems to be remotely contacted, informing us that the [[Lady Rhaziem]] is soon to arrive.
 # Next Steps
-- Plan some sort of move before [[Lady Rhaziem the Spirit-Warden]] arrives.
+- Plan some sort of move before [[Lady Rhaziem]] arrives.

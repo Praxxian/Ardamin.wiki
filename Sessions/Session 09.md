@@ -13,7 +13,7 @@
 	- Open to the public.
 	- [[Elzaren]], [[Cass]], and [[Magfeel]] are going to pay tribute.
 		- [[Elzaren]] tears down the house with an original number.
-	- Woman with auburn hair arrives with knights: [[Lady Rhaziem the Spirit-Warden]].
+	- Woman with auburn hair arrives with knights: [[Lady Rhaziem]].
 		- Golden wyvern clasp.
 	- [[Lord Bertrand Godling]] is rude to us.
 	- [[Sage Ceril Greenfield]] gives a sermon.
@@ -25,6 +25,6 @@
 	- Interrogate [[Click-Clack]] in a cell with the town watch.
 	- The cells have scorch marks. [[Captain Eli Deuli]] says [[Obras the Flame-Wielder]] did it.
 	- [[Elzaren]] gave him parchment to write who hired him.
-	- He indicates [[Lady Rhaziem the Spirit-Warden]]!
+	- He indicates [[Lady Rhaziem]]!
 # Next Steps
 -   Ask [[Father Rain]] about [[Obras the Flame-Wielder]] killing the other prisoners.

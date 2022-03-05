@@ -2,7 +2,7 @@
 
 It is located in the [[Fallow Lands]].
 
-It holds the [[Dying God's Domain]], sealed away. [[Lady Rhaziem the Spirit-Warden]] implies the [[Seals of Heresy]] can unseal it.
+It holds the [[Dying God's Domain]], sealed away. [[Lady Rhaziem]] implies the [[Seals of Heresy]] can unseal it.
 
 ---
 # References
@@ -13,4 +13,4 @@ It holds the [[Dying God's Domain]], sealed away. [[Lady Rhaziem the Spirit-Ward
 - [[Sir Peter Eadwild]]
 - [[Baldune Gravehammer]]
 - [[Princess Tariel Erralei]]
-- [[Lady Rhaziem the Spirit-Warden]]
+- [[Lady Rhaziem]]

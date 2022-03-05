@@ -1,0 +1,42 @@
+# 2022-03-04
+# Summay
+- [[Bloodfeather Caverns]]
+	- [[Keenaxe (Xamal)]] leads the way through the hills to the cavern.
+	- The party is helping the wounded members of the convoy.
+	- [[Elzaren]] plays a song of rest for the wounded.
+	- A soldier from [[Verlania]] approaches, [[Goddard]].
+		- They were supposed to escort [[Lady Rhaziem]] to the capitol, but she received a message and headed to [[Furion's Crossing]].
+		- She seemed pleased when they arrived, but after [[Edarin the Seer]]'s funeral, she seemed angry.
+		- They then headed to the [[Fallow Lands]] to the [[Tower of Dramorn]].
+		- They found the aftermath of the party's fights there.
+		- [[Usunaar]] asks him to find the party in [[Furion's Crossing]] later.
+	- A soldier from [[Earl Darcy Valan]] arrives to speak to [[Church]].
+		- The Earl would like to speak to him in private.
+		- Someone has revealed to him that [[Church]] is a [[Warforged]].
+		- The Earl asks him to keep watch since he does not require sleep.
+		- The Earl will keep his secret.
+	- Some of the Earl's men tell stories to [[Lady Rhaziem]] of the party's exploits, to her annoyance.
+	- The party keeps watch during the night while [[Church]] guards another part of the camp.
+	- [[Magfeel]] and [[Usunaar]] do not feel well, and [[Elzaren]] is too sleepy to keep watch. They all ate from the camp stew.
+		- [[Father Cyne]] believes it is some sort of poison. He has antitoxin.
+		- +90 xp to 6399 xp total.
+		- [[Elzaren]] spots a figure spying, casts Message to say "I see you", to which an unfamiliar voice replies "You better get your rest."
+	- The next morning, there are screams coming from deeper within the cavern and people missing.
+		- [[Keenaxe (Xamal)]] says it is a burial chamber back there.
+		- [[Elzaren]] asks him to come along to investigate.
+		- There is blood on the ground leading into the tunnels.
+		- [[Church]] investigates and finds other people poisoned as well.
+		- Someone thinks they saw a [[Verlania]] soldier dragging someone off.
+	- The party sends [[Cass]] to [[Earl Darcy Valan]] to warn him that [[Verlania]] is involved with the disappearances and the camp food without mentioning the [[Seals of Heresy]].
+- [[Bloodfeather Burial Chamber]]
+	- The party finds several survivors.
+	- There are undead standing motionless in the chamber.
+	- An adjacent chamber has [[Lady Rhaziem]].
+	- She threatens to have the undead kill the hostages.
+	- The party attacks!
+	- [[Lady Rhaziem]] teleports away!
+	- Many hostages die.
+	- 596 xp each to level 5!
+# Next Steps
+- The fight continues
+- On my turn: see if I can cut the bindings of the last survivor.

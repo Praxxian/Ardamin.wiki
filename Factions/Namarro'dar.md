@@ -17,7 +17,7 @@ A group of #woodelf from the [[Inkwoods]] that has been harassing [[Eastern Drem
 - [[Unknown Wood Elf]]
 - [[Mirophir]]
 - [[Earl Darcy Valan]]
-- [[Keenax (Xamal)]]
+- [[Keenaxe (Xamal)]]
 ## Factions
 - [[Goliath]]
 ## Settlements

@@ -2,6 +2,8 @@ Wild, untamed lands between civilizations. They can have intelligent creatures, 
 
 ---
 # References
+## Sessions
+- [[Session 39]]
 ## NPCs
 - [[Zirris]]
 ## Factions

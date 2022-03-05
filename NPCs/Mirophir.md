@@ -4,7 +4,7 @@ He is possibly the [[Unknown Wood Elf]] that lead an ambush of the party along t
 
 He turned the [[Namarro'dar]] against the [[Goliath]] tribe.
 
-[[Keenax (Xamal)]] claims he gets his power from a Fairy Queen (later revealed to be [[Titania]]), who makes him watch over the [[Shadow Temple]].
+[[Keenaxe (Xamal)]] claims he gets his power from a Fairy Queen (later revealed to be [[Titania]]), who makes him watch over the [[Shadow Temple]].
 
 ---
 # References
@@ -18,7 +18,7 @@ He turned the [[Namarro'dar]] against the [[Goliath]] tribe.
 - [[Session 37]]
 ## NPCs
 - [[Unknown Wood Elf]]
-- [[Keenax (Xamal)]]
+- [[Keenaxe (Xamal)]]
 - [[Titania]]
 ## Settlements
 - [[Furion's Crossing Ruins]]

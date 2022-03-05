@@ -6,6 +6,8 @@ He resides in [[Camp Theod]]. On the way to [[Edarin the Seer]]'s funeral, he wa
 
 With help from the party, [[Father Cyne]] was able to develop a cure from [[Scale Stool]].
 
+He is one of the few people who know that [[Church]] is a [[Warforged]].
+
 ---
 # References
 ## Sessions
@@ -19,6 +21,7 @@ With help from the party, [[Father Cyne]] was able to develop a cure from [[Scal
 - [[Session 30]]
 - [[Session 36]]
 - [[Session 37]]
+- [[Session 39]]
 ## NPCs
 - [[Sir Aaron Colesmith]]
 - [[Father Cyne]]

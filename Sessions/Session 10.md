@@ -11,12 +11,12 @@
 		- The [[Goblins]] were picked up for reinforcements.
 - Back at [[Our Lady of Wonder]]
 	- The party updates [[Obras the Flame-Wielder]]
-	- He mentions that [[Lady Rhaziem the Spirit-Warden]]'s magical training and rise are relatively unknown.
+	- He mentions that [[Lady Rhaziem]]'s magical training and rise are relatively unknown.
 	- She left the church already.
 	- The Drow was named [[Cain]]. Not part of the [[Blackswords]], but was in charge of directing them.
 	- [[Goblins]] are at the [[Tower of Dramorn]].
 	- [[Legate Bayton]] is in charge of the [[Blackswords]] at the tower. He hired the [[Goblins]] due to something that spooked the troops. Maybe [[Rotclaw Gnolls]]?
-	- No sight of [[Lady Rhaziem the Spirit-Warden]] leaving town.
+	- No sight of [[Lady Rhaziem]] leaving town.
 	- The party stays the night at [[The Glass Dragon Tavern]].
 	- Back to [[Our Lady of Wonder]] to research [[Rotclaw Gnolls]].
 		- Tactics: they attack weak targets, no honor/glory, no survivors, and only take spoils with a utilitarian purpose.

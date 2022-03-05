@@ -19,18 +19,18 @@
 	- The party's coach is driven out to meet them. [[Earl Darcy Valan]] needs someone to guard the wounded.
 - [[Sylvan Road]]
 	- A scout spots a party of 5 figures mounted
-		- [[Lady Rhaziem the Spirit-Warden]]
+		- [[Lady Rhaziem]]
 		- 4 soldiers
 		- [[Verlania]]'s banners
-	- [[Lady Rhaziem the Spirit-Warden]] mentions she had visited the [[Tower of Dramorn]].
+	- [[Lady Rhaziem]] mentions she had visited the [[Tower of Dramorn]].
 	- She joins our position in the caravan.
 	- Another rider approaches from the west: there is no sign of [[Earl Peter Hawkstone]]'s forces. There are still [[Rotclaw Gnolls]] cutting him off from the town.
-	- [[Keenax (Xamal)]] suggests a secure position in the foothills of the [[Sunrise Mountains]].
+	- [[Keenaxe (Xamal)]] suggests a secure position in the foothills of the [[Sunrise Mountains]].
 		- [[Usunaar]] gives him a belt of Goliath scalps he recovered from [[Mirophir]].
-		- He will bury them in [[Bloodfeather Cavern]].
+		- He will bury them in [[Bloodfeather Caverns]].
 		- The Earl agrees with our endorsement.
-	- [[Lady Rhaziem the Spirit-Warden]] offers to take the party's "burden".
-		- She intends to the [[Bastion of Dread]].
+	- [[Lady Rhaziem]] offers to take the party's "burden".
+		- She intends to travel the [[Bastion of Dread]].
 		- Reveals she is centuries old!
 		- [[Usunaar]] senses three desecrated objects in her cart.
 # Next Steps

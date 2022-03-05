@@ -5,6 +5,6 @@ The capitol city of [[Verlania]].
 ## Sessions
 - [[Session 31]]
 ## NPCs
-- [[Lady Rhaziem the Spirit-Warden]]
+- [[Lady Rhaziem]]
 ## Factions
 - [[The Ship Bells]]

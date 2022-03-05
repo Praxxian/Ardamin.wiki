@@ -21,7 +21,9 @@ He resents human rule and has a pact to kill someone in power.
 - [[Session 26]]
 - [[Session 27]]
 - [[Session 31]]
+- [[Session 39]]
 ## NPCs
+- [[Earl Darcy Valan]]
 - [[Vano]]
 ## The Party
 - [[Sir Henrik]]

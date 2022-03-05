@@ -10,6 +10,6 @@ They are from the northern [[Sunrise Mountains]]. They used to be allied with [[
 - [[Session 29]]
 ## NPCs
 - [[Mirophir]]
-- [[Keenax (Xamal)]]
+- [[Keenaxe (Xamal)]]
 ## Settlements
 - [[Furion's Crossing Ruins]]

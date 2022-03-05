@@ -11,3 +11,4 @@ A fallen human empire in [[Kalas]]. It was destroyed during [[King Toborg]]'s re
 - [[King Toborg]]
 ## Factions
 - [[Azure Ward]]
+- [[Warforged]]

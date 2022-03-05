@@ -14,7 +14,7 @@
 	- Shadows shift at our presence and our footprints are left obvious to others.
 	- There is a muffled voice: male, older.
 		- There is a horse and [[Obras the Flame-Wielder]] tied up to the horse.
-		- [[Lady Rhaziem the Spirit-Warden]] is his captor. She is laying out shallow dishes.
+		- [[Lady Rhaziem]] is his captor. She is laying out shallow dishes.
 		- She pulls out a long spine-handled dagger.
 		- [[Usunaar]] suspects it is a trick of the [[Inkwoods]].
 		- [[Elzaren]] and [[Magfeel]] chat her up while [[Cass]] sneaks around, but she hears his Mage Hand and begins to attack us.

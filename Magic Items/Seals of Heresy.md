@@ -10,11 +10,12 @@ It is not clear if the [[Seals of Heresy]] can be destroyed or used to open and 
 - [[Session 04]]
 - [[Session 01]]
 - [[Session 07]]
+- [[Session 39]]
 ## NPCs
 - [[Sir Peter Eadwild]]
 - [[Baldune Gravehammer]]
 - [[Princess Tariel Erralei]]
-- [[Lady Rhaziem the Spirit-Warden]]
+- [[Lady Rhaziem]]
 - [[Edarin the Seer]]
 - [[Obras the Flame-Wielder]]
 ## Locations

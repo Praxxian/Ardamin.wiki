@@ -22,6 +22,7 @@ He has left several clues and hints for the party due to his divination powers.
 - [[Session 07]]
 - [[Session 12]]
 - [[Session 24]]
+- [[Session 39]]
 ## NPCs
 - [[Obras the Flame-Wielder]]
 - [[Earl Darcy Valan]]

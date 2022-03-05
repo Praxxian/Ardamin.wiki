@@ -15,6 +15,7 @@ He used evil magic in his rebellion from the [[Sorceress of Wyrmstone]], who dre
 - [[Sorceress of Wyrmstone]]
 ## Factions
 - [[Raeyan Empire]]
+- [[Warforged]]
 ## Locations
 - [[Bastion of Dread]]
 ## Magic Items

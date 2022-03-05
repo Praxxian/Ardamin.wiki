@@ -18,6 +18,7 @@ A town in [[Eastern Dreminia]] and has a river to the east as a barrier against 
 - [[Session 22]]
 - [[Session 29]]
 - [[Session 36]]
+- [[Session 39]]
 ## NPCs
 - [[The Hunger]]
 - [[Jonas]]
