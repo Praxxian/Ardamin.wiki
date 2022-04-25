@@ -11,5 +11,6 @@
 - [[Blackswords]]
 ## NPCs
 - [[Earl Peter Hawkstone]]
+- [[Sigurd Bartosz]]
 ## The Party
 - [[Elzaren]]

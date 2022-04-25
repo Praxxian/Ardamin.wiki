@@ -114,6 +114,7 @@
 - [[Robert]]
 - [[Sage Ceril Greenfield]]
 - [[Shade Edarin]]
+- [[Sigurd Bartosz]]
 - [[Silvanus]]
 - [[Sir Aaron Colesmith]]
 - [[Sir Gilmont]]

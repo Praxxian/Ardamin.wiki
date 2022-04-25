@@ -17,6 +17,8 @@ He is currently leading an army to defend [[Furion's Crossing]] against [[Rotcla
 - [[Session 42]]
 ## Factions
 - [[Blackswords]]
+## NPCs
+- [[Sigurd Bartosz]]
 ## The Party
 - [[Elzaren]]
 ## Settlements

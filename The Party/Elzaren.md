@@ -68,5 +68,6 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 - [[Earl Peter Hawkstone]]
 - [[Jonas]]
 - [[Sage Ceril Greenfield]]
+- [[Sigurd Bartosz]]
 ## The Party
 - [[Geron Grunewald]]
