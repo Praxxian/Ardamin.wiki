@@ -9,12 +9,12 @@
 		- He offers the power of the forest to use against [[Mirophir]].
 		- [[Mirophir]] hates the humans who settled in [[Furion's Crossing]].
 		- The party rejects his offer, and [[Ozzikaud]] promises he will not forget.
-	- Druids had the following on them: +1 leather armor, druidic focuses, letter in Elvish: "[[Oro Fleshseeker]] is in position near the [[Gulrush]] and is ready to strike. When you dispatch of the interlopers, keep the humans at bay."
+	- Druids had the following on them: +1 leather armor, druidic focuses, letter in Elvish: "[[Orro Fleshseeker]] is in position near the [[Gulrush]] and is ready to strike. When you dispatch of the interlopers, keep the humans at bay."
 	- The party decides to break the siege at [[Camp Theod]].
 	- The party heads back to [[Ianlar Duskvale]] to leave the temple.
 - [[Inkwoods]]
 	- A dryad approaches and commends the party on not freeing [[Ozzikaud]].
-		- [[Titania]] cannot attack [[Mirophir]], but can help us with the [[Rotclaw Gnolls]], lead by [[Oro Fleshseeker]].
+		- [[Titania]] cannot attack [[Mirophir]], but can help us with the [[Rotclaw Gnolls]], lead by [[Orro Fleshseeker]].
 		- If the party attacks them, [[Titania]] will grant the party a boon.
 			- Small blue and white mushrooms. They would allow the party to travel invisibly.
 			- She can also give us scrolls of sleep, bless (?), hunter's mark, hex 

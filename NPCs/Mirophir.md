@@ -9,8 +9,8 @@ He turned the [[Namarro'dar]] against the [[Goliath]] tribe.
 ---
 # References
 ## Sessions
-- [[Session 05]]
 - [[Session 12]]
+- [[Session 05]]
 - [[Session 29]]
 - [[Session 34]]
 - [[Session 35]]

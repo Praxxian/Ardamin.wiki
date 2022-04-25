@@ -10,8 +10,8 @@ These pale green spectres haunt [[Camp Theod]].
 ---
 # References
 ## Sessions
+- [[Session 12]]
 - [[Session 13]]
 - [[Session 17]]
-- [[Session 12]]
 ## NPCs
 - [[Zirris]]

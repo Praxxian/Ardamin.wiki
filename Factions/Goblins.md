@@ -3,15 +3,15 @@ A group of #goblin mercenaries have been aiding the [[Blackswords]] in [[Furion'
 ---
 # References
 ## Sessions
+- [[Session 22]]
+- [[Session 27]]
+- [[Session 04]]
+- [[Session 12]]
+- [[Session 24]]
 - [[Session 10]]
 - [[Session 05]]
 - [[Session 19]]
-- [[Session 04]]
-- [[Session 12]]
-- [[Session 22]]
-- [[Session 24]]
-- [[Session 27]]
-## NPCs
-- [[Legate Bayton]]
 ## Locations
 - [[Forest Ruins]]
+## NPCs
+- [[Legate Bayton]]

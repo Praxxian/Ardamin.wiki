@@ -1,0 +1,51 @@
+# 2022-04-15
+# OOC
+ - Group name ideas
+	- Blasphemous Brotherhood
+	- Pious Heretics
+	- Dreadguard
+	- Shadow of Dramorn
+	**- Seer's Shadows (Winner)**
+- Downtime Ideas
+	- Carousing with Earl's court.
+	- Research into the [[Dying God]].
+# Summay
+- Downtime
+	- [[Usunaar]] is leaving the [[Grimfeast]] with [[Sage Ceril Greenfield]] for him to research.
+		- The [[Grimfeast]] begins to smolder as it enters [[Our Lady of Wonder]].
+		- He decides to attune to it despite the Ceril's warnings.
+	- [[Usunaar]] learns 2 new potions from a herbalist at [[The Pressed Leaf]].
+	- [[Elzaren]] asks to research the [[Dying God]], but [[Sage Ceril Greenfield]] says it may be difficult to identify it.
+		- He hands over [[Endarin's Spellbook]]. (275  XP)
+			- [[Sage Ceril Greenfield]] seems puzzled by a section on the [[Tower of Dramorn]]. He believes the tower can be moved.
+		- The other temple leaders may need to coordinate to uncover that information.
+			- It will take 40gp in tithes and materials.
+			- A dying god is a rare event.
+			- There is a notable story of a god slain by a mortal, the original God of Death, slain by and Elf who became the Raven Queen.
+			- He found a location of a temple to the original God of Death.
+	- [[Church]] carouses with the lower class
+		- Meets a halfling [[Joanne Wake]] at a general store.
+		- A dwarf [[Fusi]], an apprentice blacksmith.
+		- A half-orc [[Zluba]] hired muscle.
+		- He visits [[Father Rain]] to tease breaking him out without intending to follow through.
+			- [[Click-Clack]] is gone!
+	- [[Magfeel]] wants to carouse with [[Church]]
+		- He learns that [[Church]] is likely a [[Warforged]].
+		- [[Church]] asks him to keep it secret.
+- Knighting
+	- There are festivities, including a tournament.
+	- [[Earl Darcy Valan]] in ceremonial armor meets us at the river bank.
+	- The party kneels in the shallows to take the [[Knight of the Crossing Oath]].
+	- [[Sir Helmen Upcott]] delivers a ceremonial sword to perform the deed.
+	- Each party member receives a silvered short sword
+	- Loot totaling: 2400 cp, 1300 sp, 60 gp, 2 x diamond (50 gp), 2 x chrysoprase (50 gp), 3 x quartz (50 gp), zircon (50 gp).
+		- Total gp: 614
+		- 5-way split: 122gp 8sp
+- Tournament
+	- [[Sigurd Bartosz]] figures out the [[Elzaren]] is [[Geron Grunewald]].
+	- They duel with spells
+		- Land 3 spells with saves OR bring the opponent to 0 HP OR incapacitate them
+# Next Steps
+- Sell mundane gear by message.
+- Wizard Duel! Wizard Duel!! WIZARD DUEL!!!
+- More downtime

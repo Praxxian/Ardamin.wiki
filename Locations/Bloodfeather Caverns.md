@@ -7,3 +7,4 @@ It has figures of giant warriors and animal totems.
 ## Sessions
 - [[Session 37]]
 - [[Session 39]]
+- [[Session 41]]

@@ -1,0 +1,36 @@
+# 2022-04-01
+# Summay
+- [[Furion's Crossing Ruins]]
+	- The party rushes to meet [[Earl Darcy Valan]]'s forces.
+	- [[Earl Peter Hawkstone]] is moving his troops across the riverbank.
+	- A hulking white Gnoll swings a three-headed flail: [[Orro Fleshseeker]]
+	- [[Vano]] is dragged into some other plane upon being defeated.
+	- Upon defeating [[Orro Fleshseeker]], [[Earl Peter Hawkstone]] arrives with his host to scatter the [[Rotclaw Gnolls]].
+		- XP: 1288 (total 9148)
+	- [[Usunaar]] recovers the [[Grimfeast]] from the battlefield, but hears a menacing voice say "you're not hungry enough to wield me, yet!"
+	- [[Cass]] drives the wagon back into town with the party.
+- [[Furion's Crossing]]
+	- Citizens throw flowers into the water to welcome the victors back into town.
+	- [[Captain Eli Deuli]] organizes volunteers to care for the wounded.
+	- [[Mother Bonhuer]] and other clerics deal with the dead.
+	- Spirits are high.
+	- [[Usunaar]] helps the wounded.
+	- [[Church]] looks 
+	- [[Elzaren]] spins tall tales at [[The Glass Dragon Tavern]] with [[Magfeel]]. 
+	- [[Sir Gilmont]] tells [[Usunaar]] that [[Obras the Flame-Wielder]] wants to speak with the party at [[Stonewarden Keep]]. [[Ames]] relays the same message to the others.
+	- [[Magfeel]] agrees to help a patron woo a bar maid.
+- [[Stonewarden Keep]]
+	- [[Earl Darcy Valan]], [[Earl Peter Hawkstone]], [[Obras the Flame-Wielder]], and [[Sigurd Bartosz]] meet.
+	- [[Elzaren]] is not recognized as [[Geron Grunewald]].
+	- [[Obras the Flame-Wielder]] is upset at [[Earl Darcy Valan]] for not doing enough to help [[Edarin the Seer]], instead expanding mining in the area.
+	- [[Earl Darcy Valan]] will throw a ceremony to honor the party tomorrow with honorary titles.
+	- [[Elzaren]] mentions [[Lady Rhaziem]]'s plans for the [[Bastion of Dread]], but does not mention the [[Seals of Heresy]] in the company of others.
+	- There is not enough support to move against [[Verlania]] presently, so going after [[Lady Rhaziem]] would be dangerous.
+	- [[Earl Darcy Valan]] will support [[Obras the Flame-Wielder]]'s attempts to persuade [[King Tacitus Gilbard]] to stand against [[Verlania]].
+	- [[Obras the Flame-Wielder]] wants to create an order to keep an eye on [[Lady Rhaziem]]'s plans: [[Foci]]. It can be mentioned to the "right people" for aid.
+	- The party plans to find the other [[Seals of Heresy]] and secure them.
+	- [[Obras the Flame-Wielder]] asks us how to refer to us
+	- Additional XP: 275 (9423 total)
+# Next Steps
+- A ceremony to become knights
+- Possible downtime

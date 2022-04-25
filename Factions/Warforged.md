@@ -4,5 +4,6 @@ Created under the orders of [[Emperor Canto]] during [[King Toborg]]'s rebellion
 # References
 ## Sessions
 - [[Session 39]]
+- [[Session 43]]
 ## NPCs
 - [[Earl Darcy Valan]]

@@ -2,11 +2,11 @@ An Elvish realm in [[Kalas]].
 
 ---
 # References
+## Sessions
+- [[Session 07]]
+- [[Session 08]]
 ## Notes and Books
 - [[Note from Edarin's Study]]
-## Sessions
-- [[Session 08]]
-- [[Session 07]]
 ## NPCs
 - [[Baron Robert Davencolt]]
 - [[Princess Tariel Erralei]]

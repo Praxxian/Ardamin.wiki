@@ -3,9 +3,9 @@ Grows with dead bodies. It was turned into a potion to cure [[Earl Darcy Valan]]
 ---
 # References
 ## Sessions
+- [[Session 23]]
 - [[Session 16]]
 - [[Session 20]]
-- [[Session 23]]
 - [[Session 29]]
 ## NPCs
 - [[Earl Darcy Valan]]

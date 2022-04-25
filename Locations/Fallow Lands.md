@@ -4,8 +4,6 @@ Wild, untamed lands between civilizations. They can have intelligent creatures, 
 # References
 ## Sessions
 - [[Session 39]]
-## NPCs
-- [[Zirris]]
 ## Factions
 - [[Dreminia]]
 ## Locations
@@ -15,5 +13,7 @@ Wild, untamed lands between civilizations. They can have intelligent creatures, 
 - [[Inkwoods]]
 - [[Gloommire]]
 - [[Bastion of Dread]]
+## NPCs
+- [[Zirris]]
 ## Settlements
 - [[Furion's Crossing]]

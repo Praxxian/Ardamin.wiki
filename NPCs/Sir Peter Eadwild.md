@@ -3,7 +3,7 @@ A #deceased #human knight who lead the final charge against [[King Toborg]]'s fo
 ---
 # References
 ## Sessions
-- [[Session 05]]
 - [[Session 07]]
+- [[Session 05]]
 ## Magic Items
 - [[Shield of Eadwild]]

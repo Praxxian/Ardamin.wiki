@@ -13,6 +13,8 @@ He is currently leading an army to defend [[Furion's Crossing]] against [[Rotcla
 - [[Session 29]]
 - [[Session 33]]
 - [[Session 37]]
+- [[Session 40]]
+- [[Session 42]]
 ## Factions
 - [[Blackswords]]
 ## The Party

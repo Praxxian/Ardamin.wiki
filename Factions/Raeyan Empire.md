@@ -2,13 +2,13 @@ A fallen human empire in [[Kalas]]. It was destroyed during [[King Toborg]]'s re
 
 ---
 # References
-## Notes and Books
-- [[The Elves of the Hollow Mountain]]
-- [[Great Bards of History Volume IV]]
 ## Sessions
 - [[Session 07]]
-## NPCs
-- [[King Toborg]]
 ## Factions
 - [[Azure Ward]]
 - [[Warforged]]
+## Notes and Books
+- [[The Elves of the Hollow Mountain]]
+- [[Great Bards of History Volume IV]]
+## NPCs
+- [[King Toborg]]

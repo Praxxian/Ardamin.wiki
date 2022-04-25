@@ -7,7 +7,7 @@ A temple dedicated to the [[Raven Queen]] located in [[Furion's Crossing]].
 ---
 # References
 ## Sessions
-- [[Session 04]]
 - [[Session 07]]
+- [[Session 04]]
 ## NPCs
 - [[Mother Bonhuer]]

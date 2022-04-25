@@ -9,8 +9,8 @@ The party and Zix were able to overthrow [[Chief Zosso]] and establish him as ch
 - [[Session 16]]
 - [[Session 17]]
 - [[Session 37]]
+## Factions
+- [[Mine Kobolds]]
 ## NPCs
 - [[Sneg]]
 - [[Chief Zosso]]
-## Factions
-- [[Mine Kobolds]]
