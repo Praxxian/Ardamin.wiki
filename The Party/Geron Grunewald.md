@@ -7,10 +7,10 @@
 - [[Session 33]]
 - [[Session 42]]
 - [[Session 43]]
-## Factions
-- [[Blackswords]]
 ## NPCs
 - [[Earl Peter Hawkstone]]
 - [[Sigurd Bartosz]]
+## Factions
+- [[Blackswords]]
 ## The Party
 - [[Elzaren]]

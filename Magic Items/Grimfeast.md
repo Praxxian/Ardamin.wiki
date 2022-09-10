@@ -11,3 +11,4 @@ After [[Usunaar]] attunes to it, he learns its name is Grimfeast.
 ## Sessions
 - [[Session 42]]
 - [[Session 43]]
+- [[Session 45]]

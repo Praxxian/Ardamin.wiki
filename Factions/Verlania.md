@@ -9,10 +9,10 @@ It's symbol is a castle over waves.
 - [[Session 37]]
 - [[Session 39]]
 - [[Session 42]]
-## Factions
-- [[Raeyan Empire]]
 ## NPCs
 - [[King Toborg]]
+## Factions
+- [[Raeyan Empire]]
 ## Settlements
 - [[The Painted Church]]
 - [[Esaport]]

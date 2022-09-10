@@ -2,14 +2,14 @@ An Archshade imprisoned within the [[Shadow Temple]] by [[Titania]]. The [[Inkwo
 
 ---
 # References
+## Notes and Books
+- [[Shadow Temple Text]]
+- [[Shadow Temple Altar Inscription]]
 ## Sessions
 - [[Session 34]]
 - [[Session 35]]
 - [[Session 36]]
-## Locations
-- [[Shadow Temple]]
-## Notes and Books
-- [[Shadow Temple Text]]
-- [[Shadow Temple Altar Inscription]]
 ## NPCs
 - [[Titania]]
+## Locations
+- [[Shadow Temple]]

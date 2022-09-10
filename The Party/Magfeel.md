@@ -2,9 +2,10 @@ A #woodelf Hunter Ranger. He is searching for whoever is hunting Ibex around the
 
 ---
 # References
+## Notes and Books
+- [[Yalir's Note]]
+- [[The Elves of the Hollow Mountain]]
 ## Sessions
-- [[Session 12]]
-- [[Session 08]]
 - [[Session 00]]
 - [[Session 16]]
 - [[Session 06]]
@@ -15,6 +16,8 @@ A #woodelf Hunter Ranger. He is searching for whoever is hunting Ibex around the
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
+- [[Session 08]]
+- [[Session 12]]
 - [[Session 30]]
 - [[Session 31]]
 - [[Session 32]]
@@ -26,9 +29,8 @@ A #woodelf Hunter Ranger. He is searching for whoever is hunting Ibex around the
 - [[Session 41]]
 - [[Session 42]]
 - [[Session 43]]
-## Notes and Books
-- [[The Elves of the Hollow Mountain]]
-- [[Yalir's Note]]
+- [[Session 44]]
+- [[Session 45]]
 ## NPCs
 - [[Amim]]
 - [[Yalir]]

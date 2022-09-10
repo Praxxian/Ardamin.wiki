@@ -5,5 +5,5 @@ The #human king of [[Dreminia]].
 ## Sessions
 - [[Session 42]]
 ## NPCs
-- [[Obras the Flame-Wielder]]
 - [[Edarin the Seer]]
+- [[Obras the Flame-Wielder]]

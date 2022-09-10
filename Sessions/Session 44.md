@@ -1,0 +1,31 @@
+# 2022-04-29
+# Summay
+- [[Furion's Crossing]] Tournament
+	- 175 xp for the week (9873 total).
+	- [[Sigurd Bartosz]] has challenges [[Elzaren]] to a magic duel.
+	- [[Elzaren]] wins! [[Sigurd Bartosz]] will not tell [[Earl Peter Hawkstone]] about his secret due to the embarrassment.
+	- 180 xp for the duel (10053 total).
+	- A woman screams in the river. There are bodies and debris.
+		- Some of the bodies are mangled.
+	- The party goes to [[The Town Mare]] ran by a woman named [[Alice]] to purchase horses.
+		- [[Elzaren]] and [[Church]] buy horses.
+		- Horse + tack = 85gp
+- [[Loch Gulrush]]
+	- The party heads north along the east side of the river.
+	- Smoke rising from a rocky outcrop.
+	- Atop the cliff are two tents.
+	- The party charges in to assess the situation.
+	- The camp appears abandoned with scattered equipment.
+	- The gear and tents look similar to those at [[Camp Theod]].
+	- A dwarf woman is in one of the tents and is afraid of something down by the lake. Her apron stained with black powder.
+		- She describes a creature that came from the lake: huge, scales, terrible sound, ripped men to shreds, possible several creatures or several heads.
+		- [[Umud]] sent them to blast the cliffs for more [[Star Metal]].
+	- [[Magfeel]] begins to track the creature, which dragged its belly along the sand, back to the crevasse.
+	- [[Usunaar]] studies its marks and determines it is not a creature of nature.
+	- There is a large iron mask of dwarven origin, too large to be worn by a person.
+	- Entering the crevasse, the Hydra attacks, but the party defeats it.
+		- 975 xp (11028 total)
+	- There is some writing on the wall.
+# Next Steps
+- Investigate the wall writing.
+- Explore the crevasse.

@@ -5,5 +5,6 @@ A wizard in the employ of [[Earl Peter Hawkstone]]. He harbors a grudge against 
 ## Sessions
 - [[Session 42]]
 - [[Session 43]]
+- [[Session 44]]
 ## The Party
 - [[Elzaren]]

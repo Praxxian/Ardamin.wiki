@@ -55,6 +55,7 @@
 - [[Tariel's Spear]]
 # Notes and Books
 - [[Bloody Note]]
+- [[Broken Chamber Wall Etching]]
 - [[Dramorn's Encyclopedia Magicka]]
 - [[Dramorn's Ruined Notes]]
 - [[Gnome of Brass, Men of Metal]]
@@ -178,6 +179,9 @@
 - [[Session 41]]
 - [[Session 42]]
 - [[Session 43]]
+- [[Session 44]]
+- [[Session 45]]
+- [[Session 46]]
 # Settlements
 - [[Ballicaster]]
 - [[Camp Theod]]

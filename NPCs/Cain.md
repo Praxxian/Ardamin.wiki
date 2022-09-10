@@ -3,9 +3,9 @@ A spellcasting #drow who helped kill [[Edarin the Seer]]. The party killed him a
 ---
 # References
 ## Sessions
+- [[Session 10]]
 - [[Session 01]]
 - [[Session 07]]
-- [[Session 10]]
 ## NPCs
-- [[Earl Peter Hawkstone]]
 - [[Edarin the Seer]]
+- [[Earl Peter Hawkstone]]

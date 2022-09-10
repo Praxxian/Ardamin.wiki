@@ -2,13 +2,10 @@ A #halfelfoni Paladin with the Oath of Glory.
 
 ---
 # References
+## Notes and Books
+- [[Yalir's Note]]
+- [[The Onis of the Forest]]
 ## Sessions
-- [[Session 23]]
-- [[Session 27]]
-- [[Session 12]]
-- [[Session 08]]
-- [[Session 25]]
-- [[Session 24]]
 - [[Session 03]]
 - [[Session 15]]
 - [[Session 13]]
@@ -20,21 +17,26 @@ A #halfelfoni Paladin with the Oath of Glory.
 - [[Session 18]]
 - [[Session 19]]
 - [[Session 20]]
-- [[Session 30]]
+- [[Session 08]]
+- [[Session 12]]
+- [[Session 23]]
+- [[Session 24]]
+- [[Session 25]]
+- [[Session 27]]
 - [[Session 29]]
+- [[Session 30]]
 - [[Session 31]]
 - [[Session 33]]
 - [[Session 34]]
 - [[Session 36]]
 - [[Session 37]]
 - [[Session 39]]
-- [[Session 40]]
 - [[Session 41]]
+- [[Session 40]]
 - [[Session 42]]
 - [[Session 43]]
-## Notes and Books
-- [[The Onis of the Forest]]
-- [[Yalir's Note]]
+- [[Session 44]]
+- [[Session 45]]
 ## NPCs
 - [[Yalir]]
 - [[Water Elemental]]
