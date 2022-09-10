@@ -31,7 +31,7 @@
 			- We killed their god, the Hydra.
 			- The party agrees to follow them back to [[Broken Chamber]].
 - [[Broken Chamber]] (again)
-	- 	They swim down towards a hatch that requires two of them to open.
+	- They swim down towards a hatch that requires two of them to open.
 		- The opening has an iridescent barrier, leading to air.
 - [[Terminal]]
 	-  On the wall opposite the opening is a carving of the hydra, surrounded by fish men.
@@ -42,7 +42,7 @@
 	- [[Chum]] (his brother?) leads us to the archpriest, his father, [[Frig]].
 	- [[Church]] tells the archpriest we defeated the Hydra easily.
 	- He wants to decide the party's fate: the party owes him two gods.
-	- [[Magfeel]] tries to offer him a glowing staff as some sort of trapped god.
+	- [[Magfeel]] tries to offer him a glowing staff as some sort of trapped god: [[Aldeez]].
 		- He buys it, and gives the party two tides to bring another god.
 # Next Steps
 - Come up with another a god for [[Frig]].
