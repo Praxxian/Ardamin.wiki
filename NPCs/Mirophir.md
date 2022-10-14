@@ -9,16 +9,18 @@ He turned the [[Namarro'dar]] against the [[Goliath]] tribe.
 ---
 # References
 ## Sessions
+- [[Session 34]]
+- [[Session 35]]
 - [[Session 05]]
 - [[Session 12]]
 - [[Session 29]]
-- [[Session 34]]
-- [[Session 35]]
-- [[Session 36]]
 - [[Session 37]]
+- [[Session 36]]
 ## NPCs
 - [[Unknown Wood Elf]]
-- [[Keenaxe (Xamal)]]
 - [[Titania]]
+- [[Keenaxe (Xamal)]]
+## Magic Items
+- [[Mirophir's Bow]]
 ## Settlements
 - [[Furion's Crossing Ruins]]

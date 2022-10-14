@@ -6,11 +6,11 @@
 		- He was going to meet [[Blackswords]].
 		- Indicates a crime group known as [[The Ship Bells]] was hired for the job.
 		- His name is [[Click-Clack]].
-	- [[Father Rain]] says [[Obras the Flame-Wielder]] questioned them and killed them immediately.
-		- [[Obras the Flame-Wielder]] asked about the drow and who hired them.
+	- [[Father Rain]] says [[Obras]] questioned them and killed them immediately.
+		- [[Obras]] asked about the drow and who hired them.
 		- The [[Goblins]] were picked up for reinforcements.
 - Back at [[Our Lady of Wonder]]
-	- The party updates [[Obras the Flame-Wielder]]
+	- The party updates [[Obras]]
 	- He mentions that [[Lady Rhaziem]]'s magical training and rise are relatively unknown.
 	- She left the church already.
 	- The Drow was named [[Cain]]. Not part of the [[Blackswords]], but was in charge of directing them.

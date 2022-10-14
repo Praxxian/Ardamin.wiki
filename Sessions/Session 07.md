@@ -8,7 +8,7 @@
 	- The party learns [[Camp Theod]] is three days of travel by foot.
 	- The party collects their bounty from [[Captain Eli Deuli]] and learns some things.
 		- He seems to think the party has a history together.
-		- [[Obras the Flame-Wielder]] is waiting for us at [[Our Lady of Wonder]].
+		- [[Obras]] is waiting for us at [[Our Lady of Wonder]].
 		- The party collects the remaining 30GP.
 		- The party should warn [[Camp Theod]] about the [[Rotclaw Gnolls]].
 		- [[Gamblesons]] makes wagons.
@@ -21,7 +21,7 @@
 		- She wanted her ashes scattered in the [[Orrandor]], the town of her birth.
 		- The party get directions to the baron's estate.
 	- The party go to [[Our Lady of Wonder]]
-		- [[Obras the Flame-Wielder]] is waiting for us. He seems to have heard of [[Geron Grunewald]].
+		- [[Obras]] is waiting for us. He seems to have heard of [[Geron Grunewald]].
 		- The party show him the [[Shield of Eadwild]].
 		- It is an artifact from [[King Toborg]]'s rebellion (400 years ago).
 		- The [[Sorceress of Wyrmstone]] found knowledge of a [[Dying God]].
@@ -43,12 +43,12 @@
 			- [[Gnome of Brass, Men of Metal]]
 		- Contacts in [[Witpool]] revealed [[Earl Peter Hawkstone]] tried to hire [[Blackswords]] to catch me, but they were hired to go after [[Edarin the Seer]].
 		- It's not clear if the [[Seals of Heresy]] can be destroyed or used to open and defeat whatever is beyond the portal.
-		- [[Obras the Flame-Wielder]] will look into why the [[Cain]] would be pursuing the seal.
-		- [[Obras the Flame-Wielder]] produces a signed and sealed note to grant us an audience. The party gives it to [[Cass]].
+		- [[Obras]] will look into why the [[Cain]] would be pursuing the seal.
+		- [[Obras]] produces a signed and sealed note to grant us an audience. The party gives it to [[Cass]].
 		- Marks the [[Tower of Dramorn]] on our map.
 		- The party is getting some gold from him.
 # Next Steps
--   Get money from [[Obras the Flame-Wielder]]'s bodyguard.
+-   Get money from [[Obras]]'s bodyguard.
 -   Get info from [[Our Lady of Wonder]] on [[Rotclaw Gnolls]].
 -   Talk to [[Baron Robert Davencolt]].
 -   Supplies

@@ -6,7 +6,7 @@ _I've lost track of the days he's kept me here. Furion calls himself Dragon Lord
 
 _Finally, they've come to their senses. They say tomorrow they'll let me have the chest and release me. Turns out they'd rather not fess up to having it anyway. Told me I could have some company in the meanwhile as well._
 
-_I hear a terrible roar outside. Great Moradin, what foul creature has Furion summoned from the depths of the Loch?  The very waves sound like they're trying to escape its wrath._
+_I hear a terrible roar outside. Great [[Moradin]], what foul creature has Furion summoned from the depths of the [[Loch Gulrush|Loch]]?  The very waves sound like they're trying to escape its wrath._
 
 ---
 # References

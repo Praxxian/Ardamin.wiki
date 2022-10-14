@@ -6,31 +6,32 @@ He has left several clues and hints for the party due to his divination powers.
 
 ---
 # References
-## Notes and Books
-- [[Wrath of the Wind Duke]]
-- [[The Elves of the Hollow Mountain]]
-- [[Gnome of Brass, Men of Metal]]
-- [[Great Bards of History Volume IV]]
-- [[The Onis of the Forest]]
-- [[Bloody Note]]
-- [[Note from Edarin's Study]]
-- [[Dramorn's Ruined Notes]]
 ## Sessions
-- [[Session 04]]
+- [[Session 24]]
 - [[Session 01]]
-- [[Session 08]]
+- [[Session 04]]
 - [[Session 07]]
 - [[Session 12]]
-- [[Session 24]]
+- [[Session 08]]
 - [[Session 39]]
 - [[Session 42]]
+## Notes and Books
+- [[Bloody Note]]
+- [[Gnome of Brass, Men of Metal]]
+- [[Dramorn's Ruined Notes]]
+- [[Great Bards of History Volume IV]]
+- [[Note from Edarin's Study]]
+- [[The Onis of the Forest]]
+- [[Wrath of the Wind Duke]]
+- [[The Elves of the Hollow Mountain]]
+- [[Endarin's Spellbook]]
 ## NPCs
-- [[Obras the Flame-Wielder]]
-- [[Earl Darcy Valan]]
-- [[Earl Peter Hawkstone]]
 - [[Cain]]
 - [[Dramorn]]
+- [[Obras]]
 - [[Shade Edarin]]
+- [[Earl Peter Hawkstone]]
+- [[Earl Darcy Valan]]
 ## Factions
 - [[Blackswords]]
 ## Locations

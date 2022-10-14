@@ -6,4 +6,4 @@ The #human king of [[Dreminia]].
 - [[Session 42]]
 ## NPCs
 - [[Edarin the Seer]]
-- [[Obras the Flame-Wielder]]
+- [[Obras]]

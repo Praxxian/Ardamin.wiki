@@ -3,16 +3,18 @@ An extradimensional space located within the [[Tower of Dramorn]]. It previously
 ---
 # References
 ## Sessions
-- [[Session 24]]
 - [[Session 25]]
+- [[Session 24]]
 - [[Session 26]]
 - [[Session 27]]
+## Notes and Books
+- [[Endarin's Spellbook]]
 ## NPCs
-- [[Focal]]
 - [[Dramorn]]
-- [[Water Elemental]]
-- [[Vano]]
+- [[Focal]]
 - [[Shade Edarin]]
+- [[Vano]]
+- [[Water Elemental]]
 ## Magic Items
-- [[Shield of Eadwild]]
 - [[Forge]]
+- [[Shield of Eadwild]]

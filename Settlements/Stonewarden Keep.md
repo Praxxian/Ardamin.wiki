@@ -4,3 +4,5 @@
 # References
 ## Sessions
 - [[Session 42]]
+## NPCs
+- [[Furion]]

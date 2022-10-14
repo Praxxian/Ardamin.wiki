@@ -1,4 +1,4 @@
-A magic bow wielded by 
+A magic bow wielded by [[Mirophir]] before his demise.
 
 ---
 # References

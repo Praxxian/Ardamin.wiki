@@ -8,7 +8,7 @@
 		- They try to engage.
 		- MORE arrows, this time at them.
 	- The party gallops for the gates and makes it inside.
-	- [[Sir Aaron Colesmith]] says [[Obras the Flame-Wielder]] got [[Earl Peter Hawkstone]] to ride out with troops to secure [[Furion's Crossing]].
+	- [[Sir Aaron Colesmith]] says [[Obras]] got [[Earl Peter Hawkstone]] to ride out with troops to secure [[Furion's Crossing]].
 		- His scouts say [[Rotclaw Gnolls]] are fanning out in large numbers in the southern [[Inkwoods]] 
 	- [[Usunaar]] helps [[Father Cyne]] with a drought for [[Earl Darcy Valan]] using the [[Scale Stool]].
 	- A [[Goliath]] arrived at camp, injured and with info on [[Mirophir]] 

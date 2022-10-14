@@ -9,7 +9,7 @@
 	- [[Magfeel]] worked with someone at the [[Merchant's Guild]] who I didn't catch.
 - [[Our Lady of Wonder]]
 	- Site of the funeral.
-	- [[Obras the Flame-Wielder]] and [[Sage Ceril Greenfield]] are going over the itinerary.
+	- [[Obras]] and [[Sage Ceril Greenfield]] are going over the itinerary.
 	- Open to the public.
 	- [[Elzaren]], [[Cass]], and [[Magfeel]] are going to pay tribute.
 		- [[Elzaren]] tears down the house with an original number.
@@ -17,14 +17,14 @@
 		- Golden wyvern clasp.
 	- [[Lord Bertrand Godling]] is rude to us.
 	- [[Sage Ceril Greenfield]] gives a sermon.
-	- [[Obras the Flame-Wielder]] gives the eulogy.
+	- [[Obras]] gives the eulogy.
 	- The funeral interrupted by undead monsters
 	- Mysterious Kenku ([[Click-Clack]]) appears to go to [[Magfeel]] to steal the [[Shield of Eadwild]].
 	- [[Click-Clack]] ends up in manacles.
 		- 13 SP on him
 	- Interrogate [[Click-Clack]] in a cell with the town watch.
-	- The cells have scorch marks. [[Captain Eli Deuli]] says [[Obras the Flame-Wielder]] did it.
+	- The cells have scorch marks. [[Captain Eli Deuli]] says [[Obras]] did it.
 	- [[Elzaren]] gave him parchment to write who hired him.
 	- He indicates [[Lady Rhaziem]]!
 # Next Steps
--   Ask [[Father Rain]] about [[Obras the Flame-Wielder]] killing the other prisoners.
+-   Ask [[Father Rain]] about [[Obras]] killing the other prisoners.

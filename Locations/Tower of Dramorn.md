@@ -2,30 +2,31 @@ A worn sandstone tower, perched upon one of the few stretches of solid land in t
 
 ---
 # References
-## Notes and Books
-- [[Bloody Note]]
-- [[Note from Edarin's Study]]
 ## Sessions
-- [[Session 10]]
-- [[Session 17]]
-- [[Session 20]]
-- [[Session 07]]
 - [[Session 21]]
-- [[Session 22]]
 - [[Session 23]]
 - [[Session 24]]
 - [[Session 27]]
+- [[Session 17]]
+- [[Session 20]]
+- [[Session 07]]
+- [[Session 22]]
 - [[Session 37]]
+- [[Session 10]]
 - [[Session 39]]
 - [[Session 43]]
+## Notes and Books
+- [[Bloody Note]]
+- [[Dramorn's Encyclopedia Magicka]]
+- [[Note from Edarin's Study]]
 ## NPCs
-- [[Edarin the Seer]]
-- [[Legate Bayton]]
 - [[Dramorn]]
-- [[Water Elemental]]
+- [[Edarin the Seer]]
 - [[Fat Snub-nosed Goblin]]
+- [[Water Elemental]]
+- [[Legate Bayton]]
 ## Factions
-- [[Goblins]]
 - [[Blackswords]]
+- [[Goblins]]
 ## Locations
 - [[Edarin's Alcove]]

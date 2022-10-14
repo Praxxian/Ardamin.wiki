@@ -1,0 +1,31 @@
+# 2022-10-07
+# Summay
+- [[Terminal]]
+	- Searching the [[Terminal Drow]] bodies
+		- 4 bottles of poison
+		- 40gp, 8ep (split 4 ways)
+		- Brass cannister: magnifying glass with etchings, parchment, purple candle
+			- Perhaps best to ask [[Obras]].
+	- [[Ugmi]] and some guards approach to inquire.
+		- [[Magfeel]] uses water walking to demonstrate the power of [[Aldeez]].
+		- [[Elzaren]] warns them to look out for [[Terminal Drow]] preaching false gods.
+		- They just shove the [[Terminal Drow]] corpses into the water, where they are consumed by small carnivorous fishes.
+	- The party continues on to find [[Harp]] to ask about [[Mold]]. 
+		- She last saw him go into town for a drink at the only tavern in town. 7 days ago
+		- [[Clusk]] owed [[Mold]] the money. [[Mold]] was angry.
+	- The party heads to the tavern to follow up on [[Harp]]'s story.
+		- The barkeep confirms that he was there with [[Clusk]], who wanted to speak somewhere private.
+		- No one else followed them
+	- The party goes back to confront [[Clusk]]
+		- [[Clusk]] says he hit him with a rock at his home and dumped his body in the water.
+		- He owed his brother 82gp for a picture of a golden scepter.
+		- [[Elzaren]] and [[Usunaar]] think it should be up to [[Harp]] if his is arrested.
+		- [[Clusk]] pledges his sword to [[Harp]] and to bring her riches from foreign lands.
+		- 200xp each (11478xp total)
+	- The party resolves to make their way back to [[Furion's Crossing]] to resume their important work.
+- [[Loch Gulrush]]
+	- The party reunites with their horses. [[Maya]] bites [[Elzaren]].
+- [[Furion's Crossing]]
+	- The party arrives.
+# Next Steps
+- Figure out plans for town

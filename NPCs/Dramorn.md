@@ -12,12 +12,14 @@ He kept [[Focal]] as a prisoner, using his ability to gain knowledge from skulls
 # References
 ## Sessions
 - [[Session 25]]
+## Notes and Books
+- [[Dramorn's Encyclopedia Magicka]]
 ## NPCs
 - [[Edarin the Seer]]
 - [[Focal]]
 - [[Vano]]
 ## Locations
-- [[Tower of Dramorn]]
 - [[Edarin's Alcove]]
+- [[Tower of Dramorn]]
 ## Magic Items
 - [[Forge]]

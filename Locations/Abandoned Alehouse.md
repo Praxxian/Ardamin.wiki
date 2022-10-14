@@ -3,7 +3,7 @@ An abandoned alehouse south of [[Furion's Crossing Ruins]]. It was occupied by [
 ---
 # References
 ## Sessions
-- [[Session 03]]
 - [[Session 05]]
+- [[Session 03]]
 ## NPCs
 - [[Father Rain]]

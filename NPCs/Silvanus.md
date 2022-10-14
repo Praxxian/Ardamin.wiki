@@ -3,7 +3,7 @@ An Elven god of nature.
 ---
 # References
 ## Sessions
-- [[Session 03]]
 - [[Session 05]]
+- [[Session 03]]
 ## Settlements
 - [[Temple of the Blessed River]]

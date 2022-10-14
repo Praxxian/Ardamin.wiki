@@ -13,7 +13,7 @@
 	- There is a volley of arrows as we approach, but the attacks cease.
 	- Shadows shift at our presence and our footprints are left obvious to others.
 	- There is a muffled voice: male, older.
-		- There is a horse and [[Obras the Flame-Wielder]] tied up to the horse.
+		- There is a horse and [[Obras]] tied up to the horse.
 		- [[Lady Rhaziem]] is his captor. She is laying out shallow dishes.
 		- She pulls out a long spine-handled dagger.
 		- [[Usunaar]] suspects it is a trick of the [[Inkwoods]].

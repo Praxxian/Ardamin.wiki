@@ -4,31 +4,31 @@ He resents human rule and has a pact to kill someone in power.
 
 ---
 # References
-## Notes and Books
-- [[Gnome of Brass, Men of Metal]]
 ## Sessions
-- [[Session 03]]
-- [[Session 00]]
-- [[Session 09]]
-- [[Session 02]]
+- [[Session 45]]
+- [[Session 25]]
+- [[Session 24]]
+- [[Session 26]]
+- [[Session 04]]
+- [[Session 27]]
 - [[Session 17]]
+- [[Session 00]]
+- [[Session 20]]
+- [[Session 03]]
+- [[Session 02]]
 - [[Session 18]]
 - [[Session 19]]
-- [[Session 20]]
-- [[Session 04]]
-- [[Session 24]]
-- [[Session 25]]
-- [[Session 26]]
-- [[Session 27]]
+- [[Session 09]]
 - [[Session 31]]
 - [[Session 39]]
 - [[Session 41]]
 - [[Session 42]]
 - [[Session 43]]
 - [[Session 44]]
-- [[Session 45]]
+## Notes and Books
+- [[Gnome of Brass, Men of Metal]]
 ## NPCs
-- [[Earl Darcy Valan]]
 - [[Vano]]
+- [[Earl Darcy Valan]]
 ## The Party
 - [[Sir Henrik]]

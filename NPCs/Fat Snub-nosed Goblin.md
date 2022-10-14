@@ -3,5 +3,5 @@ A #deceased goblin who worked with the [[Blackswords]]. The party defeated him a
 ---
 # References
 ## Sessions
-- [[Session 22]]
 - [[Session 27]]
+- [[Session 22]]

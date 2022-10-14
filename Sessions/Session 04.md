@@ -11,11 +11,11 @@
 	- [[Steward Lucas]] greets us.
 	- The party describes [[Edarin the Seer]]'s death and ask him to inter him.
 	- The party then speaks to [[Sage Ceril Greenfield]].
-	- [[Elzaren]] mentions [[Obras the Flame-Wielder]] from the [[Bloody Note]].
-	- [[Sage Ceril Greenfield]] explains who [[Obras the Flame-Wielder]] and [[Edarin the Seer]] are.
+	- [[Elzaren]] mentions [[Obras]] from the [[Bloody Note]].
+	- [[Sage Ceril Greenfield]] explains who [[Obras]] and [[Edarin the Seer]] are.
 		- Also revealed that the [[Shield of Eadwild]] is one of the [[Seals of Heresy]] and gave a brief explanation of their relation to [[King Toborg]].
-		- Mentions [[Obras the Flame-Wielder]] will probably arrive in town soon.
-		- The party asks to be notified if [[Obras the Flame-Wielder]] shows up.
+		- Mentions [[Obras]] will probably arrive in town soon.
+		- The party asks to be notified if [[Obras]] shows up.
 		- [[Edarin the Seer]] had been researching [[King Toborg]] and [[Kenkus]].
 		- Advises discretion with the [[Seals of Heresy]].
 - [[Elzaren]] goes to [[Hide and Seek]] to have studded leather armor fixed and tailored.

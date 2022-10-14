@@ -1,4 +1,4 @@
-The #human knight accompanying [[Obras the Flame-Wielder]].
+The #human knight accompanying [[Obras]].
 
 ---
 # References

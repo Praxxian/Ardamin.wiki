@@ -5,14 +5,14 @@ They had [[Zirris]]' skull until the party defeated [[Chief Zosso]] and retrieve
 ---
 # References
 ## Sessions
-- [[Session 14]]
 - [[Session 15]]
+- [[Session 14]]
 - [[Session 13]]
 - [[Session 37]]
 ## NPCs
 - [[Sneg]]
-- [[Amim]]
 - [[Zix]]
+- [[Amim]]
 ## Factions
 - [[Shayford Mining Company]]
 ## Locations

@@ -6,12 +6,12 @@ He seems to have some sort of conflict with a [[Githyanki]].
 
 ---
 # References
+## Sessions
+- [[Session 25]]
+- [[Session 24]]
+- [[Session 26]]
 ## Notes and Books
 - [[Dramorn's Ruined Notes]]
-## Sessions
-- [[Session 24]]
-- [[Session 25]]
-- [[Session 26]]
 ## NPCs
 - [[Dramorn]]
 ## Locations

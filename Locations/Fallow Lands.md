@@ -9,11 +9,11 @@ Wild, untamed lands between civilizations. They can have intelligent creatures, 
 ## Factions
 - [[Dreminia]]
 ## Locations
-- [[Sunrise Mountains]]
-- [[Hollow Mountain]]
 - [[Fey Forest]]
-- [[Inkwoods]]
+- [[Hollow Mountain]]
 - [[Gloommire]]
+- [[Inkwoods]]
+- [[Sunrise Mountains]]
 - [[Bastion of Dread]]
 ## Settlements
 - [[Furion's Crossing]]

@@ -13,22 +13,24 @@ He is one of the few people who know that [[Church]] is a [[Warforged]].
 ## Sessions
 - [[Session 15]]
 - [[Session 16]]
-- [[Session 09]]
+- [[Session 12]]
 - [[Session 18]]
 - [[Session 19]]
-- [[Session 12]]
-- [[Session 29]]
 - [[Session 30]]
-- [[Session 36]]
+- [[Session 29]]
+- [[Session 09]]
 - [[Session 37]]
 - [[Session 39]]
-- [[Session 41]]
 - [[Session 40]]
+- [[Session 41]]
+- [[Session 36]]
 - [[Session 42]]
 - [[Session 43]]
+## Notes and Books
+- [[Knight of the Crossing Oath]]
 ## NPCs
-- [[Sir Aaron Colesmith]]
 - [[Father Cyne]]
+- [[Sir Aaron Colesmith]]
 ## Magic Items
 - [[Scale Stool]]
 ## Settlements
