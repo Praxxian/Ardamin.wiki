@@ -7,7 +7,7 @@ The party defeated him, but his corpse is suspciously missing.
 ---
 # References
 ## Sessions
+- [[Session 10]]
+- [[Session 22]]
 - [[Session 27]]
 - [[Session 28]]
-- [[Session 22]]
-- [[Session 10]]

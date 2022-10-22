@@ -3,11 +3,11 @@ A #halfelf baron in [[Furion's Crossing]]. His mother [[Indel Davencolt]] recent
 ---
 # References
 ## Sessions
-- [[Session 06]]
-- [[Session 07]]
-- [[Session 08]]
-- [[Session 09]]
 - [[Session 10]]
+- [[Session 06]]
+- [[Session 09]]
+- [[Session 08]]
+- [[Session 07]]
 ## NPCs
 - [[Indel Davencolt]]
 ## Settlements

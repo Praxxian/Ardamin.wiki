@@ -4,14 +4,14 @@ He used evil magic in his rebellion from the [[Sorceress of Wyrmstone]], who dre
 
 ---
 # References
+## Notes and Books
+- [[Bloody Note]]
 ## Sessions
 - [[Session 04]]
 - [[Session 07]]
-## Notes and Books
-- [[Bloody Note]]
 ## NPCs
-- [[Baldune Gravehammer]]
 - [[Sir Peter Eadwild]]
+- [[Baldune Gravehammer]]
 - [[Sorceress of Wyrmstone]]
 ## Factions
 - [[Raeyan Empire]]
@@ -19,8 +19,8 @@ He used evil magic in his rebellion from the [[Sorceress of Wyrmstone]], who dre
 ## Locations
 - [[Bastion of Dread]]
 ## Magic Items
-- [[Helm of Gravehammer]]
 - [[Seals of Heresy]]
 - [[Tariel's Spear]]
+- [[Helm of Gravehammer]]
 ## Settlements
 - [[Ballicaster]]

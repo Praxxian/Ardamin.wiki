@@ -11,7 +11,7 @@ It holds the [[Dying God's Domain]], sealed away. [[Lady Rhaziem]] implies the [
 - [[Session 37]]
 - [[Session 42]]
 ## NPCs
+- [[Sir Peter Eadwild]]
 - [[Baldune Gravehammer]]
 - [[Princess Tariel Erralei]]
-- [[Sir Peter Eadwild]]
 - [[Lady Rhaziem]]

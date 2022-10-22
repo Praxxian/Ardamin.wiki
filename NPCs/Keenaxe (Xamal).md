@@ -5,8 +5,8 @@ He permits the party to call him Keenax after proving their worth by killing a W
 ---
 # References
 ## Sessions
-- [[Session 30]]
 - [[Session 29]]
+- [[Session 30]]
 - [[Session 37]]
 - [[Session 39]]
 ## NPCs

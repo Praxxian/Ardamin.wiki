@@ -4,5 +4,6 @@ A forest in the [[Fallow Lands]] near the [[Sylvan Road]]. It is just south of t
 # References
 ## Sessions
 - [[Session 08]]
+- [[Session 49]]
 ## Locations
 - [[Hollow Mountain]]

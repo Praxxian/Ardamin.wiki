@@ -5,9 +5,10 @@ The party killed a Hydra that had once been worshipped as their god. In return, 
 ---
 # References
 ## Sessions
-- [[Session 46]]
 - [[Session 45]]
+- [[Session 46]]
 - [[Session 47]]
 - [[Session 48]]
+- [[Session 49]]
 ## Factions
 - [[Terminal Drow]]

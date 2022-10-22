@@ -3,8 +3,8 @@
 ---
 # References
 ## Sessions
-- [[Session 33]]
 - [[Session 07]]
+- [[Session 33]]
 - [[Session 42]]
 - [[Session 43]]
 ## NPCs

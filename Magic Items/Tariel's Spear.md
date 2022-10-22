@@ -4,5 +4,6 @@ One of the [[Seals of Heresy]] wielded by [[Princess Tariel Erralei]] during [[K
 # References
 ## Sessions
 - [[Session 07]]
+- [[Session 49]]
 ## NPCs
 - [[Princess Tariel Erralei]]

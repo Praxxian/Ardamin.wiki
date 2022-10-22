@@ -1,5 +1,6 @@
 # 
 - [[Home]]
+- [[T'sarran's Message]]
 # Factions
 - [[Azure Ward]]
 - [[Blackswords]]
@@ -190,6 +191,7 @@
 - [[Session 46]]
 - [[Session 47]]
 - [[Session 48]]
+- [[Session 49]]
 # Settlements
 - [[Ballicaster]]
 - [[Camp Theod]]

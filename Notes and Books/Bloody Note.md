@@ -12,6 +12,6 @@ The author is [[Obras]] who planned to meet [[Edarin the Seer]] at [[Our Lady of
 ---
 # References
 ## Sessions
-- [[Session 01]]
-- [[Session 04]]
 - [[Session 02]]
+- [[Session 04]]
+- [[Session 01]]

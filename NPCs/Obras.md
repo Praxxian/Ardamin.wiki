@@ -6,16 +6,17 @@ Known as The Flame Wielder. A #human wizard and royal advisor to [[King Tacitus 
 
 ---
 # References
+## Notes and Books
+- [[Bloody Note]]
 ## Sessions
+- [[Session 10]]
+- [[Session 09]]
 - [[Session 04]]
 - [[Session 07]]
 - [[Session 29]]
-- [[Session 09]]
 - [[Session 31]]
-- [[Session 10]]
 - [[Session 42]]
 - [[Session 48]]
-## Notes and Books
-- [[Bloody Note]]
+- [[Session 49]]
 ## NPCs
 - [[Sir Gilmont]]

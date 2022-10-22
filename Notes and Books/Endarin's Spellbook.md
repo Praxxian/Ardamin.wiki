@@ -2,11 +2,11 @@ The spellbook belonging to [[Edarin the Seer]]. The party recovered it from [[Ed
 
 ---
 # References
+## Notes and Books
+- [[Note from Edarin's Study]]
 ## Sessions
 - [[Session 24]]
 - [[Session 26]]
 - [[Session 43]]
-## Notes and Books
-- [[Note from Edarin's Study]]
 ## NPCs
 - [[Sage Ceril Greenfield]]

@@ -5,16 +5,16 @@ She is at least two centuries. Her stated goal is to awaken a [[Dying God]] in t
 ---
 # References
 ## Sessions
-- [[Session 22]]
+- [[Session 10]]
 - [[Session 09]]
+- [[Session 22]]
 - [[Session 31]]
 - [[Session 37]]
-- [[Session 10]]
 - [[Session 39]]
 - [[Session 40]]
 - [[Session 42]]
 ## NPCs
-- [[Legate Bayton]]
 - [[Click-Clack]]
+- [[Legate Bayton]]
 ## Locations
 - [[Bastion of Dread]]

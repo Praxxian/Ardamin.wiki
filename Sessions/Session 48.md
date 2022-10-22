@@ -4,7 +4,7 @@
 	- Searching the [[Terminal Drow]] bodies
 		- 4 bottles of poison
 		- 40gp, 8ep (split 4 ways)
-		- Brass cannister: magnifying glass with etchings, parchment, purple candle
+		- [[Brass cannister]]: magnifying glass with etchings, parchment, purple candle
 			- Perhaps best to ask [[Obras]].
 	- [[Ugmi]] and some guards approach to inquire.
 		- [[Magfeel]] uses water walking to demonstrate the power of [[Aldeez]].

@@ -5,8 +5,8 @@ Regular rooms are 5 SP per night.
 ---
 # References
 ## Sessions
-- [[Session 01]]
-- [[Session 02]]
-- [[Session 08]]
 - [[Session 10]]
+- [[Session 02]]
+- [[Session 01]]
+- [[Session 08]]
 - [[Session 42]]

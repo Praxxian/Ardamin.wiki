@@ -14,5 +14,5 @@ It's symbol is a castle over waves.
 ## Factions
 - [[Raeyan Empire]]
 ## Settlements
-- [[Esaport]]
 - [[The Painted Church]]
+- [[Esaport]]

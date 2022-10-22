@@ -6,11 +6,11 @@ The party eventually returned it, and he granted them the [[Charm of Nightguard]
 
 ---
 # References
+## Notes and Books
+- [[King Zirris' Obituary]]
 ## Sessions
 - [[Session 15]]
 - [[Session 17]]
-## Notes and Books
-- [[King Zirris' Obituary]]
 ## NPCs
 - [[Chief Zosso]]
 ## Factions
