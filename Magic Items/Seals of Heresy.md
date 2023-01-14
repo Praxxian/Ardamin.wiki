@@ -13,6 +13,7 @@ It is not clear if the [[Seals of Heresy]] can be destroyed or used to open and 
 - [[Session 39]]
 - [[Session 40]]
 - [[Session 42]]
+- [[Session 53]]
 ## NPCs
 - [[Sir Peter Eadwild]]
 - [[Baldune Gravehammer]]

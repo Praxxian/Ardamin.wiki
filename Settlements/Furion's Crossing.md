@@ -23,6 +23,7 @@ A town in [[Eastern Dreminia]] and has a river to the east as a barrier against 
 - [[Session 44]]
 - [[Session 48]]
 - [[Session 49]]
+- [[Session 50]]
 ## NPCs
 - [[The Hunger]]
 - [[Jonas]]
@@ -38,6 +39,7 @@ A town in [[Eastern Dreminia]] and has a river to the east as a barrier against 
 - [[Legate Bayton]]
 - [[Landa]]
 - [[Neals]]
+- [[Hiri Pennycoat]]
 ## Factions
 - [[Rotclaw Gnolls]]
 - [[Goblins]]

@@ -7,3 +7,4 @@ A #lizardfolk Barbarian and Echo Knight Fighter from [[The Painted Church]].
 - [[Session 25]]
 - [[Session 26]]
 - [[Session 27]]
+- [[Session 54]]

@@ -4,6 +4,7 @@ The goddess of death. She opposes the undead, unnatural prolonged life, and thos
 # References
 ## Sessions
 - [[Session 04]]
+- [[Session 43]]
 ## NPCs
 - [[Mother Bonhuer]]
 ## Settlements

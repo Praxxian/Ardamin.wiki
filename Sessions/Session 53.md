@@ -1,0 +1,44 @@
+# 2022-12-16
+# Summay
+- [[Fey Forest]]
+	- The party breaks camp and heads for [[Artaurel]].
+	- There is an injured giant spider.
+		- There is a black feather stuck to its leg.
+		- [[Magfeel]] tracks where it came from: the [[Goblins]] from the previous night are slain.
+		- Their body parts are arranged. [[Usunaar]] sees burns, clean cuts, and arrow wound but no arrows.
+		- [[Elzaren]] recognizes the arrangement as the mark of the [[Bloodfist Legion]].
+		- [[Cass]] determines that the fire was magic in origin.
+		- [[Usunaar]] senses the stench of evil.
+		- Checking the bodies they have their personal possessions.
+	- [[Magfeel]] tracks the attackers
+		- Footprints indicate 3 humanoids: large, medium, and medium bird sized
+		- They lead towards [[Artaurel]].
+		- The party follows them.
+	- Small blue elf-like creatures get into our gear and play pranks on the party.
+		- [[Usunaar]] grabs one and recognizes Quickling.
+		- It has unicorn hair in its possession.
+		- [[Church]] translates via Comprehend Languages.
+		- It makes excuses and [[Usunaar]] threatens to turn him over to the [[Faendotir]]. It admits to trying to frame the party for shaving a unicorn.
+		- They saw three figures passing in the night: Kenku, "metal human" glowing from his chest, "human lady" in dark leather with grey skin, but similar to [[Adow]].
+	- The party walks into a Wood Elf ambush, but [[Magfeel]] throws a dagger first.
+		- [[Usunaar]] recognizes [[Folwin]] as one of the Elves and deescalates.
+		- A unicorn is with them.
+		- They haven't seen other outsiders.
+		- [[Folwin]] says that access to the [[Feywild]] must be approved by [[Queen Tori]].
+		- [[Chiron]] has disappeared.
+		- [[Cass]] pick pockets [[Folwin]].
+- [[Artaurel]]
+	- Mostly populated by Wood Elves, but there are some centaurs, gnomes, and Satyrs.
+	- The party heads towards [[Usunaar]]'s mom's house.
+		- [[Chiron]] went out to gather herbs for her and he went missing.
+		- [[Queen Tori]] won't tell her anything.
+		- [[Cass]] gives her the holy symbol stolen from [[Folwin]].
+		- [[Elzaren]] tells her about their adventures, omitting the details of the [[Seals of Heresy]].
+	- The party goes to see [[Queen Tori]].
+		- [[Kakath Oakenthorn]], a very old druid, is at court.
+		- She will not let the party pass through the portal while danger abounds.
+		- She knows much of Onis. [[Usunaar]]'s father sought out his mother because of her knowledge of something that did not belong to her. A hag [[Rotten Agnes]] sent him. She was driven away, but has come back. Onis like to work with hags because of their magic items and spells.
+		- [[Rotten Agnes]] may be in the nearby [[Toadfen Swamps]].
+# Next Steps
+- XP for encounters
+- 

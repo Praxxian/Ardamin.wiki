@@ -21,7 +21,7 @@
 		- The other temple leaders may need to coordinate to uncover that information.
 			- It will take 40gp in tithes and materials.
 			- A dying god is a rare event.
-			- There is a notable story of a god slain by a mortal, the original God of Death, slain by and Elf who became the Raven Queen.
+			- There is a notable story of a god slain by a mortal, the original [[God of Death]], slain by and Elf who became the [[Raven Queen]].
 			- He found a location of a temple to the original God of Death.
 	- [[Church]] carouses with the lower class
 		- Meets a halfling [[Joanne Wake]] at a general store.

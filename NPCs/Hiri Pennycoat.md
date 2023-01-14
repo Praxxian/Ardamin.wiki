@@ -1,0 +1,1 @@
+Halfling man from an influential family. Wears copper jewelry due to his family's copper deposits. He frequents the nicer establishments in [[Furion's Crossing]].

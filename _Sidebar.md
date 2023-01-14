@@ -1,6 +1,5 @@
 # 
 - [[Home]]
-- [[T'sarran's Message]]
 # Factions
 - [[Azure Ward]]
 - [[Blackswords]]
@@ -41,6 +40,7 @@
 - [[Kalas]]
 - [[Loch Gulrush]]
 - [[Mine with Zirris' Tomb]]
+- [[Praft's Pool]]
 - [[Shadow Temple]]
 - [[Sunrise Mountains]]
 - [[Sylvan Road]]
@@ -71,6 +71,7 @@
 - [[Shadow Temple Text]]
 - [[The Elves of the Hollow Mountain]]
 - [[The Onis of the Forest]]
+- [[T'sarran's Message]]
 - [[Wrath of the Wind Duke]]
 - [[Yalir's Note]]
 # NPCs
@@ -94,6 +95,7 @@
 - [[Felrun]]
 - [[Focal]]
 - [[Furion]]
+- [[Hiri Pennycoat]]
 - [[Ianlar Duskvale]]
 - [[Indel Davencolt]]
 - [[Jonas]]
@@ -192,7 +194,14 @@
 - [[Session 47]]
 - [[Session 48]]
 - [[Session 49]]
+- [[Session 50]]
+- [[Session 51]]
+- [[Session 52]]
+- [[Session 53]]
+- [[Session 54]]
+- [[Session 55]]
 # Settlements
+- [[Artaurel]]
 - [[Ballicaster]]
 - [[Camp Theod]]
 - [[City of Sigil]]

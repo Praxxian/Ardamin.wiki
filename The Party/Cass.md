@@ -27,6 +27,9 @@ A [[Kenku]] Arcane Trickster Rogue. #kenku
 - [[Session 39]]
 - [[Session 42]]
 - [[Session 46]]
+- [[Session 51]]
+- [[Session 53]]
+- [[Session 54]]
 ## NPCs
 - [[Amim]]
 ## The Party
