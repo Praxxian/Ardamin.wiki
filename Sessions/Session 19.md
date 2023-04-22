@@ -1,5 +1,5 @@
 # 2021-06-11
-# Summay
+# Summary
 - Searching for healing herbs, [[Usunaar]] and [[Magfeel]] hears the snapping of twigs.
 	- [[Usunaar]] gives [[Magfeel]] the Elven longsword.
 	- [[Magfeel]] determines something draconic is nearby through his Primevil Awareness.

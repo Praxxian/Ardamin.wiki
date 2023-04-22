@@ -1,5 +1,5 @@
 # 2022-12-02
-# Summay
+# Summary
 - [[Sylvan Road]]
 	- The party continues down the road towards the [[Fey Forest]].
 	- [[Magfeel]] forages 4 days of animal feed.

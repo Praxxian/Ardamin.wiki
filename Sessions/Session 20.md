@@ -1,5 +1,5 @@
 # 2021-07-09
-# Summay
+# Summary
 -  Goblinoids headed off Southeast, towards the river. (100 XP)
 - Speaking with [[Landa]] and [[Neals]], the rescured Halflings.
 	-  On their way to [[Camp Theod]] from [[Furion's Crossing]].

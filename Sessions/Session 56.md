@@ -1,5 +1,5 @@
 # 2023-01-27
-# Summay
+# Summary
 - [[Rotten Cottage]]
 	- [[Rotten Agnes]] is poring through a book.
 		- Her eyes are clouded and milky.

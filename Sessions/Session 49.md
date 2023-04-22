@@ -1,5 +1,5 @@
 # 2022-10-21
-# Summay
+# Summary
 - [[Furion's Crossing]]
 	- [[Stonewarden Keep]]
 		- The party goes to [[Obras]] to inquire about the [[Brass cannister]].

@@ -1,5 +1,5 @@
 # 2021-04-30
-# Summay
+# Summary
 - [[Mine with Zirris' Tomb]]
 	- The party fights [[Chief Zosso]] with [[Zix]] and [[Sneg]].
 	- The party defeats [[Chief Zosso]] and his remaining guards surrender.

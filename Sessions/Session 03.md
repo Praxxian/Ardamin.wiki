@@ -1,5 +1,5 @@
 # 2020-10-30
-# Summay
+# Summary
 - [[Furion's Crossing Ruins]]
 	- [[Usunaar]] is making a map of our travels.
 	- [[Church]] recognizes the foes as [[Rotclaw Gnolls]].

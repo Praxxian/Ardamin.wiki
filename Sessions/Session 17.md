@@ -1,5 +1,5 @@
 # 2021-05-07
-# Summay
+# Summary
 - [[Mine with Zirris' Tomb]]
 	- Outside the mine
 		- [[Cass]] and [[Magfeel]] play cards with the kobolds

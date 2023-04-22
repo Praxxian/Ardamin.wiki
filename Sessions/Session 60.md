@@ -1,5 +1,5 @@
 # 2023-04-07
-# Summay
+# Summary
 - [[Stream of Strife]]
 	- The battle continues
 	- [[Usunaar]] eventually comes back to his senses.

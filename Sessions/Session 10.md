@@ -1,5 +1,5 @@
 # 2021-01-29
-# Summay
+# Summary
 - [[Furion's Crossing]]
 	- We continue to interrogate the Mysterious Kenku.
 		- He was taking the [[Shield of Eadwild]] to the [[Tower of Dramorn]].

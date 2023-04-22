@@ -1,5 +1,5 @@
 # 2020-10-16
-# Summay
+# Summary
 -  [[Furion's Crossing]]
 	-  [[The Glass Dragon Tavern]]
 		-  [[Church]] receives a vision of hell. He hears a voice say "He has returned, and [[The Hunger]] will consume the crossing."

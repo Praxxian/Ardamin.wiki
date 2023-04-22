@@ -1,5 +1,5 @@
 # 2021-03-26
-# Summay
+# Summary
 - [[Camp Theod]]
 	- The party heads into the mining HQ to talk to [[Umud]]. Some of the [[Elven Ghosts]] disappear, but some linger.
 	- [[Ames]] seems nervous for onlookers.

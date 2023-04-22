@@ -1,5 +1,5 @@
 # 2022-03-04
-# Summay
+# Summary
 - [[Bloodfeather Caverns]]
 	- [[Keenaxe (Xamal)]] leads the way through the hills to the cavern.
 	- The party is helping the wounded members of the convoy.

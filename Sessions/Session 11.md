@@ -1,5 +1,5 @@
 # 2021-03-05
-# Summay
+# Summary
 - [[Sylvan Road]] to [[Camp Theod]]
 	- [[Unknown Wood Elf]] is a tall, copper skin Elf in worn clothes. Belt of scalps with tattoos. Pale grey skin.
 	- His group of [[Namarro'dar]] tries to ambush us.

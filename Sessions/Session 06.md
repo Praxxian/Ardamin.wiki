@@ -1,5 +1,5 @@
 # 2020-12-04
-# Summay
+# Summary
 - [[Furion's Crossing Ruins]]
 	- The party is interrogating a bandit.
 		- He mentions one guy in the band went crazy and they killed him. He ate some meat from something the [[Rotclaw Gnolls]] killed.

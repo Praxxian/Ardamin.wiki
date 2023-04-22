@@ -1,5 +1,5 @@
 # 2020-10-09
-# Summay
+# Summary
 - Begin in the town of [[Furion's Crossing]].
 - The party was invited to [[The Glass Dragon Tavern]] to meet [[Captain Eli Deuli]].
 - He has asked us to investigate roadside murders that happened in the [[Furion's Crossing Ruins]].

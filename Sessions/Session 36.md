@@ -1,5 +1,5 @@
 # 2022-01-21
-# Summay
+# Summary
 - [[Shadow Temple]]
 	- At 35 XP from last session, 5488 total
 	- [[Ozzikaud]] confirms his identity.

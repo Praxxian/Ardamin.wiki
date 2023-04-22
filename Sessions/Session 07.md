@@ -1,5 +1,5 @@
 # 2020-12-18
-# Summay
+# Summary
 - [[Furion's Crossing]]
 	- The party sells their loot.
 		- Sell the silver items for 35x5 GP.

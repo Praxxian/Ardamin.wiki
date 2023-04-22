@@ -1,5 +1,5 @@
 # 2021-04-23
-# Summay
+# Summary
 - [[Mine with Zirris' Tomb]]
 	- Hole is 10ft deep.
 	- [[Sneg]] is skinny, red scales.

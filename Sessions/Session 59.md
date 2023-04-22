@@ -1,5 +1,5 @@
 # 2023-03-31
-# Summay
+# Summary
 - [[Pethorp]]
 	- [[Magfeel]] is with the party and the [[Shield of Eadwild]] is with [[Kakath Oakenthorn]].
 	- Sitting down for lunch/tea.

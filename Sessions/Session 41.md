@@ -1,5 +1,5 @@
 # 2022-03-25
-# Summay
+# Summary
 -  [[Bloodfeather Caverns]]
 	- The party rests and [[Usunaar]] summons his trusty Moorbounder steed [[Mittens]].
 	- [[Earl Darcy Valan]]'s warhorn is the signal for the final push against the [[Rotclaw Gnolls]].

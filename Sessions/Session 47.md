@@ -1,5 +1,5 @@
 # 2022-09-23
-# Summay
+# Summary
 - [[Terminal]]
 	- The party is ambushed by a group of [[Terminal Drow]].
 	- They want to either capture or kill the party.

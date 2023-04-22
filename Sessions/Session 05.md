@@ -1,5 +1,5 @@
 # 2020-11-20
-# Summay
+# Summary
 - [[Furion's Crossing]]
 	- [[Cass]] recognizes the [[Shield of Eadwild]] as having belonged to [[Sir Peter Eadwild]].
 	- The party attempts to get to [[Captain Eli Deuli]] without being spotted by [[Blackswords]] mercenaries.

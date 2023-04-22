@@ -9,7 +9,7 @@
 - Downtime Ideas
 	- Carousing with Earl's court.
 	- Research into the [[Dying God]].
-# Summay
+# Summary
 - Downtime
 	- [[Usunaar]] is leaving the [[Grimfeast]] with [[Sage Ceril Greenfield]] for him to research.
 		- The [[Grimfeast]] begins to smolder as it enters [[Our Lady of Wonder]].

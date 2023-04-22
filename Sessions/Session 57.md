@@ -1,5 +1,5 @@
 # 2023-02-03
-# Summay
+# Summary
 - [[Rotten Cottage]]
 	- Searching the basement for treasure.
 		- A set of crystal dice worth 25 gp.

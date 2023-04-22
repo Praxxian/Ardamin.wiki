@@ -1,5 +1,5 @@
 # 2023-03-10
-# Summay
+# Summary
 - [[Feywild]]
 	- The party enters the portal. A dreamy, restful feeling washes over them.
 	- An old grey bear leads them to a cliff.

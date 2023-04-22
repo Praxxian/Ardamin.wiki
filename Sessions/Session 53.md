@@ -1,5 +1,5 @@
 # 2022-12-16
-# Summay
+# Summary
 - [[Fey Forest]]
 	- The party breaks camp and heads for [[Artaurel]].
 	- There is an injured giant spider.

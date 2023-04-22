@@ -1,5 +1,5 @@
 # 2021-03-19
-# Summay
+# Summary
 - [[Sylvan Road]] to [[Camp Theod]]
 	- We rest up and get a move on.
 	- 4 more hours traveling.	

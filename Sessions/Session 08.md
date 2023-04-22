@@ -1,5 +1,5 @@
 # 2021-01-08
-# Summay
+# Summary
 - [[Our Lady of Wonder]]
 	- The party obtains travel funds from [[Sir Gilmont]]: 35 GP 15 SP.
 	- The party asks [[Scribe Julia]] to obtain research on [[Rotclaw Gnolls]].

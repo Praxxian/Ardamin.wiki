@@ -1,5 +1,5 @@
 # 2022-09-09
-# Summay
+# Summary
 - [[Terminal]]
 	- [[Usunaar]] drinks from his magic vial to summon the [[Water Elemental]] as the next god.
 	- The party leaves [[Frig]] to ponder his new gods.

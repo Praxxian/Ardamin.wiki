@@ -1,5 +1,5 @@
 # 2022-04-29
-# Summay
+# Summary
 - [[Furion's Crossing]] Tournament
 	- 175 xp for the week (9873 total).
 	- [[Sigurd Bartosz]] has challenges [[Elzaren]] to a magic duel.

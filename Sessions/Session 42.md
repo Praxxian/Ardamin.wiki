@@ -1,5 +1,5 @@
 # 2022-04-01
-# Summay
+# Summary
 - [[Furion's Crossing Ruins]]
 	- The party rushes to meet [[Earl Darcy Valan]]'s forces.
 	- [[Earl Peter Hawkstone]] is moving his troops across the riverbank.

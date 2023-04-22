@@ -1,5 +1,5 @@
 # 2020-11-10
-# Summay
+# Summary
 - [[Furion's Crossing]]
 	- The party takes [[Father Rain]] across [[Jonas]]' ferry.
 		- [[Jonas]] relays a message from [[Captain Eli Deuli]]: [[Mother Bonhuer]] of the [[House of Conspiracies]] will not inter [[Edarin the Seer]].

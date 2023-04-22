@@ -1,5 +1,5 @@
 # 2023-01-13
-# Summay
+# Summary
 - [[Fey Forest]]
 	- [[Magfeel]] finds a trail of the wolf-like prints. The party follows.
 	- It leads towards the deeper part of the swamp.

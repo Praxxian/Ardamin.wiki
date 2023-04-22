@@ -1,5 +1,5 @@
 # 2021-04-02
-# Summay
+# Summary
 - [[Mine with Zirris' Tomb]]
 	- Combat with [[Mine Kobolds]] continue.
 		- [[Elzaren]] knows that Kobolds steal treasure, don't really build civilizations.

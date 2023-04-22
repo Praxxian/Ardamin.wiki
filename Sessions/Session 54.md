@@ -1,5 +1,5 @@
 # 2023-01-06
-# Summay
+# Summary
 - [[Artaurel]]
 	- 275 XP each (to 12873)
 	- The party runs into [[Scelturog]]

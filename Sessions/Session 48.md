@@ -1,5 +1,5 @@
 # 2022-10-07
-# Summay
+# Summary
 - [[Terminal]]
 	- Searching the [[Terminal Drow]] bodies
 		- 4 bottles of poison

@@ -1,5 +1,5 @@
 # 2021-05-07
-# Summay
+# Summary
 - [[Camp Theod]]
 	- The party has strange dreams/visions that disturb their sleep.
 		- [[Magfeel]] his kin call from the mountain. He floats through the Astral Sea. His skin is pockmarked and yellow. A large stone hurtles through space toward the planet.

@@ -1,5 +1,5 @@
 # 2021-01-15
-# Summay
+# Summary
 - [[Furion's Crossing]]
 	- Downtime: 2 days
 	- [[Usunaar]] crafted a healing potion and a shield with holy symbol

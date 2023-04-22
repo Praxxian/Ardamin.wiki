@@ -1,5 +1,5 @@
 # 2022-11-25
-# Summay
+# Summary
 - [[Sylvan Road]]
 	- Continuing to fight the [[Hobgoblins]].
 	- The party captures [[Dulzoc Bitterblade]].

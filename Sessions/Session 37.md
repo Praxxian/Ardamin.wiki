@@ -1,5 +1,5 @@
 # 2022-01-28 / 2022-02-04
-# Summay
+# Summary
 - [[Inkwoods]]
 	- Fighting [[Mirophir]] in his outpost after sneaking past the frontlines.
 	- (Ended the session early due to technical difficulties.)

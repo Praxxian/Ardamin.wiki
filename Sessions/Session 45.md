@@ -1,5 +1,5 @@
 # 2022-06-17
-# Summay
+# Summary
 - [[Broken Chamber]]
 	- [[Elzaren]] names his horse [[Maya]]
 	- There is Dwarven carvings on the stone inside, which [[Magfeel]] translates: [[Broken Chamber Wall Etching]].
