@@ -7,6 +7,7 @@ A fallen human empire in [[Kalas]]. It was destroyed during [[King Toborg]]'s re
 - [[Great Bards of History Volume IV]]
 ## Sessions
 - [[Session 07]]
+- [[Session 58]]
 ## NPCs
 - [[King Toborg]]
 ## Factions

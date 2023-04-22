@@ -5,5 +5,7 @@ The Drow spider goddess.
 ## Sessions
 - [[Session 18]]
 - [[Session 46]]
+## NPCs
+- [[Grug]]
 ## Factions
 - [[Terminal Drow]]

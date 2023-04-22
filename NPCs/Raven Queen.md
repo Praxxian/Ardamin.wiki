@@ -5,7 +5,9 @@ The goddess of death. She opposes the undead, unnatural prolonged life, and thos
 ## Sessions
 - [[Session 04]]
 - [[Session 43]]
+- [[Session 57]]
 ## NPCs
 - [[Mother Bonhuer]]
+- [[Dying God]]
 ## Settlements
 - [[House of Conspiracies]]

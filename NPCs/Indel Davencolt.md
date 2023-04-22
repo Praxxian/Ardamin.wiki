@@ -7,5 +7,7 @@ The party has been tasked with taking her remains to [[Nanel]] or the [[Feywild]
 ## Sessions
 - [[Session 08]]
 - [[Session 07]]
+- [[Session 59]]
+- [[Session 60]]
 ## NPCs
 - [[Baron Robert Davencolt]]

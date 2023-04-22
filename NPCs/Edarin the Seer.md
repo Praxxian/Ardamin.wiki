@@ -25,6 +25,7 @@ He has left several clues and hints for the party due to his divination powers.
 - [[Session 24]]
 - [[Session 39]]
 - [[Session 42]]
+- [[Session 57]]
 ## NPCs
 - [[Obras]]
 - [[Earl Darcy Valan]]

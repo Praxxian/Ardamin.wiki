@@ -1,0 +1,49 @@
+# 2023-02-03
+# Summay
+- [[Rotten Cottage]]
+	- Searching the basement for treasure.
+		- A set of crystal dice worth 25 gp.
+		- Spell Scroll (Faerie Fire) (common, dmg 200)
+		- Spell Scroll (Thunderwave) (common, dmg 200)
+		- 2200 cp, 600 sp, 80 gp
+		- a bone comb set inlaid with gold (25 gp)
+		- a copper bracelet etched with draconic scales (25 gp)
+		- a marble plate inlaid with copper (25 gp)
+		- 2 x Potion of Healing (common, dmg 187)
+	- There are large humanoid footprints that enter the house, enter the cellar, and exit the cellar through the ladder. Beast footprints originate in the cellar, and head towards the ladder.
+	- [[Elzaren]] could not complete the Wand of Wonder without engaging in immoral acts.
+	- The Redcaps had markings carved into their arms that fade away.
+	- The other ladder leads outside to the log in front of the cabin.
+- [[Toadfen Swamps]]
+	- Trying to pick up the trail of [[Usunaar]]'s dad
+	- [[Mittens]] is agitated. [[Sea Biscuit]] is laying on the ground with a note pin to it, written in Giant:
+	> Thanks for taking care of Agnes. You've ended my contract. Ran into some friends of yours who serve someone more tempting. Say there's plenty of good flesh where she's going. Be seeing you.
+	-  The trail leads to the northeast, away from [[Artaurel]].
+	- The party does not pick up the trail and decides to return [[Chiron]] to [[Artaurel]].
+	- [[Usunaar]]'s dad is the one who captured [[Chiron]].
+	- Asking [[Chiron]] about lore related to the [[Seals of Heresy]]
+		- They used to be nomadic tribe.
+		- An elf became the [[Raven Queen]] by casting out another god to secure their divinity. This [[Dying God]] was the original god of death.
+		- The death of a god can ripple through the [[Material Plane]], erasing knowledge of it.
+- [[Artaurel]]
+	- The party carries the corpses from the attacked camp back.
+	- [[Chiron]]'s temple is similar in construction to the abandoned temple the party fought the [[Rotclaw Gnolls]] in.
+	- [[Usunaar]] returns the herbs to his mom and let her know [[Rotten Agnes]] is dead.
+	- The party seeks [[Queen Tori]] to let her know [[Rotten Agnes]] is dead.
+		- [[Usunaar]] gives her [[Rotten Agnes]]'s spellbook.
+		- She gives us permission to access the [[Feywild]].
+		- [[Usunaar]] sets up an appointment to see [[Kakath Oakenthorn]].
+	- [[Cass]] pickpockets a [[Faendotir]] and gets directions to a temple where he can steal a brass brazier.
+	- The next morning, the party meets [[Kakath Oakenthorn]].
+		- He sense the party is "bound to fate" and notes we carry and item of "great malice and evil", the [[Shield of Eadwild]].
+		- He knew of [[Edarin the Seer]].
+		- He warns the elves will have no problem in the [[Feywild]] but the rest might have problems with the flow of time.
+		- [[Cass]] asks about the [[Wind Dukes]], and he responds that he must go to [[Amorah]] to retrieve "what he lost".
+		- There is a druid [[Kirian]] who can make armor from the Bullet. [[Usunaar]] has 140gp worth of material. 40 gp worth of crocodile skin.
+	- [[Usunaar]] barters the materials for a bag of holding, which is given to Cass.
+	- The party is escorted to the portal.
+	- The portal sits in the middle of a circular stream. A bridge of plants connects it to land. The portal itself is made of twisted white wood. The threshold is a shimmering rainbow.
+	- [[Seals of Heresy]] cannot cross the threshold. They cannot leave the [[Material Plane]].
+	- The party leaves [[Magfeel]] to guard the [[Shield of Eadwild]] while the rest enter the portal.
+# Next Steps
+- Enter the [[Feywild]]

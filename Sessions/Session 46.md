@@ -18,7 +18,7 @@
 		- Before bed, [[Elzaren]] inspects the magic ring: ring of water walking. He gives it back to [[Magfeel]].
 		- [[Usunaar]] inspects the elven boots: Boots of Elvenkind.
 		- The next morning [[Elzaren]] leaves a note to [[Grug]] that they will return later.
-	- There is a Kua-toa [[Clusk]] rummaging for something.
+	- There is a Kuo-toa [[Clusk]] rummaging for something.
 		- He's looking for [[Mold]], his brother.
 		- He last saw him at a nearby dock with boat, 7 days ago.
 		- Someone owed him money. He is a kelp harvester.

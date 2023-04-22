@@ -1,0 +1,46 @@
+# 2023-03-10
+# Summay
+- [[Feywild]]
+	- The party enters the portal. A dreamy, restful feeling washes over them.
+	- An old grey bear leads them to a cliff.
+	- There are ruins of a mighty fortress. It is the [[Bastion of Dread]].
+		- Black dragon wyrmlings and soldiers abound.
+		- [[Lady Rhaziem]] rides a pale horse next to a plump figure: [[King Marx Blackmar]]
+		- Pale blue specters descend on the soldiers, then attack!
+			- 240 xp each (15024 xp total)
+		- [[Church]] finds something familiar about these specters: they are from the civil war leading to the fall of the [[Raeyan Empire]].
+		- The dragons are winning down below.
+		- The dead and living merge as one.
+	- The party awakes as if from a dream in a bed of clovers.
+	- There is a large Pixie, [[Too Tall Puck]], putting flowers into [[Church]]'s armor.
+		- He asks for everyone's names.
+		- He says he was expecting 6 of us. He heard from the trees.
+	- [[Elzaren]] introduces himself as [[Theodore Thistlewit]].
+	- The party decides to call him "Puck", and he seems disappointed.
+	- [[Too Tall Puck]] has heard of [[Usunaar]] as the "Bastard of [[Artaurel]]".
+	- He leads us through the forest until the party runs into a group of Darklings.
+	- [[Usunaar]] creates a map during travel.
+- [[Pethorp]]
+	- A hamlet in the forest built along a river.
+	- All the inhabitants are large versions of normal creatures: toads, badgers, an owlbear.
+	- They walk upright and dress like humans.
+	- He introduces [[Mr. Bear]], an owlbear in a bowler cap.
+	- Those who gave their name to [[Too Tall Puck]] cannot say their names or have it recalled by others.
+	- [[Elzaren]] introduces himself again as [[Theodore Thistlewit]].
+	- [[Mr. Bear]] is upset that there are only 5 of us and begrudgingly accepts [[Mittens]] as a third.
+	- [[Church]] gave his real name to [[Too Tall Puck]], so now the party can only call him [[Sir Henrik]].
+	- [[Scelturog]] intimidates [[Too Tall Puck]] into giving him his name back from the page in his notebook.
+	- [[Usunaar]] challenges [[Mr. Bear]] to a wrestling match as a distraction so [[Cass]] can steal [[Too Tall Puck]]'s book.
+		- The wager is [[Mr. Bear]]'s hat for [[Usunaar]]'s flail.
+		- [[Cass]] steals [[Too Tall Puck's Notebook]] and puts it in his bag of holding.
+		- [[Usunaar]] wins and gives the hat to [[Church]].
+		- 100 xp each (16024 xp total).
+	- Everyone sits down for lunch.
+	- The stories the creatures tell resemble classic fables.
+	- They expect the party to tell them tales.
+		- [[Scelturog]] tells them how cultists used to attack his church.
+		- [[Elzaren]] eats some of the magic food.
+		- [[Usunaar]] upsets [[Too Tall Puck]] by calling him out on the name-stealing thing.
+		- [[Too Tall Puck]] realizes that he doesn't have his book and insists we find it.
+# Next Steps
+- Sneak the book back to [[Too Tall Puck]].

@@ -4,5 +4,6 @@
 # References
 ## Sessions
 - [[Session 04]]
+- [[Session 58]]
 ## The Party
 - [[Seer's Shadows]]

@@ -9,3 +9,4 @@ A group of Drow have been found in [[Terminal]], trying to influence its residen
 - [[Session 49]]
 ## NPCs
 - [[Cain]]
+- [[Grug]]

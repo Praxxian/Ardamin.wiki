@@ -1,0 +1,33 @@
+# 2023-04-07
+# Summay
+- [[Stream of Strife]]
+	- The battle continues
+	- [[Usunaar]] eventually comes back to his senses.
+	- The party crosses the river and fails the saving throw so that no one is hostile.
+		- 450 xp each (16524 xp total)
+		- Loot
+			- Returning Dagger  x3 ([[Magfeel]],  [[Cass]], [[Scelturog]])
+			- 10 gp, 40 sp, 15 cp
+	- [[Haren Gildenlilly]] is an Eladrin who is also enchanted into being the party's ally.
+	- [[Too Tall Puck]] shows up as the party heals up.
+	- The area appears to be remains of a village with homes built into trees.
+	- The party resumes their path to the [[Gallery]]. It is a couple of hours away.
+- The [[Gallery]]
+	-  Ruined, open-air stone structure.
+	- There are pristine, ornate rugs.
+	- There are pristine statues.
+		- Weeping Eladrin woman
+		- Gallant Fey with long sword and shield inscribed with hawks
+			- Inscription indicates it is dedicated to prince [[Prince Oberon]]. "Please respect the art."
+		- Noble high elf man in terror
+		- Satry playing a panpipe
+	- Paintings and other art
+		- Serpentine, maned dragon without wings
+		- [[Usunaar]] sees: Rotten Agnes seated with [[Usunaar]]'s dad standing beside her.
+			- [[Elzaren]]: sees his mom sitting in jail.
+		- Crystal vase with clear liquid that smells like a rotting corpse
+	- The party leaves the remains of [[Indel Davencolt]] near a tree.
+	- A statue comes to life and reveals a sign that says "No Littering" and the art attacks!
+		- 480 xp (17004 xp total)
+# Next Steps
+- 

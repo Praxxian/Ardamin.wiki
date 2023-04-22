@@ -12,6 +12,7 @@
 		- The party rejects his offer and is pretty rude to him.
 		- [[Elzaren]] and others think he might be trying to benefit from the party's hard work.
 		- [[Scelturog]] notices he checks to make sure a chain around his neck was still there after the interaction.
+[[Fey Forest]]
 	- The party gets tips about the swamp from [[Usunaar]]'s mom.
 		- There are poisonous snakes
 			-  She will make antitoxin if the party gathers the ingredients.

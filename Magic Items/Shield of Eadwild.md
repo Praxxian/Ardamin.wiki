@@ -16,6 +16,8 @@ It was not able to pass into [[Edarin's Alcove]], an extradimensional space.
 - [[Session 24]]
 - [[Session 25]]
 - [[Session 28]]
+- [[Session 57]]
+- [[Session 59]]
 ## NPCs
 - [[Sir Peter Eadwild]]
 - [[Edarin the Seer]]

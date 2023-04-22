@@ -14,6 +14,7 @@ She is at least two centuries. Her stated goal is to awaken a [[Dying God]] in t
 - [[Session 40]]
 - [[Session 42]]
 - [[Session 51]]
+- [[Session 58]]
 ## NPCs
 - [[Click-Clack]]
 - [[Legate Bayton]]

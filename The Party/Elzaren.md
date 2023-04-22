@@ -71,11 +71,18 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 - [[Session 52]]
 - [[Session 53]]
 - [[Session 54]]
+- [[Session 55]]
+- [[Session 56]]
+- [[Session 57]]
+- [[Session 58]]
+- [[Session 59]]
+- [[Session 60]]
 ## NPCs
 - [[Jonas]]
 - [[Sage Ceril Greenfield]]
 - [[Earl Peter Hawkstone]]
 - [[Sigurd Bartosz]]
+- [[Maya]]
 ## The Party
 - [[Geron Grunewald]]
 - [[Seer's Shadows]]

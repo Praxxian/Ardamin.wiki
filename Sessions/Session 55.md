@@ -1,0 +1,31 @@
+# 2023-01-13
+# Summay
+- [[Fey Forest]]
+	- [[Magfeel]] finds a trail of the wolf-like prints. The party follows.
+	- It leads towards the deeper part of the swamp.
+- [[Toadfen Swamps]]
+	- [[Scelturog]] picks up the trail again, there are two-legged and wolf-like prints, as if they are traveling together.
+	- It becomes sundown. The party decides to create camp and pick up the trail in the morning.
+	- During watch, a giant crocodile and swarm of poisonous snakes attacks the party.
+		- 450xp (13743xp total)
+	- The next morning the party harvests from the giant crocodile and pick up the trail again.
+	- It leads to a cottage built into a large withered tree.
+- [[Rotten Cottage]]
+	- There is a log with 5 skulls and a bucket. Each skull seems to match a party member.
+		- Detect magic reveals them to be illusions.
+	- [[Cass]] sneaks to a windows and breaks in.
+	- There is a sheet covering a bird cage.
+	- Bubbling cauldron of green liquid. 
+	- 360 xp for sneaking!
+	- From the roof, [[Scelturog]] spots the creature it saw previously, possibly [[Usunaar]]'s father, in the swamps nearby. It has a creature with it.
+	- Elzaren looks through a dark leather tome. Its pages are filled with horrifying images of friends and family being killed. He throws the book out the open window in disgust.
+		- There are more books and a "love" potion. There is an alchemy and herbalism book. [[Elzaren]] grabs them.
+	- Upstairs there is a dilapidated bedroom.
+		- The dresser has a false bottom. Inside is a vial of green liquid with hair inside it and hair tied around it. The hair is very coarse, like horse hair (centaur, perhaps?).
+		- The bed has a glyph of warding
+	- There is a symbol carved into the tree the house is built around. An upside down version of [[Usunaar]]'s god.
+		- It opens a passage when touched.
+		- Tossing a Light down below reveals an earthen cavern with a lit torch.
+		- There are more redcaps and [[Rotten Agnes]].
+# Next Steps
+- 

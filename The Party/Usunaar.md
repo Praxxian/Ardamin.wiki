@@ -44,9 +44,16 @@ A #halfelfoni Paladin with the Oath of Glory.
 - [[Session 52]]
 - [[Session 53]]
 - [[Session 54]]
+- [[Session 55]]
+- [[Session 56]]
+- [[Session 57]]
+- [[Session 58]]
+- [[Session 59]]
+- [[Session 60]]
 ## NPCs
 - [[Yalir]]
 - [[Water Elemental]]
+- [[Chiron]]
 ## The Party
 - [[Seer's Shadows]]
 ## Magic Items
