@@ -3,7 +3,7 @@
 - [[Edarin's Alcove]]
 	- The party fights [[Shade Edarin]].
 	- During the fight fight, the stone structure shoots an arc of energy towards it.
-	- [[Shade Endarin]] uses the material tome to cast spells.
+	- [[Shade Edarin]] uses the material tome to cast spells.
 	- After it is defeated, [[Church]] recovers the tome from the bonfire he created to destroy the Shade.
 	- It opens with the key from the [[Pseudodragon]].
 		- Inside is a scrap of paper similar to the [[Note from Edarin's Study]].

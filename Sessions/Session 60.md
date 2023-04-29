@@ -20,7 +20,7 @@
 		- Gallant Fey with long sword and shield inscribed with hawks
 			- Inscription indicates it is dedicated to prince [[Prince Oberon]]. "Please respect the art."
 		- Noble high elf man in terror
-		- Satry playing a panpipe
+		- Satyr playing a panpipe
 	- Paintings and other art
 		- Serpentine, maned dragon without wings
 		- [[Usunaar]] sees: Rotten Agnes seated with [[Usunaar]]'s dad standing beside her.

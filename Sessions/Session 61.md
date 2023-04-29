@@ -1,5 +1,32 @@
 # 2023-04-21
 # Summary
-- 
+- The [[Gallery]]
+	- The Helmed Horror leaves behind
+		- Longsword
+		- Shield
+		- Plate armor
+	- [[Too Tall Puck]] joins us again. He thinks the place is too dirty now that everything is smashed. He wants us to find another place: [[Faehall]].
+	- The party takes a long rest after a long day of travel, despite the perpetual twilight of the land.
+	- During [[Church]]'s watch, he communes with [[Asmodeus]].
+		- He commands [[Church]] to continue on his path.
+		- However, if he stops [[Lady Rhaziem]] from raising the [[Dying God]], that will fulfill their pact.
+	- There is something large lumbering nearby. A voice calls out in an unknown, but familiar language. It sounds like an argument between a large and normal sized creature.
+		- [[Church]] casts Comprehend Languages. They are arguing about which way tracks lead. It seems like they are heading to the Gallery.
+		- There is a small wooden structure swaying above the tree line, as if being carried.
+		- It turns out to be a pair of ogres and a Darkling [[Shalun]] with several smaller Darklings.
+		- They want [[Too Tall Puck]].
+		- [[Elzaren]] lies about the [[Stream of Strife]] being dispelled, but the Darkling reveals that [[Too Tall Puck]] was the one who enchanted.
+		- They are not fans of [[Prince Oberon]] or [[Titania]].
+		- They tell us to seek the [[Eternal Falls]]. The party will help them capture [[Too Tall Puck]] in return for guidance to the Falls and out of the [[Feywild]].
+		- [[Usunaar]] show [[Shalun]] the map he has been making.
+		- He also mentions we could seek the [[Queen of Winter]] if the party needs help avoiding the ill effects of the journey back to the [[Material Plane]].
+- [[Feywild]]
+	- The party heads to [[Faehall]] with [[Shalun]] in order to draw [[Too Tall Puck]] out, but split up to not spook [[Too Tall Puck]].
+	- Two trees have branches raking up against each other in a struggle. They are fighting over a [[Golden Apple]].
+	- [[Cass]] with Mage Hand and Invisibility steals it from them.
+	- [[Cass]] starts to turn into a tree!
+	- The other trees wither.
+- 300xp each (17304xp total)
 # Next Steps
-- 
+- Save [[Cass]]
+- Continue to [[Faehall]]

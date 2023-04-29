@@ -9,8 +9,12 @@ The Fey Queen of Summer. She charged [[Mirophir]] with guarding [[Ozzikaud]] at 
 - [[Session 29]]
 - [[Session 34]]
 - [[Session 36]]
+- [[Session 61]]
 ## NPCs
 - [[Mirophir]]
 - [[Ozzikaud]]
+- [[Shalun]]
+- [[Queen of Winter]]
+- [[Prince Oberon]]
 ## Locations
 - [[Shadow Temple]]

@@ -9,9 +9,11 @@ The land of Fey. A plane separate to the Material Plane, but it has connections.
 - [[Session 57]]
 - [[Session 58]]
 - [[Session 59]]
+- [[Session 61]]
 ## NPCs
 - [[Baron Robert Davencolt]]
 - [[Indel Davencolt]]
+- [[Shalun]]
 ## Locations
 - [[Fey Forest]]
 ## Settlements
