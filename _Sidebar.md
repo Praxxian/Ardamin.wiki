@@ -1,6 +1,5 @@
 # 
 - [[Home]]
-- [[Session 62]]
 # Factions
 - [[Azure Ward]]
 - [[Blackswords]]
@@ -223,6 +222,8 @@
 - [[Session 59]]
 - [[Session 60]]
 - [[Session 61]]
+- [[Session 62]]
+- [[Session 63]]
 # Settlements
 - [[Artaurel]]
 - [[Ballicaster]]

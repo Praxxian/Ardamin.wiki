@@ -25,7 +25,7 @@
 	- Two trees have branches raking up against each other in a struggle. They are fighting over a [[Golden Apple]].
 	- [[Cass]] with Mage Hand and Invisibility steals it from them.
 	- [[Cass]] starts to turn into a tree!
-	- The other trees wither.
+	- The other trees began to shrink back into people.
 - 300xp each (17304xp total)
 # Next Steps
 - Save [[Cass]]

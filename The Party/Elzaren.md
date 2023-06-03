@@ -78,6 +78,8 @@ Elzaren does not like to stay in one place too long, and typically desires to sh
 - [[Session 59]]
 - [[Session 60]]
 - [[Session 61]]
+- [[Session 62]]
+- [[Session 63]]
 ## NPCs
 - [[Jonas]]
 - [[Sage Ceril Greenfield]]

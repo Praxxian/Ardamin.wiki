@@ -4,3 +4,5 @@ Rumored to be one of the very first Fairy Circles. [[Too Tall Puck]] did not men
 # References
 ## Sessions
 - [[Session 61]]
+- [[Session 62]]
+- [[Session 63]]
