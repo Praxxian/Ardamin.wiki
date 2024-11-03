@@ -5,7 +5,7 @@
 		- Longsword
 		- Shield
 		- Plate armor
-	- [[Too Tall Puck]] joins us again. He thinks the place is too dirty now that everything is smashed. He wants us to find another place: [[Faehall]].
+	- [[Too Tall Puck]] joins us again. He thinks the place is too dirty now that everything is smashed. He wants us to find another place: [[Fae Hall]].
 	- The party takes a long rest after a long day of travel, despite the perpetual twilight of the land.
 	- During [[Church]]'s watch, he communes with [[Asmodeus]].
 		- He commands [[Church]] to continue on his path.
@@ -21,7 +21,7 @@
 		- [[Usunaar]] show [[Shalun]] the map he has been making.
 		- He also mentions we could seek the [[Queen of Winter]] if the party needs help avoiding the ill effects of the journey back to the [[Material Plane]].
 - [[Feywild]]
-	- The party heads to [[Faehall]] with [[Shalun]] in order to draw [[Too Tall Puck]] out, but split up to not spook [[Too Tall Puck]].
+	- The party heads to [[Fae Hall]] with [[Shalun]] in order to draw [[Too Tall Puck]] out, but split up to not spook [[Too Tall Puck]].
 	- Two trees have branches raking up against each other in a struggle. They are fighting over a [[Golden Apple]].
 	- [[Cass]] with Mage Hand and Invisibility steals it from them.
 	- [[Cass]] starts to turn into a tree!
@@ -29,4 +29,4 @@
 - 300xp each (17304xp total)
 # Next Steps
 - Save [[Cass]]
-- Continue to [[Faehall]]
+- Continue to [[Fae Hall]]

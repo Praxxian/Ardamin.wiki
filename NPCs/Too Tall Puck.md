@@ -9,5 +9,7 @@ A devious Pixie who tried to steal the party's names and led them on misadventur
 - [[Session 61]]
 - [[Session 62]]
 - [[Session 63]]
+- [[Session 64]]
+- [[Session 65]]
 ## Locations
-- [[Faehall]]
+- [[Fae Hall]]

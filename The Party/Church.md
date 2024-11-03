@@ -31,6 +31,8 @@ He resents human rule and has a pact to kill someone in power.
 - [[Session 53]]
 - [[Session 58]]
 - [[Session 61]]
+- [[Session 64]]
+- [[Session 65]]
 ## NPCs
 - [[Earl Darcy Valan]]
 - [[Vano]]

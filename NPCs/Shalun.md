@@ -5,3 +5,4 @@ A Darkling Elder from the [[Feywild]]. He claims that it is a vile rumor that Da
 ## Sessions
 - [[Session 61]]
 - [[Session 63]]
+- [[Session 64]]

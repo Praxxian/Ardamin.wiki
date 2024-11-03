@@ -1,6 +1,6 @@
 # 2023-06-02
 # Summary
-- [[Faehall]]
+- [[Fae Hall]]
 	- The battle continues.
 	- While the Fomorians are defeated, [[Too Tall Puck]] vanishes after getting pretty beat up.
 		- 1142xp (18446xp total)	
@@ -15,5 +15,5 @@
 # Next Steps
 - Ways to introduce ourselves to the [[Queen of Winter]]
 	- Ruined the party in [[Pethorp]].
-	- Smashed an [[Prince Oberon]] statue.
+	- Smashed a [[Prince Oberon]] statue.
 	- Fought [[Too Tall Puck]].

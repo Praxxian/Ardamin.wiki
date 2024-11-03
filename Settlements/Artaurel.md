@@ -9,3 +9,5 @@ A village within the [[Fey Forest]]. It is close to the portal into the [[Feywil
 - [[Session 54]]
 - [[Session 57]]
 - [[Session 58]]
+## NPCs
+- [[Kakath Oakenthorn]]

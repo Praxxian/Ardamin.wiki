@@ -12,6 +12,7 @@ The forest has many crags from which giant trees grow. The canopy has hues of bl
 - [[Session 53]]
 - [[Session 54]]
 - [[Session 55]]
+- [[Session 65]]
 ## Locations
 - [[Hollow Mountain]]
 - [[Praft's Pool]]
